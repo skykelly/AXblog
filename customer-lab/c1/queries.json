@@ -1,0 +1,47 @@
+{
+ "question": "C1",
+ "ko": [
+  "AI 에이전트 쇼핑 출시 결제",
+  "네이버 쇼핑 에이전트 거래액 이용자",
+  "생성형 AI 이용률 조사 결과 발표",
+  "AI 쇼핑 이용 소비자 설문 결과",
+  "외부 AI 에이전트 차단 약관"
+ ],
+ "en": [
+  "Adobe AI traffic retail sites YoY",
+  "agentic checkout launch ChatGPT Gemini AI Mode",
+  "AI agents share of ecommerce orders",
+  "consumers use AI to shop survey percent",
+  "zero-click searches study AI Overviews clicks"
+ ],
+ "counter": [
+  "AI agents tiny share of orders",
+  "retailer blocks AI shopping agent",
+  "consumers distrust AI to make purchases"
+ ],
+ "watch": [
+  "Adobe Digital Insights",
+  "Salesforce",
+  "NRF",
+  "Bain",
+  "Triple Whale",
+  "Kantar",
+  "Pew Research Center",
+  "SparkToro/Similarweb",
+  "Microsoft AI Economy Institute",
+  "OpenAI",
+  "Google",
+  "Meta",
+  "Amazon",
+  "Perplexity",
+  "Shopify",
+  "Stripe",
+  "네이버",
+  "카카오",
+  "쿠팡",
+  "피클(Pickle)",
+  "과학기술정보통신부·한국지능정보사회진흥원",
+  "정보통신정책연구원(KISDI)",
+  "공정거래위원회·한국소비자원"
+ ]
+}
