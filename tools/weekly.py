@@ -8,6 +8,15 @@
   python3 tools/weekly.py revise <질문> <ID> <종류> '<이유>' '<set JSON>' [--src '<출처 JSON>'] [--flag '<문구>']
   python3 tools/weekly.py judge <질문> <전망 ID> <맞음|틀림|판정 불가> '<결과 문장>' [--src '<출처 JSON>']
   python3 tools/weekly.py render <질문>...                 # build_records.py → render_article.py
+  python3 tools/weekly.py calendar [--cat C | --q C1] [--days 7]   # 레지스트리에서 이번에 확인할 출처
+  python3 tools/weekly.py source-done <출처 id> [--next YYYY-MM-DD] [--record <기록 ID>]... [--note '..']
+  python3 tools/weekly.py queries <질문>                   # 질문별 고정 검색어(queries.json)
+  python3 tools/weekly.py health [--cat C]                 # 질문별 마지막 신규 지표·사건, 카테고리별 마지막 실행
+  python3 tools/weekly.py run-log --cat C --checked N --searches N --opened N --added N --skipped N --flags N [--note '..']
+
+출처 레지스트리: sources/registry.json(목록). 항목 {id, questions, indicators, name, publisher, url, grade, lang,
+  cadence(weekly|monthly|quarterly|annual|event), next_release(YYYY-MM-DD|null), last_checked, last_record[], how(fetch|search), query, note}
+next_release는 발표 기관의 예고를 열어 확인한 날짜만 넣는다. 모르면 null로 두고 cadence 기준으로 다시 확인한다.
 
 기록 JSON 필수: 사건 {type:"사건", date, actor, statement, importance, sources:[{url,publisher,date,grade}], verified}
                지표 {type:"지표", indicator, statement, value, unit, as_of, region, importance, sources, verified}
@@ -24,6 +33,11 @@ CAT = json.loads((ROOT / "site" / "catalog.json").read_text(encoding="utf-8"))
 QDIR = {q["no"]: ROOT / c["id"] / q["id"] for c in CAT["categories"] for q in c.get("questions", [])}
 TODAY = datetime.date.today().isoformat()
 LETTER = {"사건": "E", "지표": "M", "해석": "I", "전망": "F"}
+REG = ROOT / "sources" / "registry.json"
+RUNS = ROOT / "state" / "runs.jsonl"
+RECHECK = {"weekly": 7, "monthly": 14, "quarterly": 30, "annual": 60, "event": 7}  # next_release 없을 때 재확인 간격(일)
+BASELINE = "2026-10-09"  # R1 기준일
+STALE_DAYS, RUN_GAP = 21, 8
 VERDICTS = ("맞음", "틀림", "판정 불가")
 
 
@@ -55,6 +69,19 @@ def write_patch(q, patch):
     print("반영:", q, patch.get("id") or patch["record"]["id"], "|", tail[-1] if tail else "")
 
 
+def load_reg():
+    return json.loads(REG.read_text(encoding="utf-8")) if REG.exists() else []
+
+
+def save_reg(reg):
+    REG.parent.mkdir(exist_ok=True)
+    REG.write_text(json.dumps(reg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def days_since(d):
+    return (datetime.date.today() - datetime.date.fromisoformat(d[:10])).days
+
+
 def next_id(q, typ):
     pre = f"{q}-{LETTER[typ]}-"
     nums = [int(r["id"][len(pre):]) for r in recs(q) if r["id"].startswith(pre) and r["id"][len(pre):].isdigit()]
@@ -74,6 +101,13 @@ def main():
     j = sub.add_parser("judge"); j.add_argument("q"); j.add_argument("id"); j.add_argument("verdict"); j.add_argument("result")
     j.add_argument("--src", action="append", default=[]); j.add_argument("--on", default=TODAY)
     r = sub.add_parser("render"); r.add_argument("qs", nargs="+")
+    c = sub.add_parser("calendar"); c.add_argument("--cat"); c.add_argument("--q"); c.add_argument("--days", type=int, default=7)
+    sd = sub.add_parser("source-done"); sd.add_argument("sid"); sd.add_argument("--next"); sd.add_argument("--record", action="append", default=[]); sd.add_argument("--note")
+    qq = sub.add_parser("queries"); qq.add_argument("q")
+    h = sub.add_parser("health"); h.add_argument("--cat")
+    rl = sub.add_parser("run-log"); rl.add_argument("--cat", required=True); rl.add_argument("--note", default="")
+    for k in ("checked", "searches", "opened", "added", "skipped", "flags"):
+        rl.add_argument("--" + k, type=int, default=0)
     x = ap.parse_args()
 
     if x.cmd == "due":
@@ -96,6 +130,7 @@ def main():
         rec = json.loads(x.record)
         rec.setdefault("id", next_id(x.q, rec["type"]))
         rec.setdefault("importance", 2)
+        rec.setdefault("first_seen", "W" + x.on); rec.setdefault("last_seen", "W" + x.on)
         patch = {"op": "add", "on": x.on, "intake": "weekly", "origin": "weekly", "record": rec}
         if x.why: patch["record"]["added_why"] = x.why
         write_patch(x.q, patch)
@@ -118,6 +153,54 @@ def main():
             rr = subprocess.run([sys.executable, "render_article.py"], cwd=QDIR[q], capture_output=True, text=True)
             print(q, "render", "OK" if rr.returncode == 0 else "실패", (rr.stdout + rr.stderr).strip().splitlines()[-1:])
             if rr.returncode: sys.exit(1)
+
+    elif x.cmd == "calendar":
+        lim = (datetime.date.today() + datetime.timedelta(days=x.days)).isoformat()
+        for e in load_reg():
+            qs = e.get("questions", [])
+            if x.q and x.q not in qs: continue
+            if x.cat and not any(q.startswith(x.cat.upper()) for q in qs): continue
+            nr, lc = e.get("next_release"), e.get("last_checked")
+            if nr and lc and lc >= nr:
+                nr = None  # 이미 확인한 발표: 다음 발표일이 비었으면 cadence로
+            if nr:
+                due, why = nr <= lim, ("발표일 지남 " if nr < TODAY else "발표 예정 ") + nr
+            else:
+                gap = days_since(lc) if lc else 999
+                due, why = gap >= RECHECK.get(e.get("cadence"), 7), f"마지막 확인 {lc or '없음'}"
+            if due:
+                print(f"{e['id']}\t{'/'.join(qs)}\t{e.get('grade', '?')}\t{e.get('cadence', '?')}\t{why}\n\t{e.get('name')} | {e.get('url', '')}\n\t{e.get('query') or ''} {e.get('note') or ''}".rstrip())
+    elif x.cmd == "source-done":
+        reg = load_reg()
+        e = next((e for e in reg if e["id"] == x.sid), None)
+        if not e: sys.exit(f"레지스트리에 없는 출처: {x.sid}")
+        e["last_checked"] = TODAY
+        if x.next: e["next_release"] = x.next
+        if x.record: e["last_record"] = list(dict.fromkeys(list(e.get("last_record", [])) + x.record))[-5:]
+        if x.note: e["note"] = x.note
+        save_reg(reg); print("확인 기록:", x.sid, e.get("next_release"))
+    elif x.cmd == "queries":
+        p = QDIR[x.q] / "queries.json"
+        print(p.read_text(encoding="utf-8") if p.exists() else f"{x.q}: queries.json 없음")
+    elif x.cmd == "health":
+        runs = [json.loads(l) for l in RUNS.read_text(encoding="utf-8").splitlines() if l.strip()] if RUNS.exists() else []
+        cats = sorted({q[0] for q in QDIR})
+        for cat in cats:
+            if x.cat and cat != x.cat.upper(): continue
+            last_run = max((r["date"] for r in runs if r["cat"] == cat), default=None)
+            tag = "실행 누락" if not last_run or days_since(last_run) > RUN_GAP else "정상"
+            print(f"[{cat}] 마지막 실행 {last_run or '없음'} ({tag})")
+            for q in QDIR:
+                if q[0] != cat: continue
+                ds = [r.get("added_on") or BASELINE for r in recs(q) if r["type"] in ("지표", "사건")]
+                last = max(ds) if ds else BASELINE
+                n = days_since(last)
+                print(f"  {q}\t마지막 신규 {last}\t{n}일\t{'노후' if n > STALE_DAYS else ''}")
+    elif x.cmd == "run-log":
+        RUNS.parent.mkdir(exist_ok=True)
+        row = {"date": TODAY, "cat": x.cat.upper(), **{k: getattr(x, k) for k in ("checked", "searches", "opened", "added", "skipped", "flags")}, "note": x.note}
+        with RUNS.open("a", encoding="utf-8") as fh: fh.write(json.dumps(row, ensure_ascii=False) + "\n")
+        print("실행 기록:", row)
 
 
 if __name__ == "__main__":

@@ -48,15 +48,45 @@ Customer `C1~` · Industry Trend `I1~` · Sales & Marketing `S1~` · LG Group `L
 - signal-report-round: 월간 딥리서치·주간 조사·검증 탐침
 - signal-report-intake: 받은 자료를 검토 후 반영
 
-## 주간 조사 (자동 수집)
+## 정기 수집 (자동)
 
-매주 화요일 06:43(서울) 예약 작업 'AX Signals 주간 조사'가 22개 질문 전체를 훑는다. 도구는 [`tools/weekly.py`](tools/weekly.py)이고 기록은 질문별 `patches.jsonl`에 쌓인다(변경 이력 표시는 '제공 자료'가 아니라 주간 조사 기록).
-1. `python3 tools/weekly.py due --days 30` → 마감이 지났거나 결과가 이미 나온 전망을 원문으로 판정(`judge`, 맞음/틀림/판정 불가). 틀린 전망도 지우지 않는다.
-2. 직전 changelog 날짜 다음 날부터 오늘까지 질문별 큰 사건·새 공식 통계를 찾아 원문을 연 것만 `add`. `last`로 질문별 최신 사건 날짜, 기존 기록 중복을 먼저 확인한다.
-3. `flags`에서 중요도 높은 3~5건의 원문을 찾아 `revise`(누락정정·단정반증·상충)로 해소.
-4. 해석·판정 게이지·한 줄 답은 바꾸지 않는다. 영향이 있으면 '전망 점검'과 '확인 필요'로 남겨 다음 딥리서치 회차에서 다룬다.
-5. `python3 tools/weekly.py render <바뀐 질문>` → `python3 lib/diff_day.py --note "주간 요약: ..."` → `python3 site/build_site.py`(깨진 링크 0) → 커밋·푸시 → 포털 재게시.
-- 2026-12-13: 자동 수집이 등록되지 않아 빠진 10-30~12-13을 한 번에 캐치업했다(판정 8, 신규 20).
+검색에 기대지 않고 **정해진 출처를 정해진 날짜에 확인**하는 것이 기본이다. 도구는 [`tools/weekly.py`](tools/weekly.py), 출처 목록은 [`sources/registry.json`](sources/registry.json), 질문별 고정 검색어는 `<카테고리>/<질문>/queries.json`, 실행 기록은 `state/runs.jsonl`.
+
+| 예약 작업 | 시각(서울) | 범위 |
+|---|---|---|
+| AX Signals 주간 수집 · C 고객 | 월 05:37 | C1~C5 |
+| AX Signals 주간 수집 · I 산업 | 화 06:43 | I1~I6 |
+| AX Signals 주간 수집 · S 세일즈·마케팅 | 수 05:52 | S1~S5 |
+| AX Signals 주간 수집 · L LG | 목 06:17 | L1~L6 |
+| AX Signals 월간 딥리서치 순환 | 매주 토 07:23 (1~7일 C, 8~14일 I, 15~21일 S, 22~28일 L, 29일 이후 노후 질문) | 질문별 R2 |
+| AX Signals 월간 재현율 시험 | 매주 일 07:41 (1~7일에만 실행) | 4개 카테고리 |
+
+### 주간 수집 한 번의 순서 (카테고리 X)
+0. `git pull`. `python3 tools/weekly.py health --cat X` → 노후(21일 넘게 신규 없음) 질문과 실행 누락(8일 넘게 실행 없음)을 확인한다. 누락이면 그 기간 전체를 이번 범위에 넣는다. 조사 기간 = 이 카테고리 직전 실행일(없으면 직전 changelog 날짜) 다음 날 ~ 오늘.
+1. **발표 캘린더**: `weekly.py calendar --cat X --days 7`에 나온 출처를 모두 연다. 새 값이 있으면 `add`(지표·사건), 다 보면 `source-done <id> [--next <원문에서 확인한 다음 발표일>] [--record <ID>]`.
+2. **고정 검색어**: `weekly.py queries <질문>`의 ko·en·counter 검색어로 조사 기간을 검색한다. 감시 대상(watch)의 뉴스룸도 훑는다.
+3. **전망 근거**: `weekly.py due --days 60` 중 이 카테고리 전망의 method로 근거를 찾는다. 결과가 확정됐으면 `judge`, 아니면 '전망 점검' `revise`.
+4. **확인 필요**: `weekly.py flags X`(카테고리 앞 글자 대신 질문 번호로도 가능)에서 가장 중요한 5건을 원문으로 해소(`revise` 누락정정·단정반증·상충)하거나 미해결 사유를 남긴다.
+5. `weekly.py render <바뀐 질문>` → `python3 lib/diff_day.py --note "주간 수집 X: ..."` → `python3 site/build_site.py`(깨진 링크 0) → 커밋·푸시 → 포털 재게시(아래 '포털 게시').
+6. `weekly.py run-log --cat X --checked N --searches N --opened N --added N --skipped N --flags N --note '..'` 후 커밋·푸시.
+
+규칙
+- 질문당 신규는 한 번에 최대 8건, 중요도 순. 0건인 질문은 보고서에 확인한 출처·검색어를 적는다.
+- 원문을 직접 연 것만 verified true. C등급 단독 근거 금지. 해석·게이지·한 줄 답은 주간 수집에서 바꾸지 않는다.
+- 증가율만 있는 수치는 규모·비중을 함께 찾고, 없으면 check_flags에 '규모 미확인'.
+- 레지스트리가 없는 카테고리(현재 I·S·L)는 실행마다 질문당 출처 3건, `queries.json`이 없는 질문은 그 실행에서 만든다(원문을 열어 확인한 URL만).
+- 한 세션 컨텍스트가 넘치지 않도록 질문 2~3개마다 중간 커밋하고, 질문별 조사는 하위 에이전트로 나눠도 된다.
+
+### 월간 딥리서치 순환
+그 주 범위의 질문마다 `request_r<N>.md`(이전 기록을 넣지 않은 백지 요청서)로 독립 조사한 뒤 기록과 대조해 신규·갱신·상충·판정 후보를 만든다. 질문 하나씩 하위 에이전트로 나눠 조사한다. 해석·게이지·한 줄 답 변경은 이 회차에서만 하며 revisions에 이전 문장과 이유를 남긴다. 회차 기록은 `diff_day.py --round <질문>`.
+
+### 월간 재현율 시험
+카테고리별로, 기록을 보지 않는 하위 에이전트가 질문 문장(site/catalog.json)만 보고 지난 달의 핵심 사실 10개를 고른다(날짜·수치·출처·등급). 다른 에이전트가 기록과 대조해 포함 1·부분 0.5·누락 0으로 채점하고, 누락 원인을 '레지스트리 없음·검색어 부족·질문 범위 밖·실행 누락'으로 나눈다. 결과는 `tests/recall/<날짜>_<카테고리>.json`. 앞의 두 원인은 레지스트리·queries.json에 바로 보강하고, 누락 사실은 다음 주간 수집이 원문을 열어 반영한다. 목표는 모든 카테고리 8/10 이상.
+
+### 포털 게시
+포털 아티팩트(https://claude.ai/artifact/PbvqKcR54TZ7JPGkoBPEs7)를 `action: read`로 먼저 읽고(바뀐 경로도 `paths`로), 게시본이 저장소 빌드와 다르면 비교 후 합친다. `capabilities`는 생략해 저장된 선언을 유지한다. 보낼 파일은 `site/` 출력의 `changes.html`과 `manifest.json`의 pages 전부.
+
+- 2026-12-13: 자동 수집이 등록되지 않아 빠진 10-30~12-13을 한 번에 캐치업했다(판정 8, 신규 20). 같은 날 정답지 시험(C 6.5/10) 후 C 카테고리를 질문별로 다시 조사했다.
 
 ## 변경 이력(일간 Diff)
 

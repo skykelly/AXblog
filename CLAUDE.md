@@ -12,7 +12,8 @@
 - 문장을 바꾸면 이전 문장과 이유를 남긴다(revisions). 변경 종류는 `lib/records.py`의 KIND_ORDER만 쓴다.
 - 반영 후: `render_article.py` → `python3 site/build_site.py`(깨진 링크 0) → PC·폰 폭 화면 점검 → 커밋 → 포털 게시.
 - 포털 AI Chat은 모든 페이지(포털·변경 이력·아티클 전부, 현재 22개)에 붙는다(`site/portal.py chat_for`). 아티클에서는 현재 질문 번호를 알고, 이전 대화는 db `data/users/<id>/chats`에 본인 전용으로 저장되고, db에 쓸 수 없는 외부 방문자는 그 브라우저(localStorage `ax-chat-history`, 최근 20개)에 저장된다. 버튼은 연결 여부와 상관없이 항상 보이고, 연결이 안 되면 창 안에서 이유를 안내한다. '내보내기'는 대화를 .md로 저장한다(downloads, 안 되면 복사). 게시할 때 `capabilities`는 생략해 저장된 선언(sample·db·user·downloads)을 유지한다.
-- 주간 조사(자동, 화 06:43 KST)와 캐치업은 `tools/weekly.py`(due·flags·last·add·revise·judge·render)로 한다. 절차는 README '주간 조사'. 원문을 직접 연 것만 verified true, 해석·게이지·한 줄 답은 주간 조사에서 바꾸지 않는다.
+- 정기 수집(자동)은 README '정기 수집'을 따른다: 카테고리별 주간 수집(월 C·화 I·수 S·목 L), 월간 딥리서치 순환(토), 월간 재현율 시험(첫 일요일). 도구는 `tools/weekly.py`(health·calendar·source-done·queries·due·flags·add·revise·judge·render·run-log), 출처는 `sources/registry.json`. 원문을 직접 연 것만 verified true, 해석·게이지·한 줄 답은 주간 수집에서 바꾸지 않는다.
+- 증가율만 있는 수치는 규모·비중을 함께 기록한다. 찾지 못하면 check_flags에 '규모 미확인'.
 - 보고 형식: 반영·건너뜀 건수, 판정 전→후, 새 칩·점수, '확인 필요' 목록, 한계.
 - 검증 에이전트는 C(고객)·I(산업) 카테고리만 정기적으로 돌린다. S·L은 정기 수집으로 갱신한다.
 
