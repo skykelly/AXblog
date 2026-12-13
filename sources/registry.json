@@ -987,5 +987,325 @@
   "how": "search",
   "query": "NielsenIQ 국내 가전 시장 AI 가전 비중",
   "note": "국내 가전 판매 규모(2026 상반기 약 11조 원, +9.5%). AI 가전 비중은 아직 공개 안 됨"
+ },
+ {
+  "id": "mods-population-trends",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T3",
+   "C5-T4"
+  ],
+  "name": "인구동향(월간 출생·혼인·이혼·사망)",
+  "publisher": "국가데이터처",
+  "url": "https://www.mods.go.kr/statDesc.es?mid=a10501010000",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C5-M-014",
+   "C5-M-015"
+  ],
+  "how": "search",
+  "query": "국가데이터처 인구동향 출생아 혼인 누계",
+  "note": "매월 넷째 주 수요일께 2개월 전 자료. 월·누계 출생아, 혼인, 분기 합계출산율 확인. 10월분은 12월 하순 예상(공표 일정 원문 미확인)"
+ },
+ {
+  "id": "mods-domestic-migration",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T5"
+  ],
+  "name": "국내인구이동통계(월간)",
+  "publisher": "국가데이터처",
+  "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156786794",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "국가데이터처 국내인구이동통계 이동자 이동률",
+  "note": "월 이동자·증감률·이동률. 연간(2026)은 1월 하순 발표 예상 — C5-F-003 판정 근거"
+ },
+ {
+  "id": "mods-household-income-expenditure",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T7"
+  ],
+  "name": "가계동향조사(분기)",
+  "publisher": "국가데이터처",
+  "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156731781",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "가계동향조사 가정용품·가사서비스 소비지출 분기",
+  "note": "보도자료 PDF의 지출 항목표에서 가정용품·가사서비스 명목·실질 증감 확인. 4분기분은 2027년 2월 하순 예상 — C5-F-005 판정 근거"
+ },
+ {
+  "id": "mods-census-register",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T1",
+   "C5-T2"
+  ],
+  "name": "인구주택총조사(등록센서스)",
+  "publisher": "국가데이터처",
+  "url": "https://korea.kr/briefing/policyBriefingView.do?newsId=156772432",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C5-M-001",
+   "C5-M-002"
+  ],
+  "how": "fetch",
+  "query": "인구주택총조사 등록센서스 1인 가구 평균 가구원수",
+  "note": "매년 7월 말. 1인 가구 수·비중, 고령자 1인 가구, 평균 가구원 수"
+ },
+ {
+  "id": "mods-single-household",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T1"
+  ],
+  "name": "통계로 보는 1인 가구",
+  "publisher": "국가데이터처",
+  "url": "https://www.mods.go.kr/statDesc.es?mid=a10501010000",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "통계로 보는 1인 가구 국가데이터처",
+  "note": "매년 12월(2025년판 12-09). 2026년판은 12-13 현재 미발표 확인. 1인 가구 소득·지출·주거"
+ },
+ {
+  "id": "mods-newlywed",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T4",
+   "C5-T8"
+  ],
+  "name": "신혼부부통계",
+  "publisher": "국가데이터처",
+  "url": "https://www.mods.go.kr/statDesc.es?mid=a10501010000",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "신혼부부통계 결과 신혼부부 수 주택소유 출산",
+  "note": "매년 12월(2024년판 2025-12-12). 신혼부부 수·주택 보유·자녀 유무"
+ },
+ {
+  "id": "mods-household-projection",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T1",
+   "C5-T2"
+  ],
+  "name": "장래가구추계",
+  "publisher": "국가데이터처",
+  "url": "https://www.mods.go.kr/statDesc.es?mid=a10501010000",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C5-M-003"
+  ],
+  "how": "search",
+  "query": "장래가구추계 1인 가구 고령자 가구 전망",
+  "note": "전국편 2024-09, 시도편 2024-12 이후 신판 여부 확인. 연도별 1인·2인·고령 가구 추계"
+ },
+ {
+  "id": "mods-housing-ownership",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T1"
+  ],
+  "name": "주택소유통계",
+  "publisher": "국가데이터처",
+  "url": "https://news.mtn.co.kr/article/2026112210343127910",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "주택소유통계 1인 가구 주택 소유",
+  "note": "매년 11월. 가구원수별 주택 소유 가구(1인 가구 소유율)"
+ },
+ {
+  "id": "motir-retail-sales",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T7",
+   "C5-T8"
+  ],
+  "name": "주요 유통업체 매출 동향",
+  "publisher": "산업통상부",
+  "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172342/view",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "주요 유통업체 매출 동향 가전/문화 아동",
+  "note": "매월 하순 전월분. 가전/문화, 생활/가정, 아동/스포츠(온라인 아동유아) 상품군 증감"
+ },
+ {
+  "id": "r114-move-in",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T6"
+  ],
+  "name": "부동산R114 아파트 입주 물량",
+  "publisher": "부동산R114",
+  "url": "https://www.hankyung.com/article/2026102921906",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C5-M-009",
+   "C5-E-001"
+  ],
+  "how": "search",
+  "query": "부동산R114 내년 아파트 입주 물량 전국 서울",
+  "note": "연말 이듬해 전국·서울 입주 예정 집계. 2027년 전국 신규 집계는 12-13 현재 미확인"
+ },
+ {
+  "id": "zigbang-monthly-move-in",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T6"
+  ],
+  "name": "직방 월간 아파트 입주 예정",
+  "publisher": "직방",
+  "url": "https://www.fnnews.com/news/202611230919507296",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "직방 월 전국 아파트 입주 예정 가구",
+  "note": "매월 하순 다음 달 입주 예정. 연말엔 연간 실적·이듬해 전망 발표"
+ },
+ {
+  "id": "reb-r114-joint-supply",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T6"
+  ],
+  "name": "한국부동산원·R114 공동 입주 예정 물량",
+  "publisher": "한국부동산원·부동산R114",
+  "url": "https://kr.investing.com/news/stock-market-news/article-1843786",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C5-M-009",
+   "C5-E-001"
+  ],
+  "how": "search",
+  "query": "한국부동산원 R114 공동 입주 예정 물량 2년",
+  "note": "2년 치 입주 예정(30가구 이상). 2026-02 발표: 2026 19.86만, 2027 21.63만"
+ },
+ {
+  "id": "retail-baby-sales-press",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T8"
+  ],
+  "name": "유통사 육아·유아 상품 매출(보도)",
+  "publisher": "언론(유통사 발표 인용)",
+  "url": "https://www.segye.com/newsView/20261203520094",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C5-M-011",
+   "C5-M-013"
+  ],
+  "how": "search",
+  "query": "유아차 기저귀 매출 증가 출생아 유통",
+  "note": "업체·기간·품목 정의가 제각각이라 같은 문장에서 비교하지 않는다"
+ },
+ {
+  "id": "kosis-publication-calendar",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T1",
+   "C5-T3",
+   "C5-T4",
+   "C5-T5",
+   "C5-T7"
+  ],
+  "name": "KOSIS 통계 공표일정",
+  "publisher": "국가데이터처",
+  "url": "https://kosis.kr/serviceInfo/statisPublicationList.do",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "fetch",
+  "query": "KOSIS 공표일정 인구",
+  "note": "분야 필터(인구)로 예정월 확인. 목록은 월 단위만 제공해 날짜는 개별 보도자료 말미 '다음 공표 예정'에서 확인"
  }
 ]
