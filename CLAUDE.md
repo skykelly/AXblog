@@ -11,7 +11,7 @@
 - 아티클 본문에는 사실과 기준만 쓴다. "검증 결과에 따르면" 같은 과정 문구는 넣지 않는다.
 - 문장을 바꾸면 이전 문장과 이유를 남긴다(revisions). 변경 종류는 `lib/records.py`의 KIND_ORDER만 쓴다.
 - 반영 후: `render_article.py` → `python3 site/build_site.py`(깨진 링크 0) → PC·폰 폭 화면 점검 → 커밋 → 포털 게시.
-- 포털 AI Chat은 모든 페이지(포털·변경 이력·아티클 전부, 현재 22개)에 붙는다(`site/portal.py chat_for`). 아티클에서는 현재 질문 번호를 알고, 이전 대화는 db `data/users/<id>/chats`에 본인 전용으로 저장된다. 게시할 때 `capabilities`는 sample·db·user를 유지한다.
+- 포털 AI Chat은 모든 페이지(포털·변경 이력·아티클 전부, 현재 22개)에 붙는다(`site/portal.py chat_for`). 아티클에서는 현재 질문 번호를 알고, 이전 대화는 db `data/users/<id>/chats`에 본인 전용으로 저장되고, db에 쓸 수 없는 외부 방문자는 그 브라우저(localStorage `ax-chat-history`, 최근 20개)에 저장된다. 버튼은 연결 여부와 상관없이 항상 보이고, 연결이 안 되면 창 안에서 이유를 안내한다. '내보내기'는 대화를 .md로 저장한다(downloads, 안 되면 복사). 게시할 때 `capabilities`는 생략해 저장된 선언(sample·db·user·downloads)을 유지한다.
 - 보고 형식: 반영·건너뜀 건수, 판정 전→후, 새 칩·점수, '확인 필요' 목록, 한계.
 - 검증 에이전트는 C(고객)·I(산업) 카테고리만 정기적으로 돌린다. S·L은 정기 수집으로 갱신한다.
 
