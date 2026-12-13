@@ -1,0 +1,345 @@
+[
+ {
+  "id": "reuters-genai-news",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T3",
+   "C3-T4"
+  ],
+  "name": "Generative AI and News Report",
+  "publisher": "Reuters Institute",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/generative-ai-and-news-report-2026-standalone-tools-information-infrastructure",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "Reuters Institute Generative AI and News Report",
+  "note": "매년 10월 말. 6개국 추세(주간 AI 정보·뉴스 이용), 이용자 기준 신뢰, AI 제작 뉴스 수용도, 검색 AI 답변 노출"
+ },
+ {
+  "id": "reuters-dnr",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T3",
+   "C3-T4"
+  ],
+  "name": "Digital News Report",
+  "publisher": "Reuters Institute",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/dnr-executive-summary",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-M-003",
+   "C3-M-004",
+   "C3-M-005"
+  ],
+  "how": "search",
+  "query": "Reuters Institute Digital News Report 2027 AI chatbots news trust",
+  "note": "매년 6월. AI 챗봇 뉴스 주간 이용·신뢰(전체 기준)·출처 클릭. C3-F-001 판정 근거. 이번 점검에서 URL 재개봉은 안 함"
+ },
+ {
+  "id": "pew-short-reads-ai",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T3",
+   "C3-T4"
+  ],
+  "name": "Pew short reads: AI summaries / chatbot news",
+  "publisher": "Pew Research Center",
+  "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "pewresearch.org AI summaries search results chatbots news",
+  "note": "미국 성인 AI 요약 노출·신뢰, 챗봇 뉴스 이용·부정확 경험(2025-10, 2026-12 발표)"
+ },
+ {
+  "id": "pew-ai-authorship",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T1"
+  ],
+  "name": "How much of the internet is written with AI",
+  "publisher": "Pew Research Center (Data Labs)",
+  "url": "https://www.pewresearch.org/data-labs/2026/08/20/how-much-of-the-internet-is-written-with-ai/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "fetch",
+  "query": "Pew AI authorship webpages Common Crawl Pangram",
+  "note": "Common Crawl 무작위 웹페이지 중 AI 작성 신호 비율(.com/.org/.edu/.gov). Graphite(신규 기사)와 정의가 다름"
+ },
+ {
+  "id": "graphite-five-percent",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T1"
+  ],
+  "name": "Graphite Five Percent research",
+  "publisher": "Graphite",
+  "url": "https://graphite.io/five-percent/research/ai-now-writes-as-many-online-articles-as-humans-do",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-M-001"
+  ],
+  "how": "search",
+  "query": "Graphite AI-generated articles share quarter Axios",
+  "note": "신규 영문 기사 중 AI 비중 분기값. 이번 점검에서 페이지 열기 거부됨(권한 미응답), Axios 보도로 갱신 감시"
+ },
+ {
+  "id": "originality-reviews",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T2"
+  ],
+  "name": "Originality.ai review studies",
+  "publisher": "Originality.ai",
+  "url": "https://originality.ai/blog/ai-holiday-shopping-reviews",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-M-002"
+  ],
+  "how": "search",
+  "query": "Originality.ai AI-generated reviews study",
+  "note": "Amazon·Best Buy·Walmart 리뷰 AI 탐지 비율. 연말 쇼핑 리뷰 연구는 2025-12 갱신판(2024 데이터)이 최신"
+ },
+ {
+  "id": "pangram-blog",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T1",
+   "C3-T2"
+  ],
+  "name": "Pangram research blog",
+  "publisher": "Pangram Labs",
+  "url": "https://www.pangram.com/blog/ai-amazon-reviews",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-M-011"
+  ],
+  "how": "search",
+  "query": "Pangram AI-generated reviews study",
+  "note": "Amazon 리뷰 AI 판정 비율·별점 분포. 블로그 목록 열기 거부됨(권한 미응답)"
+ },
+ {
+  "id": "chartbeat-resources",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T4"
+  ],
+  "name": "Chartbeat reports / Publisher Playbook",
+  "publisher": "Chartbeat",
+  "url": "https://chartbeat.com/resources/articles/pageviews-down-ai-impact/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-M-006"
+  ],
+  "how": "search",
+  "query": "Chartbeat Google search referral publishers decline AI chatbot referrals",
+  "note": "퍼블리셔 Google 검색 유입 증감·비중, AI 챗봇 유입 비중. Publisher Playbook 원문(lp.chartbeat.com) 열기 거부됨. C3-F-002 판정 근거"
+ },
+ {
+  "id": "ahrefs-aio-cited",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T5"
+  ],
+  "name": "Most-cited websites in Google AI Overviews",
+  "publisher": "Ahrefs",
+  "url": "https://ahrefs.com/blog/most-cited-domains-ai-overviews/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "fetch",
+  "query": "Ahrefs most-cited domains AI Overviews Gemini ChatGPT month",
+  "note": "월별 미국 AI Overviews 상위 50 인용 도메인 점유율(상위 50 합계 대비). 같은 시리즈로 Gemini·AI Mode 페이지 있음"
+ },
+ {
+  "id": "iab-ai-ad-gap",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T6"
+  ],
+  "name": "IAB/Sonata AI Ad Gap",
+  "publisher": "IAB",
+  "url": "https://www.iab.com/insights/the-ai-ad-gap-widens/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-M-008",
+   "C3-M-009"
+  ],
+  "how": "search",
+  "query": "IAB Sonata AI ad gap Gen Z millennials",
+  "note": "2024-12, 2026-01 발표. 다음 판이 C3-F-005 판정 근거"
+ },
+ {
+  "id": "gallup-bentley-ai-ads",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T6"
+  ],
+  "name": "Bentley-Gallup Business in Society",
+  "publisher": "Gallup",
+  "url": "https://news.gallup.com/poll/713222/americans-aren-sold-businesses-using-ai-advertising.aspx",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "Gallup Bentley AI advertising Americans",
+  "note": "미국 성인의 기업 AI 광고 사용 평가(부정·긍정), 공개 시 허용 범위"
+ },
+ {
+  "id": "eu-ai-transparency",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T7"
+  ],
+  "name": "EU AI Act transparency / Code of Practice",
+  "publisher": "European Commission",
+  "url": "https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-E-007"
+  ],
+  "how": "search",
+  "query": "AI Act Article 50 guidelines marking labelling enforcement",
+  "note": "제50조 지침·행동강령·집행. 기존 시스템 워터마킹 경과 2026-12-02(Reg. (EU) 2026/1744)"
+ },
+ {
+  "id": "kftc-kca-ai",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T7",
+   "C3-T8"
+  ],
+  "name": "공정위·소비자원 AI 소비자 조사·가상인물 광고",
+  "publisher": "공정거래위원회·한국소비자원",
+  "url": "https://www.fnnews.com/news/202611301202569355",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-E-005"
+  ],
+  "how": "search",
+  "query": "공정위 소비자원 AI 역량 진단 가상인물 광고 모니터링",
+  "note": "공정위 보도자료 원문은 미개봉(보도로 확인). 2027년 가상인물 추천광고 모니터링·청소년 AI 역량 진단 예고"
+ },
+ {
+  "id": "kcc-ai-label-law",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T7"
+  ],
+  "name": "방송미디어통신위원회 AI 생성물 표시 정보통신망법 개정",
+  "publisher": "방송미디어통신위원회",
+  "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230097",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-E-006"
+  ],
+  "how": "search",
+  "query": "방미통위 AI 생성물 표시 정보통신망법 개정안",
+  "note": "정부안 공개·입법예고·국회 통과 여부 감시(12월 목표)"
+ },
+ {
+  "id": "msit-ai-basic-act",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T7"
+  ],
+  "name": "과기정통부 AI 기본법 하위법령·계도기간",
+  "publisher": "과학기술정보통신부",
+  "url": "https://zdnet.co.kr/view?no=20261116144303",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C3-E-001"
+  ],
+  "how": "search",
+  "query": "AI기본법 과태료 계도기간 연장 과기정통부",
+  "note": "계도기간 종료·연장 발표 감시(C3-F-003, 마감 2027-01-31)"
+ }
+]
