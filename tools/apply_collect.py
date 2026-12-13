@@ -63,7 +63,10 @@ for i, c in enumerate(d.get("candidates", []), 1):
     elif a == "revise":
         args = ["revise", q, c["id"], c["kind"], c["why"], json.dumps(c.get("set", {}), ensure_ascii=False)]
         for s in c.get("src", []): args += ["--src", json.dumps(s, ensure_ascii=False)]
-        for f in c.get("flag", []): args += ["--flag", f]
+        keep = set(c.get("set", {}).get("check_flags") or [])
+        for f in c.get("flag", []):
+            if f not in keep:  # set.check_flags에 이미 있는 문구는 다시 붙이지 않는다
+                args += ["--flag", f]
         run(args)
     elif a == "judge":
         args = ["judge", q, c["id"], c["verdict"], c["result"]]
