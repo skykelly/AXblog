@@ -41,7 +41,7 @@ def apply_patches(records, path):
         if not line.strip():
             continue
         p = json.loads(line)
-        meta = {"origin": "manual", "intake": p.get("intake")}
+        meta = {"origin": p.get("origin", "manual"), "intake": p.get("intake")}
         if p["op"] == "add":
             rec = dict(_base_for(records))
             rec.update(p["record"])

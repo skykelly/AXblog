@@ -48,6 +48,16 @@ Customer `C1~` · Industry Trend `I1~` · Sales & Marketing `S1~` · LG Group `L
 - signal-report-round: 월간 딥리서치·주간 조사·검증 탐침
 - signal-report-intake: 받은 자료를 검토 후 반영
 
+## 주간 조사 (자동 수집)
+
+매주 화요일 06:43(서울) 예약 작업 'AX Signals 주간 조사'가 22개 질문 전체를 훑는다. 도구는 [`tools/weekly.py`](tools/weekly.py)이고 기록은 질문별 `patches.jsonl`에 쌓인다(변경 이력 표시는 '제공 자료'가 아니라 주간 조사 기록).
+1. `python3 tools/weekly.py due --days 30` → 마감이 지났거나 결과가 이미 나온 전망을 원문으로 판정(`judge`, 맞음/틀림/판정 불가). 틀린 전망도 지우지 않는다.
+2. 직전 changelog 날짜 다음 날부터 오늘까지 질문별 큰 사건·새 공식 통계를 찾아 원문을 연 것만 `add`. `last`로 질문별 최신 사건 날짜, 기존 기록 중복을 먼저 확인한다.
+3. `flags`에서 중요도 높은 3~5건의 원문을 찾아 `revise`(누락정정·단정반증·상충)로 해소.
+4. 해석·판정 게이지·한 줄 답은 바꾸지 않는다. 영향이 있으면 '전망 점검'과 '확인 필요'로 남겨 다음 딥리서치 회차에서 다룬다.
+5. `python3 tools/weekly.py render <바뀐 질문>` → `python3 lib/diff_day.py --note "주간 요약: ..."` → `python3 site/build_site.py`(깨진 링크 0) → 커밋·푸시 → 포털 재게시.
+- 2026-12-13: 자동 수집이 등록되지 않아 빠진 10-30~12-13을 한 번에 캐치업했다(판정 8, 신규 20).
+
 ## 변경 이력(일간 Diff)
 
 - 기준선 2026-10-09(첫 회차 완료일): 이 날짜 이후 바뀐 기록을 이력에 남긴다. 10-11·10-12 변경은 기록의 변경 내역에서 옮겨 담았고, 10-21부터는 일간 배치가 `state/snapshot.json`과 비교해 쌓는다.
