@@ -1,0 +1,47 @@
+{
+ "question": "I6",
+ "ko": [
+  "상암 레벨4 자율주행택시 운행 대수",
+  "광주 자율주행 실증도시 투입 대수",
+  "자율주행 시범운행지구 지정 국토교통부",
+  "물류센터 자동화 로봇 CJ대한통운 쿠팡",
+  "휴머노이드 현장 실증 투입 공장 물류"
+ ],
+ "en": [
+  "Waymo weekly paid rides fleet cities",
+  "robotaxi fully driverless commercial Baidu Pony.ai WeRide quarter results",
+  "Aurora driverless trucks observer quarter",
+  "humanoid robot shipments IDC deployment factory",
+  "Walmart Wing Zipline drone deliveries milestone"
+ ],
+ "counter": [
+  "robotaxi suspended OR recall OR DMV order",
+  "humanoid pilot ended OR stalled OR returned",
+  "dark factory myth lights-out still workers"
+ ],
+ "watch": [
+  "Waymo",
+  "Baidu Apollo Go",
+  "Pony.ai",
+  "WeRide",
+  "Tesla",
+  "Zoox",
+  "Aurora",
+  "Figure AI",
+  "Agility Robotics",
+  "Unitree",
+  "AgiBot",
+  "Boston Dynamics·현대차",
+  "Amazon Robotics",
+  "Walmart·Wing·Zipline",
+  "IFR",
+  "IDC",
+  "NHTSA",
+  "California DMV",
+  "국토교통부",
+  "서울시",
+  "광주광역시",
+  "CJ대한통운",
+  "쿠팡"
+ ]
+}
