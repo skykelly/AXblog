@@ -659,5 +659,333 @@
   "how": "fetch",
   "query": "Black Friday AI agents orders share roundup",
   "note": "BFCM 수치 30여 건의 원문 링크 목록. 수치는 원문에서 다시 확인해 쓴다(단독 근거 금지)."
+ },
+ {
+  "id": "google-gemini-for-home-support",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T1"
+  ],
+  "name": "Gemini for Home 음성 어시스턴트 지원 페이지(국가·언어)",
+  "publisher": "Google",
+  "url": "https://support.google.com/googlenest/answer/16618650?hl=ko",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-E-002"
+  ],
+  "how": "fetch",
+  "query": "Gemini for Home 지원 국가 한국어",
+  "note": "얼리액세스 국가·언어 목록과 '출시 예정' 표기. 한국이 '예정'에서 '이용 가능'으로 바뀌는지 본다. 월별 릴리스 노트는 support.google.com/googlehome/answer/15962877(이번엔 열지 못함)"
+ },
+ {
+  "id": "amazon-alexa-plus-international",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T1"
+  ],
+  "name": "Alexa+ 국가별 출시 현황",
+  "publisher": "Amazon (About Amazon)",
+  "url": "https://aboutamazon.com/news/devices/alexa-plus-international-launch",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-E-005"
+  ],
+  "how": "fetch",
+  "query": "Alexa+ international launch new country",
+  "note": "국가별 출시일 목록(계속 갱신되는 페이지). 2027년 10개국 이상 추가 예정 — 한국 포함 여부를 본다"
+ },
+ {
+  "id": "amazon-alexa-developer-blog",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T1",
+   "C4-T2",
+   "C4-T5"
+  ],
+  "name": "Alexa 개발자 블로그(Alexa+ 스마트홈)",
+  "publisher": "Amazon Developer",
+  "url": "https://developer.amazon.com/ja-JP/blogs/alexa/alexa-skills-kit/2026/10/alexa-plus-new-ways-to-build-experiences",
+  "grade": "A",
+  "lang": "ja",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "Alexa+ smart home developer blog routines usage",
+  "note": "Alexa+ 스마트홈 이용·루틴 증가율, 연동 기기 확대 같은 사용 행동 수치"
+ },
+ {
+  "id": "apple-newsroom-homeview",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T1"
+  ],
+  "name": "Apple Newsroom — HomeView",
+  "publisher": "Apple",
+  "url": "https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "Apple HomeView newsroom availability new countries Siri",
+  "note": "판매 국가·Siri AI 베타 상태. 한국 판매 시작 여부"
+ },
+ {
+  "id": "1x-neo-order-page",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T3"
+  ],
+  "name": "1X NEO 제품·주문 페이지",
+  "publisher": "1X Technologies",
+  "url": "https://1x.tech/discover/neo-home-robot",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-M-006",
+   "C4-E-006"
+  ],
+  "how": "fetch",
+  "query": "1X NEO deliveries customers shipped",
+  "note": "배송 문구('shipping in 2026')가 '배송 중/완료'로 바뀌는지, 고객 배송 발표 여부. C4-F-001 판정용"
+ },
+ {
+  "id": "1x-press-globenewswire",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T3"
+  ],
+  "name": "1X 보도자료(GlobeNewswire)",
+  "publisher": "1X Technologies",
+  "url": "https://www.globenewswire.com/news-release/2026/04/30/3285118/0/en/1X-Opens-NEO-Factory.html",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-E-006"
+  ],
+  "how": "search",
+  "query": "1X Technologies press release NEO",
+  "note": "생산·배송 대수 공식 발표"
+ },
+ {
+  "id": "lg-global-newsroom",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T1",
+   "C4-T3"
+  ],
+  "name": "LG전자 글로벌 뉴스룸",
+  "publisher": "LG Electronics",
+  "url": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": "2027-01-05",
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-E-003"
+  ],
+  "how": "search",
+  "query": "LG CLOiD price launch ThinQ ON ThinQ Claw",
+  "note": "CLOiD 가격·출시일(C4-F-002), ThinQ Claw 정식 출시. 2027-01-05 LG World Premiere(CES 2027)에서 이족 CLOiD 공개 예고"
+ },
+ {
+  "id": "lg-kr-press",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T1",
+   "C4-T3",
+   "C4-T8"
+  ],
+  "name": "LG전자 국문 보도자료",
+  "publisher": "LG",
+  "url": "https://lg.co.kr/media/release/30668",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-E-001"
+  ],
+  "how": "search",
+  "query": "LG전자 씽큐 온 씽큐 클로 출시 보도자료",
+  "note": "씽큐 온·씽큐 클로 국내 출시·기능 업데이트, AI 가전 판매 비중 언급"
+ },
+ {
+  "id": "samsung-newsroom-kr-smartthings",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T1",
+   "C4-T2",
+   "C4-T8"
+  ],
+  "name": "삼성전자 뉴스룸(스마트싱스)",
+  "publisher": "Samsung Electronics",
+  "url": "https://news.samsung.com/kr/%EC%9D%B8%ED%8F%AC%EA%B7%B8%EB%9E%98%ED%94%BD-1%EA%B0%80%EA%B5%AC-1%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8B%B1%EC%8A%A4-%EC%8B%9C%EB%8C%80-%EA%B5%AD%EB%82%B4-%EB%93%B1%EB%A1%9D",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-M-013"
+  ],
+  "how": "search",
+  "query": "스마트싱스 등록 기기 이용자 수 삼성전자 뉴스룸",
+  "note": "국내 등록 기기(2025-12 기준 2,000만 대), 글로벌 이용자, Agentic Home 등 신기능 공식 발표"
+ },
+ {
+  "id": "opensurvey-ai-appliance",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T4",
+   "C4-T5",
+   "C4-T6"
+  ],
+  "name": "오픈서베이 AI 가전 트렌드 리포트",
+  "publisher": "오픈서베이",
+  "url": "https://blog.opensurvey.co.kr/trendreport/ai-home-appliance-2026/",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-M-001",
+   "C4-M-002",
+   "C4-M-003",
+   "C4-M-004",
+   "C4-M-005"
+  ],
+  "how": "search",
+  "query": "오픈서베이 AI 가전 트렌드 리포트 2027",
+  "note": "매년 3월 발행(2026판 3/23). 2027판으로 C4-F-003·F-004 판정"
+ },
+ {
+  "id": "parks-associates-press",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T5",
+   "C4-T6"
+  ],
+  "name": "Parks Associates 보도자료",
+  "publisher": "Parks Associates",
+  "url": "https://www.parksassociates.com/blogs/in-the-news/generative-ai-reaches-58-of-us-internet-households-but-monetization-and-trust-lag-according-to-new-research-from-parks-associates",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [
+   "C4-M-009"
+  ],
+  "how": "search",
+  "query": "Parks Associates smart home AI consumers percent",
+  "note": "미국 인터넷 가구의 생성형 AI·스마트홈 AI 이용·지불 의향, 신뢰·프라이버시"
+ },
+ {
+  "id": "ashb-smart-home-survey",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T5",
+   "C4-T6"
+  ],
+  "name": "ASHB Smart Home Trends & Technology Adoption",
+  "publisher": "Association for Smarter Homes & Buildings (Harbor Research)",
+  "url": "https://www.ashb.com/2026-smart-home-trends-technology-adoption/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "ASHB smart home trends technology adoption 2026 results",
+  "note": "미국·캐나다 스마트홈 보급·AI 기능·로컬 처리 선호. 결과 요약은 언론 경유로만 확인"
+ },
+ {
+  "id": "kisa-notice",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T6"
+  ],
+  "name": "KISA 알림·보안 점검 발표",
+  "publisher": "한국인터넷진흥원",
+  "url": "https://www.kisa.or.kr/402/form?postSeq=2657",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "KISA 소비자원 보안 점검 홈캠 로봇청소기 IoT",
+  "note": "한국 시판 홈캠·로봇청소기·IoT 보안 점검 결과(사고가 아닌 시험 결과로 구분)"
+ },
+ {
+  "id": "nielseniq-kr-durables",
+  "questions": [
+   "C4"
+  ],
+  "indicators": [
+   "C4-T8"
+  ],
+  "name": "NielsenIQ(GfK) 국내 내구재 시장 리포트",
+  "publisher": "NielsenIQ Korea",
+  "url": "https://nielseniq.com/global/kr/insights/report/2026/2026-kr-tech-and-durable-trend-report/",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-13",
+  "last_record": [],
+  "how": "search",
+  "query": "NielsenIQ 국내 가전 시장 AI 가전 비중",
+  "note": "국내 가전 판매 규모(2026 상반기 약 11조 원, +9.5%). AI 가전 비중은 아직 공개 안 됨"
  }
 ]
