@@ -1,0 +1,37 @@
+{
+ "question": "I3",
+ "ko": [
+  "SK하이닉스 분기 영업이익 HBM4",
+  "삼성전자 DS부문 영업이익 HBM",
+  "과기정통부 AI 예산 GPU 확보",
+  "국내 AI 데이터센터 투자 GW 착공",
+  "엔비디아 GPU 26만장 공급 현황"
+ ],
+ "en": [
+  "hyperscaler capex 2027 guidance earnings call",
+  "NVIDIA data center revenue quarter outlook",
+  "Anthropic run-rate revenue 10-Q",
+  "OpenAI annualized revenue operating loss cash burn",
+  "API price per million tokens price cut new model"
+ ],
+ "counter": [
+  "AI data center project canceled OR paused official",
+  "OpenAI funding target cut valuation sell-off",
+  "AI revenue plateau run rate flat"
+ ],
+ "watch": [
+  "Amazon",
+  "Microsoft",
+  "Alphabet",
+  "Meta",
+  "NVIDIA",
+  "Micron",
+  "SK하이닉스",
+  "삼성전자",
+  "OpenAI",
+  "Anthropic",
+  "Oracle",
+  "CoreWeave",
+  "과학기술정보통신부"
+ ]
+}
