@@ -31,7 +31,14 @@ from records import KIND_ORDER  # noqa: E402
 
 CAT = json.loads((ROOT / "site" / "catalog.json").read_text(encoding="utf-8"))
 QDIR = {q["no"]: ROOT / c["id"] / q["id"] for c in CAT["categories"] for q in c.get("questions", [])}
-TODAY = datetime.date.today().isoformat()
+KST = datetime.timezone(datetime.timedelta(hours=9))
+
+
+def kst_today():
+    return datetime.datetime.now(KST).date()
+
+
+TODAY = kst_today().isoformat()  # 변경 이력(diff_day.py)과 같은 서울 날짜
 LETTER = {"사건": "E", "지표": "M", "해석": "I", "전망": "F"}
 REG = ROOT / "sources" / "registry.json"
 RUNS = ROOT / "state" / "runs.jsonl"
@@ -79,7 +86,7 @@ def save_reg(reg):
 
 
 def days_since(d):
-    return (datetime.date.today() - datetime.date.fromisoformat(d[:10])).days
+    return (kst_today() - datetime.date.fromisoformat(d[:10])).days
 
 
 def next_id(q, typ):
@@ -111,7 +118,7 @@ def main():
     x = ap.parse_args()
 
     if x.cmd == "due":
-        lim = (datetime.date.today() + datetime.timedelta(days=x.days)).isoformat()
+        lim = (kst_today() + datetime.timedelta(days=x.days)).isoformat()
         for q, r in all_recs():
             if r["type"] == "전망" and r.get("forecast_status", "진행 중") == "진행 중" and r.get("due") and r["due"] <= lim:
                 tag = "마감 지남" if r["due"] < TODAY else "임박"
@@ -155,7 +162,7 @@ def main():
             if rr.returncode: sys.exit(1)
 
     elif x.cmd == "calendar":
-        lim = (datetime.date.today() + datetime.timedelta(days=x.days)).isoformat()
+        lim = (kst_today() + datetime.timedelta(days=x.days)).isoformat()
         for e in load_reg():
             qs = e.get("questions", [])
             if x.q and x.q not in qs: continue

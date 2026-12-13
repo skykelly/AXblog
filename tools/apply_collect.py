@@ -1,5 +1,7 @@
-"""하위 에이전트 조사 결과(JSON) 후보를 weekly.py로 반영. usage: python3 tools/apply_collect.py <결과.json> [--skip 1,2] [--dry]
-형식은 tools/collect_brief.md. registry는 sources/registry.json에 합치고 queries는 질문 폴더 queries.json에 쓴다."""
+"""하위 에이전트 조사 결과(JSON) 후보를 weekly.py로 반영. usage: python3 tools/apply_collect.py <결과.json> [--skip 1,2] [--dry] [--dedup]
+형식은 tools/collect_brief.md. registry는 sources/registry.json에 합치고 queries는 질문 폴더 queries.json에 쓴다.
+--dedup: 반영 전에 add 후보를 모든 질문의 기존 기록과 대조해 겹침(같은 날짜·수치·고유명사) 의심을 출력하고 멈춘다(반영 안 함).
+pending_urls: 승인 대기로 열지 못한 원문은 state/pending_urls.jsonl에 쌓는다(주 1회 사람 승인 단계에서 처리)."""
 import json, subprocess, sys
 from pathlib import Path
 
@@ -14,6 +16,31 @@ d = json.loads(src_path.read_text())
 q = d["question"].upper()
 import weekly  # noqa: E402
 QDIR = weekly.QDIR
+
+
+def toks(t):
+    import re
+    nums = {x.replace(",", "") for x in re.findall(r"\d[\d,.]*\d|\d", t) if len(x) >= 2}
+    words = {w for w in re.findall(r"[A-Za-z][A-Za-z0-9.-]{2,}|[가-힣]{2,}", t)}
+    return nums, words
+
+
+if "--dedup" in sys.argv:
+    existing = list(weekly.all_recs())
+    hits = 0
+    for i, c in enumerate(d.get("candidates", []), 1):
+        if c["action"] != "add":
+            continue
+        r = c["record"]; n1, w1 = toks(r["statement"])
+        for qq, e in existing:
+            n2, w2 = toks(e.get("statement", ""))
+            num = len(n1 & n2); jac = len(w1 & w2) / max(1, len(w1 | w2))
+            same_day = r.get("date") and r.get("date") == e.get("date")
+            if (num >= 2 and jac >= 0.15) or jac >= 0.35 or (same_day and jac >= 0.2):
+                hits += 1
+                print(f"[{i}] {r['statement'][:60]}\n    ~ {qq} {e['id']} {e.get('statement','')[:60]} (수치 {num}, 단어 {jac:.2f})")
+    print(f"겹침 의심 {hits}건. 확인 후 --skip으로 빼고 다시 실행한다.")
+    sys.exit(0)
 W = [sys.executable, str(ROOT / "tools/weekly.py")]
 WHY = d.get("why") or "보완 조사에서 확인한 기록"
 
@@ -46,6 +73,15 @@ for i, c in enumerate(d.get("candidates", []), 1):
         args = ["revise", q, c["id"], "전망 점검", c["why"], "{}"]
         for s in c.get("src", []): args += ["--src", json.dumps(s, ensure_ascii=False)]
         run(args)
+
+if not dry and d.get("pending_urls"):
+    pp = ROOT / "state/pending_urls.jsonl"
+    seen = {json.loads(l)["url"] for l in pp.read_text().splitlines() if l.strip()} if pp.exists() else set()
+    with pp.open("a") as f:
+        for u in d["pending_urls"]:
+            if u.get("url") and u["url"] not in seen:
+                f.write(json.dumps({"q": q, "added": weekly.TODAY, "status": "대기", **u}, ensure_ascii=False) + "\n"); seen.add(u["url"])
+    print("pending_urls", len(d["pending_urls"]))
 
 if not dry:
     reg_p = ROOT / "sources/registry.json"

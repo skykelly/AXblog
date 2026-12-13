@@ -37,7 +37,12 @@ def core(r):
     d = {k: r.get(k) for k in FIELDS if r.get(k) not in (None, [], "")}
     d["question"] = r.get("question")
     d["type"] = r.get("type")
+    d["nrev"] = len(r.get("revisions") or [])  # 필드 변화 없는 revisions(판정 기준 보완·전망 점검)도 이력에 남기기 위함
     return d
+
+
+def same_fields(o, n):
+    return {k: v for k, v in o.items() if k != "nrev"} == {k: v for k, v in n.items() if k != "nrev"}
 
 
 def main():
@@ -67,6 +72,12 @@ def main():
         o, n = old.get(i), now.get(i)
         q = (n or o)["question"]
         if o == n:
+            continue
+        if o is not None and n is not None and same_fields(o, n):
+            if "nrev" not in o or n["nrev"] <= o["nrev"] or q in rounds:
+                continue  # 이전 스냅숏에 nrev가 없으면(도입 첫 실행) 건너뛴다
+            v = (cur[i].get("revisions") or [])[-1]
+            items.append({"q": q, "id": i, "kind": v.get("kind") or "갱신", "now": n.get("statement"), "why": v.get("why") or "", "origin": cur[i].get("origin")})
             continue
         if q in rounds:
             rcount[q] = rcount.get(q, 0) + 1
