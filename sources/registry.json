@@ -1467,11 +1467,13 @@
  {
   "id": "google-ads-commerce-blog",
   "questions": [
-   "C2"
+   "C2",
+   "S1"
   ],
   "indicators": [
    "C2-T2",
-   "C2-T3"
+   "C2-T3",
+   "S1-T7"
   ],
   "name": "Google Ads & Commerce 블로그",
   "publisher": "Google",
@@ -3841,5 +3843,274 @@
   "how": "fetch",
   "query": "IGV year to date return",
   "note": "연초 대비 수익률(S5-F-006, 12월 31일 판정). 페이지가 캐시돼 갱신이 늦을 수 있음"
+ },
+ {
+  "id": "openai-chatgpt-ads-news",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T7"
+  ],
+  "name": "OpenAI 뉴스(ChatGPT 광고 발표)",
+  "publisher": "OpenAI",
+  "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "openai.com ChatGPT ads expands countries advertisers",
+  "note": "광고 국가 수·광고주 수·형식(스폰서 에이전트 등) 발표"
+ },
+ {
+  "id": "google-ads-help-ai-experiences",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T7"
+  ],
+  "name": "Google Ads 도움말: AI 검색 경험 속 광고",
+  "publisher": "Google",
+  "url": "https://support.google.com/google-ads/answer/18826097?hl=en",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "",
+  "note": "AI Mode·AI 요약 광고 대상 국가·언어·캠페인 유형(S1-F-004 판정 기준)"
+ },
+ {
+  "id": "alphabet-earnings-remarks",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T5",
+   "S1-T7"
+  ],
+  "name": "Alphabet 실적 CEO 발언",
+  "publisher": "Google",
+  "url": "https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S1-M-008",
+   "S1-E-007"
+  ],
+  "how": "search",
+  "query": "blog.google alphabet earnings remarks from our CEO",
+  "note": "AI Mode 이용자·질의, 검색 매출 증가율"
+ },
+ {
+  "id": "alphabet-ir-transcript",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T7"
+  ],
+  "name": "Alphabet 실적 콜 녹취록",
+  "publisher": "Alphabet IR",
+  "url": "https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Alphabet earnings transcript Search & other revenue",
+  "note": "검색·기타 매출 금액, AI Mode 수익화 발언"
+ },
+ {
+  "id": "adobe-newsroom-holiday",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T3"
+  ],
+  "name": "Adobe 뉴스룸(Adobe Digital Insights)",
+  "publisher": "Adobe",
+  "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S1-M-003"
+  ],
+  "how": "search",
+  "query": "news.adobe.com holiday shopping season AI traffic",
+  "note": "리테일 AI 유입 증가율·전환율(시즌 합계는 통상 1월 발표)"
+ },
+ {
+  "id": "ahrefs-blog-aio",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T5",
+   "S1-T6"
+  ],
+  "name": "Ahrefs 블로그 데이터 연구",
+  "publisher": "Ahrefs",
+  "url": "https://ahrefs.com/blog/ai-overviews-on-branded-searches/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S1-M-012"
+  ],
+  "how": "search",
+  "query": "ahrefs blog AI Overviews study",
+  "note": "AI 요약 노출 비율·인용 도메인·순위 상관(이해관계자 자료 표시)"
+ },
+ {
+  "id": "chartbeat-via-sej",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T4"
+  ],
+  "name": "Chartbeat 분기 퍼블리셔 유입(SEJ 보도)",
+  "publisher": "Search Engine Journal / Chartbeat",
+  "url": "https://searchenginejournal.com/chartbeat-search-share-north-american-publishers-q3-2026/593673",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S1-M-006"
+  ],
+  "how": "search",
+  "query": "Chartbeat search share publishers quarter",
+  "note": "퍼블리셔 페이지뷰 중 검색 비중, AI 챗봇 유입"
+ },
+ {
+  "id": "similarweb-ai-search-blog",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T2",
+   "S1-T5"
+  ],
+  "name": "Similarweb AI Search 블로그",
+  "publisher": "Similarweb",
+  "url": "https://aisearch.similarweb.com/blog/gen-ai-stats/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "",
+  "note": "AI 플랫폼별 웹 트래픽 점유·AI 유입·AI 요약 노출률(추정치)"
+ },
+ {
+  "id": "seranking-ai-traffic-study",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T1",
+   "S1-T2"
+  ],
+  "name": "SE Ranking AI 트래픽 연구",
+  "publisher": "SE Ranking",
+  "url": "https://seranking.com/blog/ai-traffic-research-study/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "SE Ranking AI traffic study ChatGPT Gemini share",
+  "note": "10만여 사이트 AI 유입 비중·플랫폼 점유(S1-F-006 대조 패널)"
+ },
+ {
+  "id": "naver-reports",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T8"
+  ],
+  "name": "네이버 리포트(서비스브리프)",
+  "publisher": "NAVER",
+  "url": "https://www.navercorp.com/media/naverReportsDetail?seq=10034853",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "navercorp 리포트 AI탭 AI 브리핑",
+  "note": "AI탭·AI 브리핑 이용·전환 지표, 광고 효과 리포트"
+ },
+ {
+  "id": "naver-earnings-news",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T8"
+  ],
+  "name": "네이버 분기 실적 컨퍼런스콜(국내 보도)",
+  "publisher": "데일리안 등",
+  "url": "https://www.dailian.co.kr/news/view/1714112",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S1-M-014"
+  ],
+  "how": "search",
+  "query": "[컨콜] 네이버 AI 브리핑 비중",
+  "note": "AI 브리핑 적용 비율·AI탭 이용자·광고 계획(S1-F-003 판정)"
+ },
+ {
+  "id": "internettrend-kr-search-share",
+  "questions": [
+   "S1"
+  ],
+  "indicators": [
+   "S1-T8"
+  ],
+  "name": "인터넷트렌드 검색 점유율(국내 보도)",
+  "publisher": "CEO스코어데일리 등",
+  "url": "https://www.ceoscoredaily.com/page/view/2026012012203407918",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S1-M-015"
+  ],
+  "how": "search",
+  "query": "인터넷트렌드 검색 점유율 네이버 구글",
+  "note": "국내 검색엔진 점유율(월·연간)"
  }
 ]
