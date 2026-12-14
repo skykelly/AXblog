@@ -4322,5 +4322,310 @@
   "how": "search",
   "query": "Haus incrementality report AI Max Performance Max Advantage+",
   "note": "독립 증분 실험. 이번 기간 새 리포트 미확인(목록 페이지는 이번 회차에 열지 않음)"
+ },
+ {
+  "id": "gartner-newsroom",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T4",
+   "S4-T6",
+   "S4-T1"
+  ],
+  "name": "Gartner Newsroom",
+  "publisher": "Gartner",
+  "url": "https://www.gartner.com/en/newsroom",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "Gartner survey customer service leaders OR sales",
+  "note": "Customer Service·Sales 분류 보도자료(설문 n·기간 명시)에서 사람 연결·감원·ROI·구매자 조사 수치"
+ },
+ {
+  "id": "salesforce-customer-zero",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T5"
+  ],
+  "name": "Salesforce Customer Zero (Help Agent)",
+  "publisher": "Salesforce",
+  "url": "https://www.salesforce.com/agentforce/use-cases/customer-zero/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "weekly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "help.salesforce.com Help Agent resolution rate",
+  "note": "자사 고객 지원 사이트 AI 해결률·대화 수(주간 카운터는 스크립트 로딩이라 값이 안 보일 수 있음)"
+ },
+ {
+  "id": "fin-customers-salesforce",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T5"
+  ],
+  "name": "Fin customer story: Salesforce",
+  "publisher": "Fin (옛 Intercom)",
+  "url": "https://fin.ai/customers/salesforce",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "Fin Salesforce help site resolution rate",
+  "note": "Salesforce 지원 사이트의 Fin 해결률·CX 점수·적용 범위(언어 확대)"
+ },
+ {
+  "id": "fin-benchmarks",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T5"
+  ],
+  "name": "Fin benchmarks",
+  "publisher": "Fin",
+  "url": "https://fin.ai/benchmarks",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "Fin average resolution rate customers",
+  "note": "고객 평균 해결률·고객 수·주간 해결 건수(업체 발표, 기준일 미표기 주의)"
+ },
+ {
+  "id": "salesforce-earnings",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T5",
+   "S4-T1"
+  ],
+  "name": "Salesforce 분기 실적 보도자료",
+  "publisher": "Salesforce",
+  "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Salesforce fiscal 2027 fourth quarter results Agentforce",
+  "note": "Agentforce 지표(AWU·대화 수). FY27 3분기 보도자료에는 Agentforce ARR 별도 수치 없음"
+ },
+ {
+  "id": "salesforce-state-of-sales",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T1",
+   "S4-T3"
+  ],
+  "name": "Salesforce State of Sales",
+  "publisher": "Salesforce",
+  "url": "https://www.salesforce.com/research/state-of-sales/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S4-M-001",
+   "S4-M-002"
+  ],
+  "how": "fetch",
+  "query": "Salesforce State of Sales 2027 AI agents sellers",
+  "note": "셀러 AI 에이전트 사용률·판매 시간 비중(S4-F-001 판정 근거). 2026판 2026-02-02 게시"
+ },
+ {
+  "id": "zendesk-newsroom",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T5",
+   "S4-T6"
+  ],
+  "name": "Zendesk Newsroom",
+  "publisher": "Zendesk",
+  "url": "https://www.zendesk.com/newsroom/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "Zendesk CX Trends AI agents resolution",
+  "note": "CX Trends 연례 조사(11월)·AI 에이전트 해결률·과금 발표"
+ },
+ {
+  "id": "forrester-cs-blog",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T6"
+  ],
+  "name": "Forrester 고객 서비스 블로그(Predictions)",
+  "publisher": "Forrester",
+  "url": "https://www.forrester.com/blogs/predictions-2027-human-connection-will-be-the-next-battleground-for-customer-success-and-service/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Forrester customer service AI predictions survey",
+  "note": "연말 예측·고객 서비스 일자리 영향 보고서(예측은 사실과 구분)"
+ },
+ {
+  "id": "gong-blog",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T1",
+   "S4-T2"
+  ],
+  "name": "Gong blog / Gong Labs",
+  "publisher": "Gong",
+  "url": "https://www.gong.io/blog/gong-playback-2026",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Gong Labs research AI revenue teams",
+  "note": "영업 대화 집계(연말 Playback)·State of Revenue AI(플랫폼 자체 집계 표시)"
+ },
+ {
+  "id": "cxtoday",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T5",
+   "S4-T6"
+  ],
+  "name": "CX Today",
+  "publisher": "CX Today",
+  "url": "https://cxtoday.com/in-brief/zendesk-ceo-says-ai-resolves-up-to-90-of-support-at-top-customers",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "weekly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "cxtoday AI agent resolution rate contact center",
+  "note": "CS 에이전트 업체 해결률·감원·재채용 보도"
+ },
+ {
+  "id": "calmatters-ab1609",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T6"
+  ],
+  "name": "CalMatters Digital Democracy: AB 1609",
+  "publisher": "CalMatters",
+  "url": "https://calmatters.digitaldemocracy.org/bills/ca_202520260ab1609",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "AB 1609 customer service chatbot human enforcement",
+  "note": "캘리포니아 사람 상담 연결 의무법 상태(2027-01-01 시행)·집행 사례"
+ },
+ {
+  "id": "koreatimes-banking",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T8"
+  ],
+  "name": "Korea Times 금융",
+  "publisher": "The Korea Times",
+  "url": "https://koreatimes.co.kr/business/banking-finance/20261211/banks-grapple-with-calls-from-ai-agents-acting-on-behalf-of-customers",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Korea banks call center AI agents",
+  "note": "은행 콜센터·AI 대리 상담 보도"
+ },
+ {
+  "id": "ajunews-finance",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T8"
+  ],
+  "name": "아주경제 금융",
+  "publisher": "아주경제",
+  "url": "https://www.ajunews.com/view/20261208140600626",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "은행 콜센터 상담 인력 AI 상담",
+  "note": "5대 은행 콜센터 인력 합계 추이"
+ },
+ {
+  "id": "bizwatch-finance",
+  "questions": [
+   "S4"
+  ],
+  "indicators": [
+   "S4-T8",
+   "S4-T6"
+  ],
+  "name": "비즈니스워치 금융",
+  "publisher": "비즈니스워치",
+  "url": "https://news.bizwatch.co.kr/article/finance/2026/10/28/0017/",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "금감원 콜센터 대기시간 민원 AI",
+  "note": "금감원 민원·콜센터 기준, 금융사 AI 상담 관련 보도"
  }
 ]
