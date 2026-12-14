@@ -3330,5 +3330,47 @@
   "how": "search",
   "query": "광주 자율주행 실증도시 투입 대수 시험운전자",
   "note": "투입 대수(연말 120대·2027년 1월 200대 계획)와 시험운전자 탑승 해제 시점"
+ },
+ {
+  "id": "gartner-cio-agenda",
+  "questions": [
+   "I4"
+  ],
+  "indicators": [
+   "I4-T4"
+  ],
+  "name": "Gartner CIO·CEO 조사 보도자료",
+  "publisher": "Gartner",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-19-gartner-survey-finds-only-13-percent-of-cios-say-their-enterprise-has-realized-significant-or-transformational-value-from-ai",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Gartner survey CIOs AI value realized press release",
+  "note": "연례 CIO Agenda(10월 Symposium)와 CEO 조사의 AI 가치 실현·중단 기준 비율"
+ },
+ {
+  "id": "moel-employment-impact",
+  "questions": [
+   "I5"
+  ],
+  "indicators": [
+   "I5-T8"
+  ],
+  "name": "고용노동부 고용영향평가 결과(KDI 경제정보센터 게재)",
+  "publisher": "고용노동부·한국노동연구원",
+  "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291106",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "고용영향평가 결과발표회 고용노동부",
+  "note": "AI 인재양성·스마트공장 등 정책의 고용 효과"
  }
 ]

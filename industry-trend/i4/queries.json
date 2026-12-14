@@ -5,19 +5,25 @@
   "기업 인공지능 이용률 정보화통계 과기정통부",
   "한국은행 생성형 AI 활용률 근로자 생산성",
   "중소기업 AI 도입 실태조사 중기부",
-  "국가 GPU 확보 배분 국가인공지능전략위원회"
+  "국가 GPU 확보 배분 국가인공지능전략위원회",
+  "기업 AI 도입 정체 단계 조사",
+  "경총 AI 도입 실태 CEO 조사"
  ],
  "en": [
   "Census BTOS AI use share of businesses latest",
   "Ramp AI Index adoption month",
   "State of AI survey enterprise scaling agents 2026",
   "New York Times OpenAI summary judgment fair use ruling",
-  "data center delayed canceled 2026 Sightline grid interconnection"
+  "data center delayed canceled 2026 Sightline grid interconnection",
+  "Gartner CIO survey AI value realized",
+  "data center projects halted community opposition quarter"
  ],
  "counter": [
   "companies pause abandon AI projects ROI survey",
   "AI adoption flatlines stall small business",
-  "중소기업 AI 도입 애로 비용 부담 계획 없음"
+  "중소기업 AI 도입 애로 비용 부담 계획 없음",
+  "agentic AI projects abandoned unclear business value survey",
+  "data center project paused financing neocloud"
  ],
  "watch": [
   "미국 인구조사국 BTOS",
@@ -33,6 +39,10 @@
   "과학기술정보통신부",
   "한국은행",
   "중소벤처기업부",
-  "국가인공지능전략위원회"
+  "국가인공지능전략위원회",
+  "Gartner",
+  "Relae",
+  "Nscale",
+  "한국경영자총협회"
  ]
 }

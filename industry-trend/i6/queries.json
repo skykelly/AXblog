@@ -5,19 +5,26 @@
   "광주 자율주행 실증도시 투입 대수",
   "자율주행 시범운행지구 지정 국토교통부",
   "물류센터 자동화 로봇 CJ대한통운 쿠팡",
-  "휴머노이드 현장 실증 투입 공장 물류"
+  "휴머노이드 현장 실증 투입 공장 물류",
+  "휴머노이드 비산업 용도 비중 IDC",
+  "IFR 로봇 밀도 한국 1위"
  ],
  "en": [
   "Waymo weekly paid rides fleet cities",
   "robotaxi fully driverless commercial Baidu Pony.ai WeRide quarter results",
   "Aurora driverless trucks observer quarter",
   "humanoid robot shipments IDC deployment factory",
-  "Walmart Wing Zipline drone deliveries milestone"
+  "Walmart Wing Zipline drone deliveries milestone",
+  "IFR robot density World Robotics manufacturing employees",
+  "WeRide quarterly results robotaxi fleet",
+  "Zoox robotaxi new city Uber launch",
+  "Tesla Optimus production line Fremont"
  ],
  "counter": [
   "robotaxi suspended OR recall OR DMV order",
   "humanoid pilot ended OR stalled OR returned",
-  "dark factory myth lights-out still workers"
+  "dark factory myth lights-out still workers",
+  "humanoid shipments research education non-industrial share"
  ],
  "watch": [
   "Waymo",
@@ -42,6 +49,7 @@
   "서울시",
   "광주광역시",
   "CJ대한통운",
-  "쿠팡"
+  "쿠팡",
+  "Uber"
  ]
 }

@@ -1,3 +1,4 @@
 {"date": "2026-12-13", "cat": "C", "checked": 70, "searches": 0, "opened": 0, "added": 40, "skipped": 1, "flags": 0, "note": "C 보완 조사(10-10~12-13), 질문별 하위 에이전트 5개. 검색·원문 수는 집계하지 않음"}
 {"date": "2026-12-13", "cat": "I", "checked": 77, "searches": 0, "opened": 0, "added": 50, "skipped": 4, "flags": 0, "note": "I 2개월 보완(10-10~12-14): 하위 에이전트 6개, 판정 3(I1-F-002·I1-F-005·I2-F-003 맞음), 레지스트리 77건 신설"}
 {"date": "2026-12-14", "cat": "C", "checked": 0, "searches": 4, "opened": 2, "added": 1, "skipped": 0, "flags": 0, "note": "조사 기간 12-14. 캘린더 0, flags 0, 마감 임박 전망 8건 점검(전날 점검과 변화 없음)"}
+{"date": "2026-12-14", "cat": "I", "checked": 0, "searches": 0, "opened": 0, "added": 10, "skipped": 0, "flags": 0, "note": "I4 반대 근거·I5 국내 직무·I6 자율주행·로봇 밀도 보완(12-14): 신규 10·갱신 4"}
