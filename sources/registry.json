@@ -207,10 +207,12 @@
  {
   "id": "iab-ai-ad-gap",
   "questions": [
-   "C3"
+   "C3",
+   "S3"
   ],
   "indicators": [
-   "C3-T6"
+   "C3-T6",
+   "S3-T7"
   ],
   "name": "IAB/Sonata AI Ad Gap",
   "publisher": "IAB",
@@ -3719,9 +3721,11 @@
  {
   "id": "naver-ir-press",
   "questions": [
+   "S3",
    "S5"
   ],
   "indicators": [
+   "S3-T8",
    "S5-T8"
   ],
   "name": "네이버 실적 보도자료",
@@ -3740,9 +3744,11 @@
  {
   "id": "kakao-ir-press",
   "questions": [
+   "S3",
    "S5"
   ],
   "indicators": [
+   "S3-T8",
    "S5-T8"
   ],
   "name": "카카오 실적 보도자료",
@@ -3784,9 +3790,11 @@
  {
   "id": "wpp-media-tyny",
   "questions": [
+   "S3",
    "S5"
   ],
   "indicators": [
+   "S3-T4",
    "S5-T1"
   ],
   "name": "WPP Media This Year Next Year",
@@ -3805,9 +3813,11 @@
  {
   "id": "dentsu-ad-spend-forecast",
   "questions": [
+   "S3",
    "S5"
   ],
   "indicators": [
+   "S3-T4",
    "S5-T1"
   ],
   "name": "dentsu Global Ad Spend Forecasts",
@@ -4112,5 +4122,205 @@
   "how": "search",
   "query": "인터넷트렌드 검색 점유율 네이버 구글",
   "note": "국내 검색엔진 점유율(월·연간)"
+ },
+ {
+  "id": "meta-ir-earnings",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T4",
+   "S3-T5"
+  ],
+  "name": "Meta 분기 실적 발표·콜 녹취",
+  "publisher": "Meta",
+  "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S3-F-001"
+  ],
+  "how": "fetch",
+  "query": "Meta Reports Fourth Quarter 2026 Results Advantage+ run rate",
+  "note": "광고 매출·노출·단가, 콜의 Advantage+ 연환산·GEM 전환 개선·생성형 AI 도구 이용 광고주 수. 이번 회차에 녹취 PDF는 승인 대기, 보도자료 페이지는 직접 열지 않음(S3-F-001 판정 출처)"
+ },
+ {
+  "id": "alphabet-earnings-call",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T4",
+   "S3-T5"
+  ],
+  "name": "Alphabet 분기 실적 콜",
+  "publisher": "Alphabet",
+  "url": "https://singjupost.com/alphabet-googl-q3-2026-earnings-call-transcript/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Alphabet Q4 2026 earnings call transcript AI Max Performance Max Gemini campaign assets",
+  "note": "Search·YouTube 광고 매출, AI Max·PMax 채택, Gemini 생성 소재 수. 1차 출처는 abc.xyz/investor"
+ },
+ {
+  "id": "naver-ads-press",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T6",
+   "S3-T8"
+  ],
+  "name": "네이버 광고 상품 보도자료(애드부스트·AI 브리핑 광고)",
+  "publisher": "네이버",
+  "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034952",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "네이버 애드부스트 AI 브리핑 광고 AI탭 광고",
+  "note": "AI 광고 상품 출시·확대와 효과 리포트(비교 방식 확인)"
+ },
+ {
+  "id": "gartner-marketing-newsroom",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T1",
+   "S3-T3"
+  ],
+  "name": "Gartner 마케팅 조사 보도자료(CMO Spend Survey 등)",
+  "publisher": "Gartner",
+  "url": "https://gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Gartner CMO Spend Survey 2027 AI share of marketing budget",
+  "note": "CMO Spend Survey(매년 5월 전후): 예산의 매출 비중·AI 배분. S3-F-006 판정용"
+ },
+ {
+  "id": "cmo-survey",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T1",
+   "S3-T2"
+  ],
+  "name": "The CMO Survey",
+  "publisher": "Duke Fuqua·Deloitte·AMA",
+  "url": "https://www.fuqua.duke.edu/duke-fuqua-insights/CMOs-Face-Headwinds-Even-as-Marketing-Value-and-AI-impact-grow",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "The CMO Survey 2027 AI marketing activities",
+  "note": "마케팅 활동 중 AI 비중·AI 성과 체감. 2026년판은 1월 조사·3~4월 공개, 가을판은 확인 안 됨. S3-F-004·005 판정용"
+ },
+ {
+  "id": "warc-ai-creative",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T1",
+   "S3-T7"
+  ],
+  "name": "WARC 데이터·보고서",
+  "publisher": "WARC",
+  "url": "https://www.warc.com/article/more-than-half-expect-operational-scale-in-agentic-ad-buying-next-year-ecbf55c657404d828265ae4135a4a11b",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "WARC generative AI creative effectiveness marketers survey",
+  "note": "AI 크리에이티브 효과·에이전트 광고 구매 조사(IAB Europe 등 인용)"
+ },
+ {
+  "id": "meta-newsroom-ads",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T4",
+   "S3-T5"
+  ],
+  "name": "Meta 광고 제품 발표",
+  "publisher": "Meta",
+  "url": "https://about.fb.com/ltam/news/2026/10/advertising-week-new-york-2026-nuevas-capacidades-de-ia-para-guiar-campanas-y-llegar-a-los-clientes/amp/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Meta Advantage+ AI business assistant agentic ads announcement",
+  "note": "Advantage+·에이전트 광고 기능 발표와 자체 보고 성과"
+ },
+ {
+  "id": "holdco-earnings",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T4"
+  ],
+  "name": "대형 광고 지주사 실적(WPP·Omnicom·Publicis)",
+  "publisher": "WPP 외",
+  "url": "https://www.directorstalkinterviews.com/wp-content/uploads/2026/10/WPP-Third-Quarter-Trading-Update-2026.pdf",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "WPP Omnicom Publicis results AI agentic headcount",
+  "note": "대행사 성장률·구조조정과 AI 플랫폼 언급"
+ },
+ {
+  "id": "haus-research",
+  "questions": [
+   "S3"
+  ],
+  "indicators": [
+   "S3-T6"
+  ],
+  "name": "Haus 증분 실험 리포트",
+  "publisher": "Haus",
+  "url": "https://haus.io/blog-categories/research-reports",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S3-M-007"
+  ],
+  "how": "search",
+  "query": "Haus incrementality report AI Max Performance Max Advantage+",
+  "note": "독립 증분 실험. 이번 기간 새 리포트 미확인(목록 페이지는 이번 회차에 열지 않음)"
  }
 ]
