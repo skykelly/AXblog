@@ -412,11 +412,13 @@
  {
   "id": "salesforce-shopping-index",
   "questions": [
-   "C1"
+   "C1",
+   "S2"
   ],
   "indicators": [
    "C1-T5",
-   "C1-T6"
+   "C1-T6",
+   "S2-T2"
   ],
   "name": "Salesforce Shopping Index / Cyber Week 결과",
   "publisher": "Salesforce",
@@ -545,10 +547,13 @@
  {
   "id": "openai-news",
   "questions": [
-   "C1"
+   "C1",
+   "S2"
   ],
   "indicators": [
-   "C1-T7"
+   "C1-T7",
+   "S2-T4",
+   "S2-T5"
   ],
   "name": "OpenAI News (ChatGPT 커머스·결제)",
   "publisher": "OpenAI",
@@ -1340,11 +1345,13 @@
  {
   "id": "kakao-earnings",
   "questions": [
-   "C2"
+   "C2",
+   "S2"
   ],
   "indicators": [
+   "C2-T2",
    "C2-T7",
-   "C2-T2"
+   "S2-T8"
   ],
   "name": "카카오 분기 실적 보도자료",
   "publisher": "Kakao",
@@ -1365,11 +1372,13 @@
  {
   "id": "kr-agent-access-coverage",
   "questions": [
-   "C2"
+   "C2",
+   "S2"
   ],
   "indicators": [
    "C2-T6",
-   "C2-T7"
+   "C2-T7",
+   "S2-T8"
   ],
   "name": "바이라인네트워크 AI 에이전트 보도",
   "publisher": "바이라인네트워크",
@@ -1480,10 +1489,12 @@
  {
   "id": "visa-ir",
   "questions": [
-   "C2"
+   "C2",
+   "S2"
   ],
   "indicators": [
-   "C2-T3"
+   "C2-T3",
+   "S2-T4"
   ],
   "name": "Visa 투자자 뉴스",
   "publisher": "Visa",
@@ -1575,12 +1586,15 @@
  {
   "id": "walmart-earnings-agents",
   "questions": [
-   "C2"
+   "C2",
+   "S2"
   ],
   "indicators": [
    "C2-T5",
    "C2-T6",
-   "C2-T8"
+   "C2-T8",
+   "S2-T1",
+   "S2-T6"
   ],
   "name": "Walmart 실적·에이전트 보도",
   "publisher": "Adweek·PYMNTS·TechCrunch",
@@ -3372,5 +3386,460 @@
   "how": "search",
   "query": "고용영향평가 결과발표회 고용노동부",
   "note": "AI 인재양성·스마트공장 등 정책의 고용 효과"
+ },
+ {
+  "id": "google-shopping-blog",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T2",
+   "S2-T6"
+  ],
+  "name": "Google Shopping 블로그(UCP·체크아웃)",
+  "publisher": "Google",
+  "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "site:blog.google UCP checkout expands",
+  "note": "UCP 결제 지면(YouTube·AI Mode·Gemini)·국가·연동 플랫폼, 판매 당사자 구조"
+ },
+ {
+  "id": "google-canada-blog",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T2"
+  ],
+  "name": "Google 국가별 블로그(캐나다 등)",
+  "publisher": "Google",
+  "url": "https://blog.google/intl/en-ca/products/explore-get-answers/a-new-way-to-shop-introducing-a-more-intuitive-agentic-shopping-experience-for-consumers-and-retailers-in-canada/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Google AI Mode agentic checkout UCP launch Canada OR Australia OR UK OR India",
+  "note": "미국 밖 UCP 결제 출시 국가·참여 유통사(S2-F-004 근거)"
+ },
+ {
+  "id": "visa-earnings-call",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T4"
+  ],
+  "name": "Visa 실적 콜 녹취",
+  "publisher": "Benzinga 등",
+  "url": "https://www.benzinga.com/node/62641564",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Visa earnings call transcript agentic AI partners live production",
+  "note": "운영 중 AI 파트너 수(10월 약 50곳), 에이전트 거래 규모 언급"
+ },
+ {
+  "id": "mastercard-earnings",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T4"
+  ],
+  "name": "Mastercard 분기 실적",
+  "publisher": "Mastercard",
+  "url": "https://www.mastercard.com/am/en/news-and-trends/stories/2026/mastercard-earnings-report-for-q3-2026.html",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Mastercard earnings Agent Pay agentic transactions",
+  "note": "Agent Pay 거래·발급사 수치 공개 여부, 파트너(OpenAI·Shopify)"
+ },
+ {
+  "id": "shopify-investors",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T2",
+   "S2-T5"
+  ],
+  "name": "Shopify 분기 실적",
+  "publisher": "Shopify",
+  "url": "https://www.shopify.com/investors/press-releases/shopify-sustains-rapid-growth-with-revenue-up-32-and-free-cash-flow-margin-of-22",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Shopify quarter results AI orders agentic GMV",
+  "note": "GMV와 콜의 AI 경유 주문·트래픽 배수(3분기 주문 3.3배, 트래픽 2.6배)"
+ },
+ {
+  "id": "shopify-agentic-blog",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T5"
+  ],
+  "name": "Shopify 에이전틱 채널 안내",
+  "publisher": "Shopify",
+  "url": "https://www.shopify.com/au/enterprise/blog/muse-shop-pay",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Shopify agentic storefronts Shop Pay new AI channel merchants economics",
+  "note": "새 AI 채널(Muse 등) 자동 등록, 판매자 수수료·판매 당사자 조건"
+ },
+ {
+  "id": "meta-earnings-call",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T5",
+   "S2-T1"
+  ],
+  "name": "Meta 실적 콜 녹취",
+  "publisher": "Meta",
+  "url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "Meta earnings call transcript Muse commerce fee",
+  "note": "Muse 거래 수수료 요율·쇼핑 이용 비중·Personal Agent Protocol"
+ },
+ {
+  "id": "fsc-ax-agent-payment",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T8"
+  ],
+  "name": "금융위 AI 에이전트 결제 제도화 보도",
+  "publisher": "파이낸셜뉴스 등",
+  "url": "https://www.fnnews.com/news/202612011412162879",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "금융위원회 AI 에이전트 지급 이체 실증 샌드박스 지급지시업",
+  "note": "2027년 에이전트 지급·이체 실증 단계, 금결원 결제 실증 참여사"
+ },
+ {
+  "id": "kr-card-agent-pay",
+  "questions": [
+   "S2"
+  ],
+  "indicators": [
+   "S2-T8",
+   "S2-T4"
+  ],
+  "name": "국내 카드사 에이전트 결제 보도",
+  "publisher": "시대신문 등",
+  "url": "https://www.sidae.com/article/2026112014265883061",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "카드사 AI 에이전트 결제 실증 출시 신한카드 KB국민카드 비자 마스터카드",
+  "note": "카드사별 실증·출시 시점(목표 2027년 상반기)"
+ },
+ {
+  "id": "salesforce-newsroom-earnings",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T2",
+   "S5-T4",
+   "S5-T5",
+   "S5-T6"
+  ],
+  "name": "Salesforce 실적·보도자료",
+  "publisher": "Salesforce",
+  "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S5-E-010"
+  ],
+  "how": "search",
+  "query": "Salesforce fiscal 2027 fourth quarter results Agentforce",
+  "note": "Agentforce ARR 공개 여부, 에이전트 작업 단위, 가격·인수(Braze·Cresta) 발표"
+ },
+ {
+  "id": "hubspot-ir",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T2",
+   "S5-T4",
+   "S5-T5",
+   "S5-T6"
+  ],
+  "name": "HubSpot 분기 실적(8-K)",
+  "publisher": "HubSpot",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001404655/000119312526447249/hubs-ex99_1.htm",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "HubSpot reports Q4 2026 results",
+  "note": "매출 증가율·가이던스, 통화에서 에이전트 사용 비중·해결 건수·크레딧 소비"
+ },
+ {
+  "id": "klaviyo-ir",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T6"
+  ],
+  "name": "Klaviyo 분기 실적(8-K)",
+  "publisher": "Klaviyo",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001835830/000183583026000045/confidentialfiscalq32026ea.htm",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Klaviyo fourth quarter 2026 financial results",
+  "note": "매출 증가율, NRR, AI 에이전트(Composer·고객 서비스 에이전트) 수치"
+ },
+ {
+  "id": "braze-ir",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T6"
+  ],
+  "name": "Braze 분기 실적(8-K)",
+  "publisher": "Braze",
+  "url": "https://www.sec.gov/Archives/edgar/data/0001676238/000167623826000047/a20261031-brazeincxq327ear.htm",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Braze fiscal fourth quarter 2027 results Salesforce acquisition",
+  "note": "Salesforce 인수 진행 중(완료 FY2028). 매출·NRR·인수 완료 공시"
+ },
+ {
+  "id": "sprinklr-newsroom",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T6"
+  ],
+  "name": "Sprinklr 분기 실적",
+  "publisher": "Sprinklr",
+  "url": "https://www.sprinklr.com/newsroom/sprinklr-announces-third-quarter-fiscal-2027-results/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Sprinklr fourth quarter fiscal 2027 results",
+  "note": "총매출·구독·서비스 매출, AI 네이티브 SKU ARR 언급"
+ },
+ {
+  "id": "meta-ir",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T1"
+  ],
+  "name": "Meta 분기 실적",
+  "publisher": "Meta",
+  "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/default.aspx",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "Meta Reports Fourth Quarter 2026 Results Advantage+",
+  "note": "광고 매출·노출·단가, 통화에서 Advantage+ 연환산 매출(S5-F-003)"
+ },
+ {
+  "id": "naver-ir-press",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T8"
+  ],
+  "name": "네이버 실적 보도자료",
+  "publisher": "NAVER",
+  "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034879",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "네이버 4분기 실적 광고 매출 AI 에이전트 성과형 광고",
+  "note": "광고 매출·증가율(표는 이미지라 보도로 확인), 성과형 과금·AI탭 광고·에이전트 수익화"
+ },
+ {
+  "id": "kakao-ir-press",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T8"
+  ],
+  "name": "카카오 실적 보도자료",
+  "publisher": "카카오",
+  "url": "https://www.kakaocorp.com/page/detail/12190",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "카카오 4분기 실적 톡비즈 광고형 매출 카나나 AI",
+  "note": "톡비즈 광고형·거래형 매출, AI 서비스 이용자·수익화 시점"
+ },
+ {
+  "id": "gartner-newsroom-marketing",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T7"
+  ],
+  "name": "Gartner 마케팅 보도자료",
+  "publisher": "Gartner",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-11-19-gartner-survey-finds-91-percent-of-c-level-executives-expect-ai-to-perform-at-least-25-percent-of-cmo-responsibilities-within-two-years1",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [
+   "S5-M-008"
+  ],
+  "how": "search",
+  "query": "Gartner CMO spend survey AI marketing budget",
+  "note": "연례 CMO Spend Survey(5월) 예산 대비 AI 비중, CMO 조사"
+ },
+ {
+  "id": "wpp-media-tyny",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T1"
+  ],
+  "name": "WPP Media This Year Next Year",
+  "publisher": "WPP Media(보도: Marketing Dive)",
+  "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "WPP Media This Year Next Year forecast generative search advertising",
+  "note": "6월·12월 발표. 세계 광고 매출 전망, 생성형 검색 광고 규모"
+ },
+ {
+  "id": "dentsu-ad-spend-forecast",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T1"
+  ],
+  "name": "dentsu Global Ad Spend Forecasts",
+  "publisher": "dentsu",
+  "url": "https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "search",
+  "query": "dentsu Global Ad Spend Forecasts algorithmic share",
+  "note": "5월·12월 발표. 디지털 비중, 알고리즘 기반 광고 비중(2027년 75%)"
+ },
+ {
+  "id": "ishares-igv",
+  "questions": [
+   "S5"
+  ],
+  "indicators": [
+   "S5-T6"
+  ],
+  "name": "iShares Expanded Tech-Software ETF(IGV)",
+  "publisher": "BlackRock",
+  "url": "https://www.ishares.com/us/products/239771/ishares-north-american-tech-software-etf",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "weekly",
+  "next_release": null,
+  "last_checked": "2026-12-14",
+  "last_record": [],
+  "how": "fetch",
+  "query": "IGV year to date return",
+  "note": "연초 대비 수익률(S5-F-006, 12월 31일 판정). 페이지가 캐시돼 갱신이 늦을 수 있음"
  }
 ]
