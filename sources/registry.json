@@ -3848,11 +3848,13 @@
   "lang": "en",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-16",
+  "last_record": [
+   "S5-F-006"
+  ],
   "how": "fetch",
   "query": "IGV year to date return",
-  "note": "연초 대비 수익률(S5-F-006, 12월 31일 판정). 페이지가 캐시돼 갱신이 늦을 수 있음"
+  "note": "12-14 NAV YTD -9.18%"
  },
  {
   "id": "openai-chatgpt-ads-news",
@@ -4315,13 +4317,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-16",
   "last_record": [
    "S3-M-007"
   ],
   "how": "search",
   "query": "Haus incrementality report AI Max Performance Max Advantage+",
-  "note": "독립 증분 실험. 이번 기간 새 리포트 미확인(목록 페이지는 이번 회차에 열지 않음)"
+  "note": "2026-07 재분석은 증분 기여 설정 비교만"
  },
  {
   "id": "gartner-newsroom",
@@ -4340,11 +4342,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-16",
+  "last_record": [
+   "S4-E-013"
+  ],
   "how": "fetch",
   "query": "Gartner survey customer service leaders OR sales",
-  "note": "Customer Service·Sales 분류 보도자료(설문 n·기간 명시)에서 사람 연결·감원·ROI·구매자 조사 수치"
+  "note": "12-14 개인 AI 25% 예측"
  },
  {
   "id": "salesforce-customer-zero",
@@ -4558,11 +4562,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-16",
+  "last_record": [
+   "S4-E-008"
+  ],
   "how": "fetch",
   "query": "AB 1609 customer service chatbot human enforcement",
-  "note": "캘리포니아 사람 상담 연결 의무법 상태(2027-01-01 시행)·집행 사례"
+  "note": "제733장·조문 확인(벌금·대기 상한)"
  },
  {
   "id": "koreatimes-banking",
@@ -4600,11 +4606,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-16",
   "last_record": [],
   "how": "search",
   "query": "은행 콜센터 상담 인력 AI 상담",
-  "note": "5대 은행 콜센터 인력 합계 추이"
+  "note": "새 값 없음(S4-M-012와 동일)"
  },
  {
   "id": "bizwatch-finance",
