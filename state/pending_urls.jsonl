@@ -27,3 +27,9 @@
 {"q": "S4", "added": "2026-12-14", "status": "대기", "id": "cand-11 (한국소비자원 AI 에이전트 응대 방침)", "url": "https://www.khan.co.kr/article/202612080600071", "reason": "승인 대기"}
 {"q": "S4", "added": "2026-12-14", "status": "대기", "id": "registry: sierra-blog", "url": "https://sierra.ai/blog", "reason": "승인 대기"}
 {"q": "S4", "added": "2026-12-14", "status": "대기", "id": "registry: salesforce-ir", "url": "https://investor.salesforce.com/news/default.aspx", "reason": "승인 대기(다음 실적일 확인용)"}
+{"q": "L1", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://www.asiatime.co.kr/article/20261206500005", "reason": "robots 차단"}
+{"q": "L3", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://www.lg.co.kr/media/release/30719", "reason": "LG이노텍 3분기 실적 보도자료, 외부 S3 리다이렉트로 열지 못함(L3-M-008 B등급 근거)"}
+{"q": "L4", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://v.daum.net/v/20260527175602742", "reason": "robots 차단(L4-M-001·M-002 원문)"}
+{"q": "L4", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://www.lg.co.kr/media/release/30748", "reason": "리다이렉트로 열지 못함"}
+{"q": "L6", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://supple.kr/news/cmxmqv23y7kphvrxhjjj9fz36", "reason": "Elorian AI 투자, C등급 단독이라 A/B 원문 확인 필요"}
+{"q": "L6", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://news.bizwatch.co.kr/article/industry/2026/11/10/0002", "reason": "열지 못함"}

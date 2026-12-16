@@ -1,0 +1,35 @@
+{
+ "question": "L1",
+ "ko": [
+  "LG전자 AI 데이터센터 냉각 수주 CDU 칠러 공급 계약",
+  "LG에너지솔루션 데이터센터 ESS BESS 빅테크 공급 계약",
+  "LG CNS 데이터센터 DBO 수주 AI 데이터센터 구축",
+  "LG유플러스 파주 AIDC 고객 확보 매출",
+  "LG전자 ES사업본부 실적 냉각 수주액"
+ ],
+ "en": [
+  "LG Electronics AI data center cooling order CDU chiller",
+  "LG Energy Solution BESS data center hyperscaler supply agreement",
+  "LG CNS data center build operate contract AI",
+  "LG Uplus Paju AI data center customer",
+  "LG Microsoft data center cooling supply deal"
+ ],
+ "counter": [
+  "LG CDU supply contract delayed OR not signed",
+  "Vertiv Schneider liquid cooling market share CDU competition",
+  "LG data center cooling revenue small share"
+ ],
+ "watch": [
+  "LG전자 뉴스룸·IR (ES사업본부)",
+  "LG에너지솔루션 뉴스룸·IR",
+  "LG CNS 뉴스룸·IR",
+  "LG유플러스 뉴스룸·IR",
+  "LG 그룹 보도자료(lg.co.kr/media/release)",
+  "DART 공시(LG전자·LG에너지솔루션·LG CNS·LG유플러스)",
+  "NVIDIA DSX AI Factory Marketplace",
+  "Microsoft",
+  "Air Control Concept(AIR)",
+  "Vertiv",
+  "Schneider Electric"
+ ]
+}
