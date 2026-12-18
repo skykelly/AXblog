@@ -58,7 +58,8 @@ _legend = "".join(f'<li><span class="ck {KIND_CLS[k]}">{E(k)}</span>{E(KIND_DEF[
 
 CHANGES_CSS = """
 .chgpage { max-width: 860px; margin: 0 auto; padding: 24px 20px 64px; display: flex; flex-direction: column; gap: 14px; }
-.chgpage > * { margin-block: 0; }
+.chgpage > * { margin-block: 0; min-width: 0; }
+.day { overflow-wrap: anywhere; }
 .chgpage h1 { font: 800 clamp(26px, 4vw, 34px)/1.25 var(--serif, 'Noto Serif KR', serif); margin: 8px 0 0; text-wrap: balance; }
 .chgpage .lead { color: var(--muted); margin: 0; max-width: 62ch; line-height: 1.7; }
 .legend { list-style: none; margin: 6px 0 0; padding: 14px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px 20px; border-block: 1px solid var(--rule); font-size: 13px; color: var(--muted); }
