@@ -1,5 +1,6 @@
-"""records.jsonl → 기준 아티클 HTML (S5 R1).
-순서: 한 줄 답 → 해석 → 주요 사건 → 전망 → 영역별 주도 기업과 조건 순위 → 핵심 지표 → 미확인·경고
+"""records.jsonl → 아티클 HTML (S5 R2 딥리서치 회차, 2026-12-19).
+R1 보관본(article_r1.html·signal_r1.json)은 다시 만들지 않는다.
+순서: 한 줄 답(+R1 대비 바뀐 판정) → 해석 → 주요 사건 → 전망 → 영역별 주도 기업과 조건 순위 → 핵심 지표 → 미확인·경고
 """
 import json, html, re, sys
 from pathlib import Path
@@ -20,36 +21,54 @@ TITLE = "영업·마케팅 AI 예산은 누가 가져가고, 무엇이 도입을
 QUESTION = "어떤 기업과 제품이 영업·마케팅 예산과 고객 접점을 확보하고 있으며, 도입 확대와 수익성을 결정하는 조건은 무엇인가?"
 
 # 1. 한 줄 답 ----------------------------------------------------------
-ONE_LINE = ("2026년 10월 현재 영업·마케팅 AI 예산과 고객 접점을 가장 크게 확보한 곳은 광고 플랫폼이다. Meta Advantage+ 하나가 연환산 750억 달러로 Salesforce Agentforce(15억 달러)의 50배다. "
-            "CRM 기존 강자는 AI 매출을 빠르게 키우지만 아직 전체 매출의 3% 수준이고, 고객 서비스 AI에서는 Sierra 같은 신생 기업이 기업가치 150억 달러로 빠르게 치고 올라온다. "
-            "도입 확대를 가르는 조건은 성과 증명이며, 그래서 과금이 좌석에서 해결·성과당으로 옮겨가고 있다.")
-ONE_LINE_BASIS = ["S5-I-001", "S5-I-002", "S5-I-003", "S5-I-004", "S5-I-006"]
+ONE_LINE = ("2026년 12월 현재 영업·마케팅 AI 예산과 고객 접점을 가장 크게 확보한 곳은 여전히 광고 플랫폼이다. Meta의 3분기 광고 매출은 630억 달러로 26% 늘었고, AI 답변 속 광고(ChatGPT 하루 매출 연환산 30억 달러)는 이제 시작 단계다. "
+            "CRM 강자는 AI 매출 수치 대신 인수로 영역을 넓히고(Salesforce의 Fin·Braze·Cresta), 고객 서비스 AI에서는 Sierra가 기업가치 300억 달러로 커졌다. "
+            "도입을 가르는 조건은 여전히 성과 증명이다. 과금은 해결·행동 단위로 잘게 나뉘고, 좌석에 기대는 SaaS의 성장 전망은 낮아졌다(HubSpot 4분기 12%, Adobe ARR 약 3%).")
+ONE_LINE_BASIS = ["S5-I-001", "S5-I-002", "S5-I-003", "S5-I-004", "S5-I-005", "S5-I-006"]
 ANSWER_ROWS = [
-    ("광고·미디어 AI", "Meta·Google이 굳혔다. Advantage+ 연환산 750억 달러, AI Max 광고주 50만 곳. 한국은 네이버(광고 성장의 60% 이상이 AI 덕).", ["S5-M-001", "S5-M-009"]),
-    ("CRM·영업", "Salesforce·HubSpot이 AI 매출을 키우는 중. Agentforce 연환산 15억 달러(AI·데이터 합계 약 40억 달러), HubSpot 에이전트 8,000~10,000곳 도입.", ["S5-M-002", "S5-M-005"]),
-    ("고객 서비스 AI", "신생 기업이 경합. Sierra 기업가치 150억 달러·Fortune 50의 40% 이상, Decagon 45억 달러.", ["S5-M-003"]),
-    ("과금", "좌석 → 사용량 → 성과. HubSpot 해결 대화당 0.5달러, Sierra 해결당 약 1.5달러, Salesforce 해결당 과금 출시.", ["S5-M-004", "S5-E-006"]),
-    ("수익성 위협", "좌석 과금 약화 우려로 소프트웨어 시가총액 약 2조 달러 감소(집계). 실적은 아직 버티는 중.", ["S5-M-006", "S5-E-008"]),
+    ("광고·미디어 AI", "Meta·Google이 굳혔다. Meta 3분기 광고 매출 +26%. 구글 검색 매출 증가율은 12%로 낮아졌고 AI Mode 수익화는 낮다. 한국은 네이버 광고 +5.5%, 성과형 과금 전환 예고.", ["S5-M-018", "S5-M-019", "S5-M-015", "S5-E-015"]),
+    ("CRM·영업", "Salesforce는 Agentforce 연환산 매출 대신 작업 단위(분기 72억)를 공개하고 Fin·Braze·Cresta 인수로 넓힌다. HubSpot 4분기 성장 전망 12%.", ["S5-E-010", "S5-E-018", "S5-E-011", "S5-M-012"]),
+    ("고객 서비스 AI", "신생 기업과 CRM이 경합. Sierra 기업가치 300억 달러·연환산 4억 달러 이상, Salesforce는 Fin 인수를 마쳤다.", ["S5-M-011", "S5-E-018"]),
+    ("과금", "좌석 → 사용량 → 성과·행동. Zendesk 결과당 과금, Salesforce 외부 에이전트 행동당 0.01~0.1달러, Microsoft 작업 난이도별 크레딧.", ["S5-E-012", "S5-E-013", "S5-E-017"]),
+    ("수익성 위협", "좌석에 기대는 SaaS의 성장 전망이 낮아졌다(HubSpot 4분기 12%, Adobe FY2027 ARR 약 3%). Klaviyo·Braze는 20%대 성장 유지.", ["S5-M-012", "S5-M-010", "S5-M-013"]),
 ]
 answer_rows = "".join(f'<div class="arow"><dt>{E(k)}</dt><dd>{E(v)} {tags(ids)}</dd></div>' for k, v, ids in ANSWER_ROWS)
 
+# 1-1. R1 대비 바뀐 판정 ---------------------------------------------
+R1_ONE_LINE = ("2026년 10월 현재 영업·마케팅 AI 예산과 고객 접점을 가장 크게 확보한 곳은 광고 플랫폼이다. Meta Advantage+ 하나가 연환산 750억 달러로 Salesforce Agentforce(15억 달러)의 50배다. "
+               "CRM 기존 강자는 AI 매출을 빠르게 키우지만 아직 전체 매출의 3% 수준이고, 고객 서비스 AI에서는 Sierra 같은 신생 기업이 기업가치 150억 달러로 빠르게 치고 올라온다. "
+               "도입 확대를 가르는 조건은 성과 증명이며, 그래서 과금이 좌석에서 해결·성과당으로 옮겨가고 있다.")
+CHANGES = [
+    ("한 줄 답", R1_ONE_LINE, ONE_LINE,
+     "최대 승자(광고 플랫폼)와 핵심 조건(성과 증명)은 같다. Salesforce가 Agentforce 연환산 매출을 공개하지 않고 인수로 넓혔고, Sierra 기업가치가 두 배가 됐으며, 좌석 의존 SaaS의 성장 전망이 낮아져 문장을 바꿨다.",
+     ["S5-E-010", "S5-E-018", "S5-M-011", "S5-M-012", "S5-M-010"]),
+    ("영역별 방향", "굳어짐 1 · 경합 3 · 흔들림 1", "굳어짐 1 · 경합 3 · 흔들림 1 (유지)",
+     "광고·미디어 AI는 Meta 광고 +26%로 굳어짐 유지. 구글 검색 둔화와 ChatGPT 광고 진입은 선두를 바꿀 규모가 아니다. CRM·고객 서비스는 인수와 신생 기업 성장이 함께 진행돼 경합 유지.",
+     ["S5-M-018", "S5-M-019", "S5-M-016", "S5-M-011", "S5-E-018"]),
+    ("조건 순위", "① 성과 증명 ② 성과당 과금 ③ 기존 상품 내장 ④ 좌석 과금 약화 ⑤ 신생 기업의 속도", "같음 (유지)",
+     "좌석 과금 약화가 시장 평가에서 실적 전망으로 옮겨 왔지만, 성과 증명과 성과당 과금을 넘을 만큼 여러 영역에서 수치로 확인되지는 않았다.",
+     ["S5-M-012", "S5-M-010", "S5-M-013", "S5-E-012"]),
+]
+change_rows = "".join(f"""<tr><td class="tgt">{E(k)}</td><td class="muted">{E(b)}</td><td>{E(a)}</td><td>{E(w)} {tags(ids)}</td></tr>""" for k, b, a, w, ids in CHANGES)
+
+
 # 2. 해석 --------------------------------------------------------------
 NARRATIVE = [
-    ("영업·마케팅 AI의 돈은 광고 플랫폼으로 가장 많이 간다. Meta의 AI 광고 묶음 Advantage+는 연환산 750억 달러, 구글 AI Max는 광고주 50만 곳이다. AI가 광고 상품 안에 들어 있어 기업이 따로 'AI 도구'를 살 필요 없이 퍼진다. "
-     "한국도 같다. 네이버는 광고 성장의 60% 이상을 AI 최적화 덕으로 돌렸다.",
-     ["S5-M-001", "S5-M-009", "S5-I-001", "S5-I-008"]),
-    ("CRM 기존 강자는 AI를 데이터와 묶어 판다. Salesforce Agentforce의 연환산 매출은 15억 달러로 연 매출의 약 3%지만, AI·데이터를 합치면 40억 달러에 가깝다. 한 분기에 실제 운영 유료 고객 2,000곳을 더했다. "
-     "HubSpot도 고객 응대 에이전트 8,000곳, 영업 에이전트 1만 곳 넘게 켜졌다.",
-     ["S5-M-002", "S5-M-005", "S5-E-008", "S5-I-002"]),
-    ("고객 서비스 AI는 신생 기업이 가장 빠르게 자리를 넓히는 영역이다. Sierra는 2026년 5월 기업가치 150억 달러를 넘어 1년 반 새 세 배가 됐고, Fortune 50의 40% 이상을 고객으로 확보했다. Decagon도 45억 달러를 인정받았다. "
-     "AI 검색 노출 측정처럼 새로 생긴 영역에서도 Profound가 유니콘이 됐다.",
-     ["S5-M-003", "S5-E-005", "S5-E-001", "S5-E-003", "S5-I-003"]),
-    ("과금 방식이 경쟁의 축이 됐다. HubSpot은 4월 고객 응대 에이전트를 해결 대화당 0.5달러로, 영업 에이전트를 추천 리드당 1달러로 바꿨고, Salesforce도 해결당 과금을 냈다. Sierra는 처음부터 해결당 약 1.5달러를 받는다. "
-     "효과가 증명되지 않은 상황에서 구매자의 위험을 공급자가 나눠 지는 방식이다.",
-     ["S5-M-004", "S5-E-004", "S5-E-006", "S5-I-004", "S5-I-006"]),
-    ("시장은 기존 SaaS의 수익성 약화를 먼저 가격에 반영했다. AI 에이전트가 좌석 수요를 줄일 것이라는 우려로 소프트웨어 시가총액 약 2조 달러가 줄었다는 집계가 나왔고, HubSpot은 고점 대비 70~80% 빠졌다. "
-     "그러나 Salesforce 실적에서는 좌석이 늘고 이탈이 최저였으며, Adobe의 AI 중심 매출은 150% 넘게 늘었다. 실적과 시장 평가 사이의 괴리가 크다. 마케팅 예산은 매출의 7.8%로 그대로라, AI 예산은 기존 지출을 대체하며 자란다.",
-     ["S5-M-006", "S5-M-007", "S5-M-008", "S5-E-002", "S5-I-005", "S5-I-007"]),
+    ("영업·마케팅 AI의 돈은 여전히 광고 플랫폼으로 가장 많이 간다. Meta의 3분기 광고 매출은 630억 달러로 26% 늘었고, 광고 노출은 10%, 광고당 가격은 14% 올랐다. 7월 분기 Advantage+는 연환산 750억 달러였다. "
+     "dentsu는 2027년 상위 12개 시장 광고비의 75%가 알고리즘 구동 매체로 집행될 것으로 봤다. AI 답변 속 광고는 이제 시작 단계다. ChatGPT 광고는 하루 매출 연환산 30억 달러이고, 구글은 AI Mode의 수익화가 아직 낮다고 밝혔다.",
+     ["S5-M-018", "S5-M-001", "S5-M-020", "S5-M-016", "S5-M-019", "S5-I-001"]),
+    ("CRM 기존 강자는 AI 영역을 인수로 넓힌다. Salesforce는 9월 Fin(구 Intercom) 인수를 마쳤고 10~11월 Braze(약 57억 달러)·Cresta 인수를 발표했다. 12월 실적에서는 Agentforce 연환산 매출 대신 에이전트 작업 단위(분기 72억)를 공개했다. "
+     "ServiceNow는 올해 AI 계약가치 목표를 10억 달러에서 17억 달러로 올렸다. HubSpot은 3분기 17% 성장했지만 4분기 전망을 12%로 낮췄다.",
+     ["S5-E-018", "S5-E-011", "S5-E-014", "S5-E-010", "S5-M-021", "S5-M-012", "S5-I-002"]),
+    ("고객 서비스 AI는 신생 기업과 기존 강자가 가장 치열하게 맞붙는 영역이다. Sierra는 11월 17억 5천만 달러를 유치해 기업가치 300억 달러가 됐고, 회사가 밝힌 연환산 매출은 4억 달러 이상이다. "
+     "Fin은 고객 3만 곳 이상, 평균 해결률 76%다. 한국에서는 채널톡이 ARR 500억 원, AI 상담 에이전트의 월평균 해결 130만 건을 밝혔다.",
+     ["S5-M-011", "S5-E-018", "S5-M-017", "S5-I-003"]),
+    ("과금은 좌석에서 사용량을 거쳐 성과·행동 단위로 잘게 나뉜다. Zendesk는 11월 AI가 해결한 건·완료한 작업에만 과금하는 플랫폼을 냈다. Salesforce는 외부 AI 에이전트의 데이터 접근에 행동당 0.01~0.1달러를 매기기로 했고, Microsoft는 2027년 1월부터 작업 난이도별 크레딧을 적용한다. "
+     "네이버도 광고 과금을 클릭·키워드에서 구매·거래 성과 중심으로 바꾸겠다고 밝혔다.",
+     ["S5-E-012", "S5-E-013", "S5-E-017", "S5-E-015", "S5-I-004"]),
+    ("좌석 과금 약화 우려는 시장 평가에서 실적 전망으로 옮겨 왔다. Adobe는 2027회계연도 ARR 증가율을 약 3%로 제시했고, AI-first 매출은 4억 5천만 달러 이상으로 3배 넘게 늘었다. "
+     "반면 Klaviyo(25%)·Braze(24%)·ServiceNow 구독 매출(21%)은 20%대 성장을 유지했고, Sprinklr는 매출이 2% 줄었다. 한국은 3분기 네이버 광고 매출이 5.5%, 카카오 톡비즈 광고형 매출이 11% 늘었고, 네이버는 AI 투자로 영업이익이 20.9% 줄었다.",
+     ["S5-M-010", "S5-M-013", "S5-M-021", "S5-M-015", "S5-I-005", "S5-I-007", "S5-I-008"]),
 ]
 narrative_html = "".join(para(t, ids) for t, ids in NARRATIVE)
 DIR = {"강화": "up", "약화": "down", "중립": "flat"}
@@ -58,15 +77,15 @@ irows = "".join(f"""<tr id="{E(r['id'])}"><td><span class="dir {DIR[r['direction
   for r in recs if r["type"] == "해석")
 
 # 3. 주요 사건 (최신순) ------------------------------------------------
-EVENTS_LEAD = ("올해는 두 흐름이 동시에 움직였다. 2월 소프트웨어 주식 급락으로 좌석 과금의 미래가 의심받는 사이, 4~6월 HubSpot·Salesforce가 해결당 과금으로 돌아섰고 Sierra는 기업가치를 세 배로 키웠다. "
-               "여름 실적 시즌에는 Meta Advantage+ 750억 달러, Agentforce 15억 달러, Adobe AI 중심 매출 150% 성장이 발표됐다.")
+EVENTS_LEAD = ("9~12월에는 기존 강자의 인수와 과금 개편이 이어졌다. Salesforce는 Fin 인수를 마치고 Braze·Cresta 인수를 발표했고, 12월 실적에서는 Agentforce 연환산 매출 대신 작업 단위를 공개했다. "
+               "Zendesk·Salesforce·Microsoft가 결과·행동·난이도 단위 과금을 내놓았고, 네이버는 성과형 광고 전환을 예고했다.")
 events = sorted([r for r in recs if r["type"] == "사건" and r.get("verified")], key=lambda r: r["date"], reverse=True)
 erows = "".join(f"""<li id="{E(r['id'])}"><time>{E(r['date'])}</time><div><b>{E(r['actor'])}</b> {E(r['statement'])}
   <div class="src">{src_links(r)} <code>{E(r['id'])}</code></div></div></li>""" for r in events)
 
 # 4. 전망 --------------------------------------------------------------
-FORECAST_LEAD = ("2027년 말을 기준으로 두 시나리오를 세웠다. 갈림길은 성과당 과금이 도입 문턱을 낮춰 기존 CRM과 AI 신생 기업이 함께 크는지, "
-                 "아니면 광고 플랫폼이 예산을 흡수하고 독립 SaaS의 수익성이 깎이는지다. 가장 이른 신호는 12월 Salesforce·Adobe 실적이다.")
+FORECAST_LEAD = ("2027년 말 기준 두 시나리오는 유지한다. 세부 전망 6개 중 2개가 맞았고(Zendesk 해결당 과금, Sierra 연환산 3억 달러), 2개는 회사가 지표를 공개하지 않거나 정의를 바꿔 판정 불가가 됐다. "
+                 "다음 신호는 IGV 연말 종가, 2월 Meta 4분기 실적, 6월 Adobe 2분기 ARR, ChatGPT 광고 매출이다.")
 scen = sorted([r for r in recs if r["type"] == "전망" and r.get("scenario")], key=lambda r: 0 if r["scenario"] == "낙관" else 1)
 scen_html = ""
 for r in scen:
@@ -92,22 +111,22 @@ frows = "".join(f"""<tr id="{E(r['id'])}"><td class="stmt">{E(r['statement'])}<s
 MAP_LEAD = ("영업·마케팅 AI를 다섯 영역으로 나누고, 영역마다 지금 예산과 고객 접점을 가장 많이 확보한 기업·제품과 그 자리의 방향(굳어짐·경합·흔들림)을 판정했다.")
 OWN = {"굳어짐": "brand", "경합": "contest", "흔들림": "agent"}
 MAP = [
-    ("광고·미디어 AI", "Meta·Google (한국: 네이버)", "굳어짐", "Advantage+ 연환산 750억 달러, AI Max 광고주 50만 곳, 네이버 광고 성장의 60% 이상이 AI 덕", ["S5-M-001", "S5-M-009"]),
-    ("CRM·영업", "Salesforce·HubSpot", "경합", "Agentforce 15억 달러(AI·데이터 약 40억 달러), HubSpot 에이전트 1만 곳 이상. 주가는 좌석 과금 우려로 급락", ["S5-M-002", "S5-M-005", "S5-M-006"]),
-    ("고객 서비스 AI", "Sierra 등 신생 기업 vs CRM", "경합", "Sierra 150억 달러·Fortune 50의 40% 이상, Decagon 45억 달러, Salesforce·HubSpot 해결당 과금으로 대응", ["S5-M-003", "S5-M-004"]),
-    ("마케팅 콘텐츠", "Adobe vs 광고 플랫폼 내장 도구", "흔들림", "Adobe AI 중심 매출 +150%지만 전체 +13%, 주가 연초 대비 -26~38%. Meta AI 제작 도구 소상공인 900만 곳", ["S5-M-007", "S5-M-006", "S5-M-001"]),
-    ("AI 검색 노출 측정", "Profound 등 신생 기업", "경합", "새로 생긴 영역. Profound 기업가치 10억 달러, 고객 700곳 이상", ["S5-E-003"]),
+    ("광고·미디어 AI", "Meta·Google (한국: 네이버)", "굳어짐", "Meta 3분기 광고 매출 630억 달러(+26%), 7월 분기 Advantage+ 연환산 750억 달러. 구글 검색 증가율 12%로 둔화, AI Mode 수익화 낮음. ChatGPT 광고는 하루 매출 연환산 30억 달러로 진입. 네이버 광고 +5.5%", ["S5-M-018", "S5-M-001", "S5-M-019", "S5-M-016", "S5-M-015"]),
+    ("CRM·영업", "Salesforce·HubSpot·Microsoft", "경합", "Salesforce는 Agentforce 수치 대신 작업 단위 공개, Braze 인수 발표. HubSpot 4분기 전망 12%. ServiceNow AI 계약가치 목표 17억 달러", ["S5-E-010", "S5-E-011", "S5-M-012", "S5-M-021"]),
+    ("고객 서비스 AI", "Sierra 등 신생 기업 vs CRM", "경합", "Sierra 기업가치 300억 달러·연환산 4억 달러 이상. Salesforce Fin 인수 완료·Cresta 인수 발표, Zendesk 결과당 과금. 한국 채널톡 ARR 500억 원", ["S5-M-011", "S5-E-018", "S5-E-014", "S5-E-012", "S5-M-017"]),
+    ("마케팅 콘텐츠", "Adobe vs 광고 플랫폼 내장 도구", "흔들림", "Adobe FY2027 ARR 증가 전망 약 3%, AI-first 매출 4억 5천만 달러 이상. 마케팅 자동화는 Klaviyo 25%·Braze 24% 성장, Sprinklr -2%", ["S5-M-010", "S5-M-013", "S5-M-001"]),
+    ("AI 검색 노출 측정", "Profound 등 신생 기업", "경합", "새로 생긴 영역. Profound 기업가치 10억 달러, 고객 700곳 이상. 2월 이후 새 수치 없음", ["S5-E-003"]),
 ]
 map_rows = "".join(f"""<div class="rung"><div class="stage"><b>{E(k)}</b></div><div class="lvcell">{E(who)}</div>
   <div class="lvcell"><span class="own {OWN[d]}">{E(d)}</span></div><p class="why">{E(w)} {tags(ids)}</p></div>""" for k, who, d, w, ids in MAP)
 FACTOR_LEAD = ("도입 확대와 공급자 수익성을 가르는 조건을 영향 크기 순으로 놓았다. 순위는 여러 영역에 걸치는지와 이미 수치로 나타났는지를 기준으로 매겼다.")
 FCLS = {"제약": "agent", "촉진": "brand", "중립": "contest"}
 FACTORS = [
-    (1, "제약", "성과 증명", "마케팅 예산 그대로(매출의 7.8%), AI 준비된 조직 30%. 증분 효과가 엇갈려 구매자가 확신하지 못함", ["S5-M-008", "S5-I-006"]),
-    (2, "촉진", "성과당 과금", "HubSpot 해결당 0.5달러·리드당 1달러, Sierra 해결당 약 1.5달러, Salesforce 해결당 과금. 구매자의 위험을 낮춤", ["S5-M-004", "S5-E-004", "S5-E-006"]),
-    (3, "촉진", "기존 상품에 내장", "광고 플랫폼 AI는 별도 구매 없이 확산(Advantage+ 750억 달러). CRM도 데이터 기반과 묶어 판매(AI·데이터 약 40억 달러)", ["S5-M-001", "S5-M-002"]),
-    (4, "제약", "좌석 과금 약화", "에이전트가 사람 사용자를 대신하면 좌석 매출이 줄 수 있다는 우려로 소프트웨어 시가총액 약 2조 달러 감소(집계)", ["S5-M-006", "S5-E-002"]),
-    (5, "중립", "신생 기업의 속도", "고객 서비스 AI 신생 기업이 대형 고객을 빠르게 확보. 기존 강자에는 위협, 시장 전체로는 도입 촉진", ["S5-M-003", "S5-E-005"]),
+    (1, "제약", "성과 증명", "마케팅 예산은 매출의 7.8%로 그대로, AI 준비된 조직 30%. HubSpot 신규 Pro 이상 고객 중 에이전트 사용 20%", ["S5-M-008", "S5-M-012", "S5-I-006"]),
+    (2, "촉진", "성과당 과금", "HubSpot·Salesforce·Sierra에 이어 Zendesk 결과당 과금. 성과 과금을 쓰는 Sierra는 연환산 4억 달러 이상", ["S5-M-004", "S5-E-012", "S5-M-011", "S5-I-004"]),
+    (3, "촉진", "기존 상품에 내장", "광고 플랫폼 AI는 별도 구매 없이 확산(Meta 광고 +26%), dentsu는 2027년 상위 12개 시장 광고비 75%가 알고리즘 구동으로 봄. CRM은 인수로 AI를 묶음", ["S5-M-018", "S5-M-020", "S5-E-018"]),
+    (4, "제약", "좌석 과금 약화", "HubSpot 4분기 전망 12%, Adobe FY2027 ARR 약 3%. Salesforce·Microsoft는 행동·작업 단위 과금을 도입", ["S5-M-012", "S5-M-010", "S5-E-013", "S5-E-017", "S5-M-006"]),
+    (5, "중립", "신생 기업의 속도", "Sierra 기업가치 6개월 새 150억→300억 달러. 기존 강자는 인수로 대응(Fin·Cresta). 시장 전체로는 도입 촉진", ["S5-M-003", "S5-M-011", "S5-E-018", "S5-E-014"]),
 ]
 factor_rows = "".join(f"""<tr><td class="num">{n}</td><td><span class="own {FCLS[k]}">{E(k)}</span></td><td class="tgt">{E(f)}</td><td>{E(w)} {tags(ids)}</td></tr>""" for n, k, f, w, ids in FACTORS)
 
@@ -119,7 +138,7 @@ metrics = sorted([r for r in recs if r["type"] == "지표"], key=lambda r: (r["i
 filled = {r["indicator"] for r in metrics if r.get("verified")}
 empty_ind = [f"{k} {v}" for k, v in INDICATOR_NAMES.items() if k not in filled]
 METRICS_LEAD = (f"추적 지표 8개 중 {len(filled)}개의 값을 원문으로 확인했다. "
-                "비상장사 기업가치·매출은 투자 보도 기준이고, 소프트웨어 시가총액 감소는 2차 정리 기사의 집계라 원자료 확인 표시를 달았다.")
+                "비상장사 기업가치·매출은 회사 발표·투자 보도 기준이다. 구글 검색 매출 금액, ServiceNow AI 계약가치처럼 보도 기준이거나 정의가 다른 값은 확인 표시를 달았다.")
 def fmt_val(r):
     v, u = r.get("value"), r.get("unit", "")
     if v is None: return "—"
@@ -135,18 +154,20 @@ warns = [(r, "원문 미확인" if r["type"] in ("지표", "사건") and not r.g
 wrows = "".join(f"""<tr><td><code>{E(r['id'])}</code></td><td><span class="wk">{E(k)}</span></td><td>{E(r['statement'])}</td><td class="muted">{E('; '.join(r.get('check_flags', [])))}</td></tr>""" for r, k in warns)
 counts = {t: sum(1 for r in recs if r["type"] == t) for t in ("지표", "사건", "해석", "전망")}
 
-page = f"""<title>S5 영업·마케팅 AI 시장 R1</title>
+page = f"""<title>S5 영업·마케팅 AI 시장 R2 딥리서치 회차 · 2026-12-19</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@600;800&display=swap">
 <style>{CSS}</style>
 <main>
   <header class="narrow">
-    <div class="eyebrow"><span>AI Sales &amp; Marketing</span><span>S5 · Market, Competition &amp; Economics</span><span>R1 기준 회차 · 2026-10-09</span></div>
+    <div class="eyebrow"><span>AI Sales &amp; Marketing</span><span>S5 · Market, Competition &amp; Economics</span><span>R2 딥리서치 회차 · 2026-12-19</span></div>
     <h1>{E(TITLE)}</h1>
     <p class="question">고정 질문 v1.0 — {E(QUESTION)}</p>
   </header>
   <section class="answer-box"><h2>한 줄 답</h2>
     <p class="answer narrow">{E(ONE_LINE)} {tags(ONE_LINE_BASIS)}</p><dl class="arows">{answer_rows}</dl></section>
+  <section><h3 class="subhead">R1 대비 바뀐 판정</h3><p class="lead">한 줄 답 문장은 바뀌었고, 영역별 방향과 조건 순위는 R1 판정을 유지한다.</p>
+    <div class="tablewrap"><table><thead><tr><th>항목</th><th>R1</th><th>R2</th><th>이유</th></tr></thead><tbody>{change_rows}</tbody></table></div></section>
   <section><h2>해석</h2><div class="narrative">{narrative_html}</div>
     <div class="tablewrap"><table><thead><tr><th>방향</th><th>대상</th><th>해석</th><th>근거</th><th>기록</th></tr></thead><tbody>{irows}</tbody></table></div></section>
   <section><h2>주요 사건 <small>최신순 · 원문 확인된 것만</small></h2><p class="lead">{E(EVENTS_LEAD)}</p><ul class="timeline">{erows}</ul></section>
@@ -169,20 +190,20 @@ page = f"""<title>S5 영업·마케팅 AI 시장 R1</title>
   </footer>
 </main>
 """
-(ROOT / "article_r1.html").write_text(page, encoding="utf-8")
+(ROOT / "article_r2.html").write_text(page, encoding="utf-8")
 anchors = set(re.findall(r'id="(S5-[A-Z]-\d{3})"', page))
 bad = sorted({i for i in re.findall(r'href="#(S5-[A-Z]-\d{3})"', page) if i not in anchors})
 order = [page.index(f"<h2>{h}") for h in ("한 줄 답", "해석", "주요 사건", "전망", "영역별 주도 기업과 조건 순위", "핵심 지표")]
-print("article_r1.html 생성,", len(page), "bytes; 앵커 없는 근거 링크:", bad or "없음", "; 섹션 순서 정상:", order == sorted(order))
+print("article_r2.html 생성,", len(page), "bytes; 앵커 없는 근거 링크:", bad or "없음", "; 섹션 순서 정상:", order == sorted(order))
 # ---------- 포털 신호: 판정 칩과 게이지를 판정 데이터에서 계산해 내보낸다
 SIGNAL_CHIP = '광고 플랫폼만 굳어짐'
 SIGNAL_GAUGE = '영역 5개 중 주도 기업이 굳어진 곳'
 SIGNAL_FRONTIER = 'CRM·고객 서비스'
-signal = {"question": 'S5', "round": 1, "chip": SIGNAL_CHIP, "gauge": SIGNAL_GAUGE, "frontier": SIGNAL_FRONTIER,
+signal = {"question": 'S5', "round": 2, "chip": SIGNAL_CHIP, "gauge": SIGNAL_GAUGE, "frontier": SIGNAL_FRONTIER,
           "on": sum(1 for r in MAP if r[2] == "굳어짐"), "of": len(MAP)}
 # 포털 띠 대신 글자
 signal["kind"] = "text"
 signal["text"] = " · ".join(f"{k} {sum(1 for r in MAP if r[2] == k)}" for k in ("굳어짐", "경합", "흔들림") if any(r[2] == k for r in MAP))
-(ROOT / "signal_r1.json").write_text(json.dumps(signal, ensure_ascii=False, indent=1), encoding="utf-8")
-print("signal_r1.json:", signal["chip"], f'{signal["on"]}/{signal["of"]}')
+(ROOT / "signal_r2.json").write_text(json.dumps(signal, ensure_ascii=False, indent=1), encoding="utf-8")
+print("signal_r2.json:", signal["chip"], f'{signal["on"]}/{signal["of"]}')
 sys.exit(1 if bad or order != sorted(order) else 0)
