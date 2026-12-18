@@ -5,14 +5,17 @@
   "AICC 상담 업무 비중 AI 에이전트 금융",
   "AI 비서 대리 전화 콜센터 응대 지침",
   "통신사 고객센터 AI 상담 비중 상담사",
-  "카드사 보험사 AI 상담 콜봇 처리 비중"
+  "카드사 보험사 AI 상담 콜봇 처리 비중",
+  "은행 AI 비서 대리 상담 요청 건수 응대 지침"
  ],
  "en": [
   "AI agent resolution rate customer service announced",
   "Gartner survey customer service AI human agent",
   "AI SDR outbound reply rate benchmark",
   "sellers using AI agents survey sales",
-  "Sierra OR Decagon OR Fin customers resolution"
+  "Sierra OR Decagon OR Fin customers resolution",
+  "Gartner Customer Service Support Conference highlights AI",
+  "Amazon Connect OR Zendesk AI agents human approval exceptions"
  ],
  "counter": [
   "rehire customer service staff after AI chatbot",
