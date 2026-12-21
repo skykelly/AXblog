@@ -1662,14 +1662,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-22",
   "last_record": [
    "I1-M-001",
    "I1-M-002"
   ],
   "how": "search",
   "query": "METR capability update time horizon",
-  "note": "9월 8일부터 이 페이지는 갱신 중단. 새 측정은 metr.org/blog 분기 역량 업데이트(예: 2026-11-20 Q4)에서 확인"
+  "note": "11-20 Q4 업데이트 이후 새 측정 없음(검색 기준)"
  },
  {
   "id": "arcprize-leaderboard",
@@ -1686,13 +1686,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-22",
   "last_record": [
    "I1-M-003"
   ],
   "how": "fetch",
   "query": "ARC Prize verified ARC-AGI-3 standard",
-  "note": "ARC-AGI-3 표준(Standard) 조건과 제공사 어댑터 조건을 구분해 최고 점수·비용 확인"
+  "note": "12-14 이후 새 항목 없음"
  },
  {
   "id": "arcprize-results",
@@ -1709,14 +1709,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-22",
   "last_record": [
    "I1-M-003",
    "I1-M-004"
   ],
   "how": "fetch",
   "query": "arcprize.org/results new model",
-  "note": "모델별 결과 페이지에서 Standard·Adapter·추론 수준별 점수와 Verified 배지 확인"
+  "note": "GPT-6.3 Astra 83.0% 표준(12-11)"
  },
  {
   "id": "aa-articles",
@@ -1734,14 +1734,15 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-22",
   "last_record": [
    "I1-M-008",
-   "I1-M-010"
+   "I1-M-010",
+   "I1-M-015"
   ],
   "how": "search",
   "query": "Artificial Analysis Intelligence Index v5 open weights gap",
-  "note": "지수 버전(v4→v5) 바뀌면 점수 비교 금지. 오픈-폐쇄 격차, 가중치 공개 최고 모델 확인"
+  "note": "v5.1 개정(12-18)"
  },
  {
   "id": "aa-models-korea",
@@ -1826,13 +1827,15 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-22",
   "last_record": [
-   "I1-E-018"
+   "I1-E-018",
+   "I1-E-028",
+   "I1-E-029"
   ],
   "how": "search",
   "query": "blog.google Gemini 4 introducing",
-  "note": "Gemini 4 계열 출시·공개 범위·문맥·가격·자체 발표 벤치마크"
+  "note": "Titanium(12-16)·Helium(12-18)"
  },
  {
   "id": "google-blog-genie",
@@ -2076,14 +2079,15 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-22",
   "last_record": [
    "I2-E-002",
-   "I2-E-007"
+   "I2-E-007",
+   "I2-E-016"
   ],
   "how": "search",
   "query": "서울시 자율주행 택시 상암 강남 유료 보도자료",
-  "note": "강남 심야·상암 자율주행 택시 운행 대수·요금·운행 건수"
+  "note": "상암 운전석 무인 택시(12-15), 서울시 미디어허브 원문"
  },
  {
   "id": "openai-news-index",
@@ -2102,13 +2106,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-22",
   "last_record": [
    "I2-M-014"
   ],
   "how": "search",
   "query": "openai.com index ChatGPT weekly users Codex ChatGPT Work",
-  "note": "ChatGPT 주간 이용자, Codex·ChatGPT Work·dots 이용량 공개 여부"
+  "note": "주간 이용자 새 공식 수치 없음, building-abundant-intelligence 원문 승인 대기"
  },
  {
   "id": "anthropic-claude-blog",
@@ -2281,11 +2285,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-22",
   "last_record": [],
   "how": "search",
   "query": "Electrek Tesla Robotaxi Waymo new city launch unsupervised",
-  "note": "Tesla·Waymo 신규 도시·무감독 여부(차량 수는 크라우드소싱 추적 인용 주의)"
+  "note": "12-16~22 Tesla·Waymo 신규 도시 발표 확인 못 함"
  },
  {
   "id": "amazon-ir-quarterly",
