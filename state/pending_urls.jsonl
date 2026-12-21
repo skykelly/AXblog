@@ -46,3 +46,13 @@
 {"q": "I2", "added": "2026-12-22", "status": "대기", "id": "I2-M-001", "url": "https://openai.com/index/building-abundant-intelligence/", "reason": "승인 대기 — 7월 31일 '활성 이용자 10억 명 이상' 원문(대상·기간 표기 확인)"}
 {"q": "I2", "added": "2026-12-22", "status": "대기", "id": "I2-M-004", "url": "https://x.com/Waymo/status/2037213042966983000", "reason": "승인 대기 — 3월 주 50만 회 유료 탑승 X 게시물 원문"}
 {"q": "I1", "added": "2026-12-22", "status": "대기", "id": "I1-M-012", "url": "https://epoch.ai/benchmarks/frontiermath-erdos", "reason": "승인 대기 — 레지스트리 정기 확인(풀린 문제 수 갱신 여부)"}
+{"q": "I5", "added": "2026-12-22", "status": "대기", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/graph/?g=1ZAja", "reason": "승인 대기 — 레지스트리 정기 확인(fred-indeed-softdev 최신값), 프록시도 차단"}
+{"q": "I5", "added": "2026-12-22", "status": "대기", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/series/IHLIDXUS", "reason": "승인 대기 — 레지스트리 정기 확인(fred-indeed-total 최신값), 프록시도 차단"}
+{"q": "I5", "added": "2026-12-22", "status": "대기", "id": "I5-M-023", "url": "https://hiringlab.indeed.com/?p=20708", "reason": "승인 대기 — 레지스트리 정기 확인(indeed-hiring-lab AI 공고 비중 7.8% 원문)"}
+{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-M-001", "url": "https://www.census.gov/hfp/btos/data", "reason": "승인 대기 — BTOS 데이터 페이지(전국 AI 사용률 2026-05 이후 격주 값, I4-F-002 판정용)"}
+{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-M-001", "url": "https://www.census.gov/hfp/btos/about", "reason": "승인 대기 — BTOS 데이터 안내·다운로드 링크(National.xlsx는 네트워크 차단)"}
+{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-F-002", "url": "https://www.census.gov/programs-surveys/btos.html", "reason": "승인 대기 — 레지스트리 census-btos-program 정기 확인"}
+{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-F-002", "url": "https://thelatent.co/data/demand/census-btos-ai-adoption-overall", "reason": "승인 대기 — 레지스트리 thelatent-btos-ai(C, 격주 값 단서)"}
+{"q": "I3", "added": "2026-12-22", "status": "대기", "id": "I3-M-004", "url": "https://dealroom.co/news/", "reason": "승인 대기 — Dealroom 뉴스 목록(12-15~22 OpenAI·Anthropic 재무 보도 확인)"}
+{"q": "I3", "added": "2026-12-22", "status": "대기", "id": "I3-M-020", "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information", "reason": "승인 대기 — 레지스트리 tnw-ai-finance 정기 확인"}
+{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-F-002", "url": "https://www.naw.org/mdm/news/census-ai-adoption-accelerating-across-u-s-businesses-but-use-cases-remain-narrow/", "reason": "승인 대기 — Census AI 도입 기사(MDM, 날짜·값 확인)"}
