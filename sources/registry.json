@@ -3589,8 +3589,10 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-23",
+  "last_record": [
+   "S2-E-023"
+  ],
   "how": "search",
   "query": "금융위원회 AI 에이전트 지급 이체 실증 샌드박스 지급지시업",
   "note": "2027년 에이전트 지급·이체 실증 단계, 금결원 결제 실증 참여사"
@@ -3812,9 +3814,10 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-23",
   "last_record": [
-   "S5-M-008"
+   "S5-M-008",
+   "S5-M-022"
   ],
   "how": "search",
   "query": "Gartner CMO spend survey AI marketing budget",
@@ -3837,8 +3840,10 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-23",
+  "last_record": [
+   "S3-M-020"
+  ],
   "how": "search",
   "query": "WPP Media This Year Next Year forecast generative search advertising",
   "note": "6월·12월 발표. 세계 광고 매출 전망, 생성형 검색 광고 규모"
@@ -3860,8 +3865,10 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-23",
+  "last_record": [
+   "S5-M-020"
+  ],
   "how": "search",
   "query": "dentsu Global Ad Spend Forecasts algorithmic share",
   "note": "5월·12월 발표. 디지털 비중, 알고리즘 기반 광고 비중(2027년 75%)"
@@ -3881,13 +3888,13 @@
   "lang": "en",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-16",
+  "last_checked": "2026-12-23",
   "last_record": [
    "S5-F-006"
   ],
   "how": "fetch",
   "query": "IGV year to date return",
-  "note": "12-14 NAV YTD -9.18%"
+  "note": "최신 확인값 12-10 NAV YTD -7.46%, 이후 값 미확인"
  },
  {
   "id": "openai-chatgpt-ads-news",
@@ -3904,7 +3911,7 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-23",
   "last_record": [],
   "how": "search",
   "query": "openai.com ChatGPT ads expands countries advertisers",
@@ -3925,11 +3932,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-23",
+  "last_record": [
+   "S1-F-004"
+  ],
   "how": "fetch",
   "query": "",
-  "note": "AI Mode·AI 요약 광고 대상 국가·언어·캠페인 유형(S1-F-004 판정 기준)"
+  "note": "16297775 대체 페이지로 확인"
  },
  {
   "id": "alphabet-earnings-remarks",
@@ -3992,7 +4001,7 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-23",
   "last_record": [
    "S1-M-003"
   ],
@@ -4085,8 +4094,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-23",
+  "last_record": [
+   "S1-M-033",
+   "S1-M-034"
+  ],
   "how": "search",
   "query": "SE Ranking AI traffic study ChatGPT Gemini share",
   "note": "10만여 사이트 AI 유입 비중·플랫폼 점유(S1-F-006 대조 패널)"
@@ -4106,7 +4118,7 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-23",
   "last_record": [],
   "how": "search",
   "query": "navercorp 리포트 AI탭 AI 브리핑",
@@ -4220,8 +4232,10 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-23",
+  "last_record": [
+   "S3-E-011"
+  ],
   "how": "search",
   "query": "네이버 애드부스트 AI 브리핑 광고 AI탭 광고",
   "note": "AI 광고 상품 출시·확대와 효과 리포트(비교 방식 확인)"
@@ -4350,7 +4364,7 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-16",
+  "last_checked": "2026-12-23",
   "last_record": [
    "S3-M-007"
   ],
@@ -4398,8 +4412,10 @@
   "lang": "en",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-23",
+  "last_record": [
+   "S4-M-011"
+  ],
   "how": "fetch",
   "query": "help.salesforce.com Help Agent resolution rate",
   "note": "자사 고객 지원 사이트 AI 해결률·대화 수(주간 카운터는 스크립트 로딩이라 값이 안 보일 수 있음)"
@@ -4419,8 +4435,10 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-23",
+  "last_record": [
+   "S4-M-011"
+  ],
   "how": "fetch",
   "query": "Fin Salesforce help site resolution rate",
   "note": "Salesforce 지원 사이트의 Fin 해결률·CX 점수·적용 범위(언어 확대)"
@@ -4595,13 +4613,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-16",
+  "last_checked": "2026-12-23",
   "last_record": [
    "S4-E-008"
   ],
   "how": "fetch",
   "query": "AB 1609 customer service chatbot human enforcement",
-  "note": "제733장·조문 확인(벌금·대기 상한)"
+  "note": "LegiScan 등록본 조문으로 확인, CalMatters·leginfo 직접 열지 못함"
  },
  {
   "id": "koreatimes-banking",
