@@ -4778,14 +4778,14 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L1-E-016",
    "L1-M-005"
   ],
   "how": "search",
   "query": "LG CNS 데이터센터 구축 수주 완공",
-  "note": "3분기 실적 보도자료(release/30733)에는 DBO 수주액 없음; 연간 수주는 사업보고서(DART) 확인"
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "lge-global-newsroom-ecosolution",
@@ -4802,11 +4802,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [],
   "how": "search",
   "query": "LG Electronics CDU supply agreement data center",
-  "note": "L1-F-001(CDU 공급 계약 발표) 판정 근거 확인처"
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "lg-global-newsroom-lge",
@@ -4825,14 +4825,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L2-E-011",
    "L2-E-012"
   ],
   "how": "search",
   "query": "site:lg.com/global/newsroom CLOiD OR robotics OR smart factory",
-  "note": "영문판에만 있는 내용이 있다(11-16 테네시 클로이드 PoC는 국문 보도자료에 없음). 국문·영문 둘 다 확인."
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "lg-press-release-kr",
@@ -4852,14 +4852,16 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L2-E-013",
-   "L2-M-006"
+   "L2-M-006",
+   "L2-E-015",
+   "L2-E-016"
   ],
   "how": "fetch",
   "query": "LG CNS 로봇 OR 휴머노이드 OR 스마트팩토리; LG전자 로봇 OR 스마트팩토리",
-  "note": "LG CNS 실적 발표(분기) 포함. LX판토스 청라 실증 완료 발표 여부 감시."
+  "note": "release 30912(12-21)"
  },
  {
   "id": "lge-newsroom-kr",
@@ -4877,13 +4879,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L2-M-007"
   ],
   "how": "search",
   "query": "LG전자 뉴스룸 클로이드 OR 로보틱스 OR 데이터팩토리 OR 스마트팩토리",
-  "note": "CES 2027 LG 월드 프리미어 2027-01-05(이족 클로이드 공개 예정)."
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "bear-robotics-press",
@@ -4900,13 +4902,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L2-E-014"
   ],
   "how": "search",
   "query": "Bear Robotics businesswire OR 베어로보틱스 보도자료",
-  "note": "자사 사이트 대신 배포 서비스로 확인. 배치 대수(16,000대·5,000곳) 갱신 감시."
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "lg-global-newsroom-vs",
@@ -4924,14 +4926,15 @@
   "grade": "A",
   "lang": "en",
   "cadence": "event",
-  "next_release": null,
-  "last_checked": "2026-12-17",
+  "next_release": "2027-01-05",
+  "last_checked": "2026-12-24",
   "last_record": [
-   "L3-M-007"
+   "L3-M-007",
+   "L3-E-009"
   ],
   "how": "search",
   "query": "site:lg.com/global/newsroom vehicle-solutions",
-  "note": "VS 수주·파트너십 영문 보도자료. CES 2027 VS 기자회견 2027-01-05(lg.com/global/business/mobility/event-and-campaign/ces2027/)"
+  "note": "CES 2027 VS 기자회견 2027-01-05(CES 페이지 원문)"
  },
  {
   "id": "lg-media-release",
@@ -4950,13 +4953,15 @@
   "lang": "ko",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
-   "L3-M-004"
+   "L3-M-004",
+   "L3-E-008",
+   "L3-E-011"
   ],
   "how": "search",
   "query": "LG이노텍 OR LG디스플레이 OR LG에너지솔루션 차량 site:lg.co.kr/media/release",
-  "note": "LG이노텍·LG디스플레이·LG에너지솔루션 보도자료가 모두 올라옴. 일부 번호(예: 30719)는 외부로 리다이렉트되어 열리지 않음"
+  "note": "release 30906~30929 확인"
  },
  {
   "id": "lg-ces2027-mobility",
@@ -4996,13 +5001,13 @@
   "lang": "ko",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
-   "L4-M-009",
    "L4-E-010",
    "L4-M-010",
    "L4-M-011",
-   "L4-M-012"
+   "L4-M-012",
+   "L4-E-011"
   ],
   "how": "search",
   "query": "site:lg.co.kr/media/release LG CNS OR LG유플러스 AI AX",
@@ -5093,13 +5098,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L5-M-008"
   ],
   "how": "search",
   "query": "site:lg.co.kr/media/release 엑사원 디스커버리 OR 신약 OR 신소재 OR 람시딜",
-  "note": "그룹 통합 보도자료 목록. 계열사 AI 소재·신약 발표가 함께 올라온다."
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "lgensol-newsroom-l5",
@@ -5114,11 +5119,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
-  "last_record": [],
+  "last_checked": "2026-12-24",
+  "last_record": [
+   "L5-M-009"
+  ],
   "how": "search",
   "query": "LG에너지솔루션 AI 소재 탐색 자동 실험 개발기간",
-  "note": "조사 기간 안 AI 소재 탐색 정량 성과 발표는 없었다(전사 AX 생산성 목표 기사만)."
+  "note": "뉴스룸 못 엶, 언론 기사로 확인"
  },
  {
   "id": "koreaherald-lg-ai-science",
@@ -5133,14 +5140,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L5-E-007",
    "L5-E-008"
   ],
   "how": "search",
   "query": "LG Chem AI drug OR EXAONE Discovery site:koreaherald.com OR site:heraldcorp.com",
-  "note": "LG AI 바이오 컨퍼런스(10-20), 한국화학연구원 MOU(11-11) 보도."
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "biospectator-lg-ai-bio",
@@ -5155,13 +5162,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L5-E-007"
   ],
   "how": "search",
   "query": "LG화학 AI 신약 OR LG AI연구원 신약 site:biospectator.com",
-  "note": "신약 파이프라인 단계·협력사 세부를 확인하는 바이오 전문지."
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "lg-corp-press-release",
@@ -5176,10 +5183,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [
    "L6-E-012",
-   "L6-E-013"
+   "L6-E-013",
+   "L6-E-016",
+   "L6-E-017",
+   "L6-E-018"
   ],
   "how": "search",
   "query": "site:lg.co.kr/media/release 엔비디아 OR 마이크로소프트 OR 협력 OR MOU",
@@ -5217,11 +5227,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [],
   "how": "search",
   "query": "site:blogs.nvidia.com LG",
-  "note": "M.A.P. 협력(6월) 파트너 측 원문"
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "lge-kr-newsroom",
@@ -5236,11 +5246,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-17",
+  "last_checked": "2026-12-24",
   "last_record": [],
   "how": "search",
   "query": "site:lge.co.kr/story/newsroom 휴머노이드 OR 엔비디아",
-  "note": "클로이드·로봇 협력 국문 발표"
+  "note": "2026-12-24 L 주간: 새 값 없음(일부 원문 권한 무응답, 검색으로 대체)"
  },
  {
   "id": "seer-aio-ctr",

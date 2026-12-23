@@ -56,3 +56,8 @@
 {"q": "I3", "added": "2026-12-22", "status": "대기", "id": "I3-M-004", "url": "https://dealroom.co/news/", "reason": "승인 대기 — Dealroom 뉴스 목록(12-15~22 OpenAI·Anthropic 재무 보도 확인)"}
 {"q": "I3", "added": "2026-12-22", "status": "대기", "id": "I3-M-020", "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information", "reason": "승인 대기 — 레지스트리 tnw-ai-finance 정기 확인"}
 {"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-F-002", "url": "https://www.naw.org/mdm/news/census-ai-adoption-accelerating-across-u-s-businesses-but-use-cases-remain-narrow/", "reason": "승인 대기 — Census AI 도입 기사(MDM, 날짜·값 확인)"}
+{"q": "L1", "added": "2026-12-24", "status": "대기", "id": "L1-M-005", "url": "https://www.lg.co.kr/media/release/30737", "reason": "승인 대기 — LG CNS 11-02 자카르타 400MW 원문"}
+{"q": "L2", "added": "2026-12-24", "status": "대기", "id": "L2-E-010", "url": "https://www.lg.com/global/newsroom/", "reason": "승인 대기 — LG 글로벌 뉴스룸 목록(L 정기 확인)"}
+{"q": "L3", "added": "2026-12-24", "status": "대기", "id": "L3-E-009", "url": "https://www.lg.com/global/newsroom/", "reason": "승인 대기 — LG전자 Google 차량 SW 협력 확대(12-21) 원문"}
+{"q": "L5", "added": "2026-12-24", "status": "대기", "id": "L5-M-009", "url": "https://news.lgensol.com/company-news/supplementary-stories/4920/", "reason": "승인 대기 — LG에너지솔루션 뉴스룸 AI R&D"}
+{"q": "L5", "added": "2026-12-24", "status": "대기", "id": "L5-E-003", "url": "https://www.biospectator.com/news/view/30144", "reason": "승인 대기 — 바이오스펙테이터 LG화학 AI 신약"}
