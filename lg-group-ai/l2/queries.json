@@ -5,19 +5,26 @@
   "LG전자 스마트팩토리 솔루션 외부 수주 고객",
   "LG CNS 피지컬웍스 휴머노이드 물류센터 실증",
   "LG CNS 팩토바 스마트팩토리 수주",
-  "베어로보틱스 LG전자 로봇 출시"
+  "베어로보틱스 LG전자 로봇 출시",
+  "LG전자 악시움 액추에이터 외부 공급 수주",
+  "LG전자 스마트팩토리사업센터 외부 고객",
+  "LG CNS 스마트엔지니어링 매출 컨퍼런스콜",
+  "LG전자 클로이드 안전 인증 UL 3115"
  ],
  "en": [
   "LG CLOiD humanoid pilot factory",
   "LG Electronics smart factory solution customer contract",
   "LG CNS PhysicalWorks robot logistics",
   "Bear Robotics launch deployment",
-  "LG physical AI robotics NVIDIA"
+  "LG physical AI robotics NVIDIA",
+  "LG Electronics AXIUM actuator supply",
+  "LG bipedal CLOiD CES 2027 research institutions"
  ],
  "counter": [
   "LG 로봇 사업 적자 실적 부진",
   "LG CNS 스마트엔지니어링 매출 감소",
-  "humanoid robot pilot results disappointing warehouse"
+  "humanoid robot pilot results disappointing warehouse",
+  "LG CNS 피지컬웍스 PoC 본사업 전환 실적 미공개"
  ],
  "watch": [
   "LG전자 뉴스룸",
@@ -30,6 +37,8 @@
   "로보스타",
   "Dexmate",
   "NVIDIA",
-  "한국로봇산업진흥원"
+  "한국로봇산업진흥원",
+  "UL Solutions",
+  "LG전자 생산기술원 스마트팩토리사업센터"
  ]
 }
