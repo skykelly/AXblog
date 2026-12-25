@@ -5766,5 +5766,1429 @@
   "how": "search",
   "query": "eiec.kdi.re.kr 국가데이터처 <통계명>",
   "note": "korea.kr 문서 페이지는 PDF만 걸려 수치가 안 보일 때, 여기 요약본에서 발표일·핵심 수치를 확인한다(본문 PDF 수치는 없음)"
+ },
+ {
+  "id": "vertiv-quarterly-results",
+  "questions": [
+   "L1"
+  ],
+  "indicators": [
+   "L1-T8"
+  ],
+  "name": "Vertiv 분기 실적 보도자료",
+  "publisher": "Vertiv (PR Newswire, finviz 게재)",
+  "url": "https://finviz.com/news/409734/vertiv-reports-strong-third-quarter-2026-with-net-sales-growth-of-61-organic-orders-growth-over-100-and-diluted-eps-growth-of-91-adjusted-diluted-eps-growth-of-78-raises-full-year-2026-guidance-across-all-key-metrics",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L1-M-019"
+  ],
+  "how": "search",
+  "query": "Vertiv reports fourth quarter 2026 net sales organic orders guidance",
+  "note": "3분기 매출 43.13억 달러(+61%), 유기적 수주 +100% 초과, 가이던스 상향. 수주잔고 금액은 이 게재본에서 확인하지 못함. 다음 발표일은 원문 미확인."
+ },
+ {
+  "id": "lge-air-lta-release",
+  "questions": [
+   "L1"
+  ],
+  "indicators": [
+   "L1-T1"
+  ],
+  "name": "LG전자 Air Control Concept 5GW AIDC 칠러 장기 공급 계약 보도자료",
+  "publisher": "LG (LG전자)",
+  "url": "https://lg.co.kr/media/release/30639",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L1-E-010"
+  ],
+  "how": "fetch",
+  "query": "LG전자 Air Control Concept 칠러 공급 CDU",
+  "note": "금액·기간 비공개. 영문판(lg.com global newsroom)은 'exceeding 5 GW', 공랭식 원심 칠러. CDU 확대는 협의 중. 후속(CDU 계약) 확인용."
+ },
+ {
+  "id": "lge-us-chiller-plant-release",
+  "questions": [
+   "L1"
+  ],
+  "indicators": [
+   "L1-T1",
+   "L1-T2"
+  ],
+  "name": "LG전자 미국 버지니아 칠러 공장·국내 증설 보도자료",
+  "publisher": "LG (LG전자)",
+  "url": "https://www.lg.co.kr/media/release/30623",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L1-E-020",
+   "L1-E-014"
+  ],
+  "how": "search",
+  "query": "LG전자 버지니아 윈저 칠러 공장 생산",
+  "note": "2027년 상반기 생산 목표, 투자액 1,500억 원(10-28 실적 자료는 2,200억 원). L1-F-007 판정용."
+ },
+ {
+  "id": "lge-cdu-dsx-ready-kr-release",
+  "questions": [
+   "L1",
+   "L6"
+  ],
+  "indicators": [
+   "L1-T1"
+  ],
+  "name": "LG전자 CDU NVIDIA DSX Ready 승인 보도자료(국문)",
+  "publisher": "LG (LG전자)",
+  "url": "https://www.lg.co.kr/media/release/30594",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L1-E-013"
+  ],
+  "how": "search",
+  "query": "LG전자 CDU 엔비디아 DSX 레디 4MW 인증",
+  "note": "2.5MW 표기(9-29 DCWA 보도자료는 2.6MW). 4MW 인증 발표 여부를 같은 검색어로 확인."
+ },
+ {
+  "id": "lges-dsx-ready-bess-release",
+  "questions": [
+   "L1"
+  ],
+  "indicators": [
+   "L1-T3"
+  ],
+  "name": "LG에너지솔루션 NVIDIA DSX Ready BESS 파트너 선정 보도자료",
+  "publisher": "LG (LG에너지솔루션)",
+  "url": "https://www.lg.co.kr/media/release/30593",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L1-E-025",
+   "L1-E-013"
+  ],
+  "how": "search",
+  "query": "LG에너지솔루션 데이터센터 BESS 공급 계약 빅테크",
+  "note": "전 세계 BESS 파트너 3곳 중 하나. 5월 DTE에너지 6GWh ESS 계약, 7월 구글·CCE 태양광·ESS 프로젝트 배터리 공급을 소개."
+ },
+ {
+  "id": "lge-idc-survey-prn",
+  "questions": [
+   "L1"
+  ],
+  "indicators": [],
+  "name": "LG전자 후원 IDC 데이터센터 냉각 설문 발표",
+  "publisher": "PR Newswire (LG전자 발표)",
+  "url": "https://www.prnewswire.com/news-releases/lg-electronics-shares-idc-findings-ai-data-centers-moving-beyond-cooling-to-energy-optimization-302967509.html",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L1-E-024"
+  ],
+  "how": "search",
+  "query": "LG Electronics IDC survey data center cooling",
+  "note": "LG 후원 설문(미국 운영자 153명). 이해관계자 자료로 표시."
+ },
+ {
+  "id": "ess-news-lges-quarterly",
+  "questions": [
+   "L1"
+  ],
+  "indicators": [
+   "L1-T3",
+   "L1-T4"
+  ],
+  "name": "Energy-Storage.news LG에너지솔루션 분기 ESS 실적 기사",
+  "publisher": "Energy-Storage.news",
+  "url": "https://www.energy-storage.news/lg-energy-solution-reports-60-growth-in-ess-shipments-160gwh-order-backlog/",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L1-M-014"
+  ],
+  "how": "search",
+  "query": "LG Energy Solution ESS order backlog GWh quarter",
+  "note": "ESS 수주잔고·출하 증가율. 회사 실적 원문(lges-earnings-release)이 열리지 않을 때 교차 확인용."
+ },
+ {
+  "id": "koreatimes-lgcns-jakarta",
+  "questions": [
+   "L1"
+  ],
+  "indicators": [
+   "L1-T5"
+  ],
+  "name": "Korea Times LG CNS 자카르타 30MW AI 데이터센터 완공",
+  "publisher": "The Korea Times",
+  "url": "https://www.koreatimes.co.kr/business/companies/20261102/lg-cns-completes-30-mw-ai-data-center-in-indonesia",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L1-E-016"
+  ],
+  "how": "search",
+  "query": "LG CNS Jakarta AI data center expansion 400MW",
+  "note": "LG전자 공조, LG에너지솔루션 배터리 공급 명시. 후속 단계(400MW) 진행 확인용."
+ },
+ {
+  "id": "lgcns-rx-gartner-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T4",
+   "L2-T5",
+   "L2-T8"
+  ],
+  "name": "LG CNS 가트너 피지컬 AI 등재·RX 현황 보도자료",
+  "publisher": "LG CNS(lg.co.kr)",
+  "url": "https://lg.co.kr/media/release/30912",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-016",
+   "L2-M-004"
+  ],
+  "how": "fetch",
+  "query": "LG CNS 피지컬웍스 PoC 고객사 보도자료",
+  "note": "PoC 고객 수(20곳+), 대표 사례(컬리·LX판토스·타워피엠씨), 데이터팩토리 1,900억 원 공급. 다음 RX 현황 발표 때 PoC 수 변화 확인"
+ },
+ {
+  "id": "lge-ul3115-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T2",
+   "L2-T6"
+  ],
+  "name": "LG전자 UL 3115 AI 안전 인증 보도자료",
+  "publisher": "LG전자(lg.co.kr)",
+  "url": "https://www.lg.co.kr/media/release/30888",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-026"
+  ],
+  "how": "search",
+  "query": "LG전자 로봇 인증 UL",
+  "note": "인증은 안전·프로세스 범위. UL 측 원문은 미확인"
+ },
+ {
+  "id": "lge-tennessee-kr-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T2"
+  ],
+  "name": "LG전자 테네시 공장 1천만 대 보도자료(국문)",
+  "publisher": "LG전자(lg.co.kr)",
+  "url": "https://lg.co.kr/media/release/30786",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-M-010"
+  ],
+  "how": "search",
+  "query": "LG전자 테네시 공장 자동화율 로봇",
+  "note": "자동화율 약 70%·로봇 약 300대. 공급 기간 표기는 영문과 다름"
+ },
+ {
+  "id": "lge-tennessee-global-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T2"
+  ],
+  "name": "LG Global Newsroom 테네시 1천만 대(영문)",
+  "publisher": "LG전자",
+  "url": "https://www.lg.com/global/newsroom/news/home-appliance-solution/lg-electronics-tennessee-plant-surpasses-10-million-units-in-laundry-appliance-production/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-M-010",
+   "L2-E-011"
+  ],
+  "how": "search",
+  "query": "LG Tennessee plant CLOiD PoC",
+  "note": "클로이드 PoC 1건 완료·연내 추가 시험 문구의 원문"
+ },
+ {
+  "id": "lge-kiria-mou-l2",
+  "questions": [
+   "L2",
+   "L6"
+  ],
+  "indicators": [
+   "L2-T6"
+  ],
+  "name": "LG전자–한국로봇산업진흥원 휴머노이드 평가 MOU",
+  "publisher": "LG전자(lg.co.kr)",
+  "url": "https://lg.co.kr/media/release/30790",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-009"
+  ],
+  "how": "search",
+  "query": "LG전자 클로이드 안전 시범인증",
+  "note": "시범인증 결과 발표 시 갱신"
+ },
+ {
+  "id": "lge-ces2027-invite-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T6",
+   "L2-T7"
+  ],
+  "name": "LG 월드 프리미어(CES 2027) 초청 보도자료",
+  "publisher": "LG전자(lg.co.kr)",
+  "url": "https://lg.co.kr/media/release/30850",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-010"
+  ],
+  "how": "search",
+  "query": "LG 월드 프리미어 CES 2027 클로이드",
+  "note": "행사 2027-01-05(라스베이거스) 원문 확인. 공개 후 사양·상용화 일정 확인"
+ },
+ {
+  "id": "lge-org-2027-l2",
+  "questions": [
+   "L2",
+   "L6"
+  ],
+  "indicators": [
+   "L2-T8",
+   "L2-T1"
+  ],
+  "name": "LG전자 2027 조직개편·임원인사(글로벌 뉴스룸)",
+  "publisher": "LG전자",
+  "url": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-announces-2027-organizational-changes-and-executive-appointments/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-012"
+  ],
+  "how": "search",
+  "query": "LG Electronics organizational changes executive appointments",
+  "note": "매년 11월 말 발표. 스마트팩토리사업센터·로보틱스사업센터 편제 확인"
+ },
+ {
+  "id": "lge-aihome-column-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T7"
+  ],
+  "name": "LG전자 AI홈 기고(뉴스룸)",
+  "publisher": "LG전자 뉴스룸",
+  "url": "https://www.lge.co.kr/story/newsroom/236250",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-024",
+   "L2-E-019"
+  ],
+  "how": "search",
+  "query": "LG전자 제로 레이버 홈 AI홈",
+  "note": "판매량·보급 대수 미공개"
+ },
+ {
+  "id": "lge-robotics-center-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T6",
+   "L2-T8"
+  ],
+  "name": "LG전자 로보틱스사업센터 신설(뉴스룸)",
+  "publisher": "LG전자 뉴스룸",
+  "url": "https://www.lge.co.kr/story/newsroom/236110",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-008"
+  ],
+  "how": "search",
+  "query": "LG전자 로보틱스사업센터",
+  "note": "가정·산업·상업 3축과 데이터팩토리 전담 조직의 원문(2026-06-30)"
+ },
+ {
+  "id": "mtn-lgcns-concall-l2",
+  "questions": [
+   "L2",
+   "L4"
+  ],
+  "indicators": [
+   "L2-T3",
+   "L2-T4"
+  ],
+  "name": "LG CNS 분기 컨퍼런스콜 보도",
+  "publisher": "머니투데이방송",
+  "url": "https://news.mtn.co.kr/article/2026103012194321798",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-M-006",
+   "L2-E-013"
+  ],
+  "how": "search",
+  "query": "LG CNS 컨퍼런스콜 스마트엔지니어링 RX",
+  "note": "보도자료에 없는 증감률(-3.9%)·대외 2배 전망·RX 전망은 컨콜 보도로만 확인. 다음 분기 실적 발표 때 같은 검색"
+ },
+ {
+  "id": "bizwatch-lge-robot-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T6"
+  ],
+  "name": "LG전자 로봇 사업 현황(3분기 실적 후속)",
+  "publisher": "비즈니스워치",
+  "url": "https://news.bizwatch.co.kr/article/industry/2026/10/28/0047",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-021",
+   "L2-M-009",
+   "L2-M-007"
+  ],
+  "how": "search",
+  "query": "LG전자 액추에이터 데이터팩토리 학습 데이터",
+  "note": "누적 약 50만 시간 확보 보도. 다른 보도(17만 시간)와 상충"
+ },
+ {
+  "id": "fnnews-lge-robot-l2",
+  "questions": [
+   "L2"
+  ],
+  "indicators": [
+   "L2-T6"
+  ],
+  "name": "LG전자 미국 공장 로봇 검증·이족보행 계획(뉴스1)",
+  "publisher": "파이낸셜뉴스(뉴스1)",
+  "url": "https://www.fnnews.com/news/202611180843064266",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L2-E-023",
+   "L2-M-009"
+  ],
+  "how": "search",
+  "query": "LG전자 이족보행 휴머노이드 연구기관 상용화 악시움 외부 판매",
+  "note": "2027년 하반기 연구·교육기관 초기 상용화, 악시움 2027 외부 판매 계획"
+ },
+ {
+  "id": "lg-global-earnings-en",
+  "questions": [
+   "L3"
+  ],
+  "indicators": [
+   "L3-T1"
+  ],
+  "name": "LG Electronics 분기 실적 보도자료(영문)",
+  "publisher": "LG Electronics",
+  "url": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-releases-third-quarter-2026-financial-results/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L3-M-007"
+  ],
+  "how": "search",
+  "query": "site:lg.com/global/newsroom LG Electronics releases quarter financial results",
+  "note": "VS사업본부 매출·영업이익. 국문 뉴스룸(lge-newsroom-earnings)이 열리지 않을 때 대체. 다음 발표일은 원문 예고 미확인. 참고: 기존 'LG전자 뉴스룸'(L2) 항목에 L3를 질문으로 더하는 것도 검토"
+ },
+ {
+  "id": "lg-india-vs",
+  "questions": [
+   "L3"
+  ],
+  "indicators": [
+   "L3-T4",
+   "L3-T8"
+  ],
+  "name": "LG Electronics India 전장(VS) 발표·공시",
+  "publisher": "LG Electronics",
+  "url": "https://www.lg.com/global/business/insights/mobility/news/20261207-company-lg-india-enters-vehicle-solutions/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L3-E-017"
+  ],
+  "how": "search",
+  "query": "LG Electronics India vehicle solutions TCU Sri City BSE NSE",
+  "note": "인도 TCU 2028년 양산 목표 추적(L3-F-009). BSE·NSE 공시도 함께 확인"
+ },
+ {
+  "id": "omdia-display-dynamics-auto",
+  "questions": [
+   "L3"
+  ],
+  "indicators": [
+   "L3-T6"
+  ],
+  "name": "Omdia Display Dynamics(차량용 디스플레이)",
+  "publisher": "Omdia",
+  "url": "https://omdia.tech.informa.com/om148551/display-dynamics--december-2026-automotive-display-shipments-stay-flat-in-2026-while-display-area-grows-86",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L3-M-011"
+  ],
+  "how": "search",
+  "query": "Omdia automotive display shipments share panel maker",
+  "note": "차량용 디스플레이 출하·중국 패널사 비중. LG디스플레이 개별 점유율은 무료 요약에 없음"
+ },
+ {
+  "id": "continental-results",
+  "questions": [
+   "L3"
+  ],
+  "indicators": [
+   "L3-T2"
+  ],
+  "name": "Continental 분기 실적 보도자료",
+  "publisher": "Continental",
+  "url": "https://www.continental.com/en/press/press-releases/results-nine-months-2026/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L3-M-012"
+  ],
+  "how": "fetch",
+  "query": "Continental results quarter press release",
+  "note": "자동차 부문 분리 후 타이어 중심. VS 비교는 Aumovio로 대체"
+ },
+ {
+  "id": "aumovio-results-reuters",
+  "questions": [
+   "L3"
+  ],
+  "indicators": [
+   "L3-T2"
+  ],
+  "name": "Aumovio 분기 실적(Reuters 보도)",
+  "publisher": "Reuters (Euronext 게재)",
+  "url": "https://live.euronext.com/en/financial-news/aumovio-warns-years-weak-auto-production-despite-earnings-beat",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L3-M-013"
+  ],
+  "how": "search",
+  "query": "Aumovio quarterly results adjusted EBIT margin",
+  "note": "Aumovio 원문 보도자료는 열지 못함. 원문 URL 확보 시 A 항목으로 교체"
+ },
+ {
+  "id": "bosch-results-reuters",
+  "questions": [
+   "L3"
+  ],
+  "indicators": [
+   "L3-T2"
+  ],
+  "name": "Bosch 반기·연간 실적(Reuters 보도)",
+  "publisher": "Reuters (Euronext 게재)",
+  "url": "https://live.euronext.com/en/financial-news/bosch-profit-margin-slips-pressured-weak-car-production-one-charges",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L3-M-014"
+  ],
+  "how": "search",
+  "query": "Bosch profit margin Mobility sector results",
+  "note": "그룹 전체 기준. 모빌리티 부문 단독 마진은 Bosch 연차보고서(원문)로 확인 필요"
+ },
+ {
+  "id": "lgcns-newsroom-l4",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T4",
+   "L4-T8"
+  ],
+  "name": "LG CNS 뉴스룸 (AI 코딩·AX 성과)",
+  "publisher": "LG CNS",
+  "url": "https://www.lgcns.com/en/newsroom/press/detail.aicoding-2603-1",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-025"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "회사 뉴스룸. 사내 생산성 결과(DevOn AIND 26.1%) 출처. 목록 페이지로 바꿔 주간 확인 권장"
+ },
+ {
+  "id": "lge-newsroom-ax-l4",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T1",
+   "L4-T2",
+   "L4-T6"
+  ],
+  "name": "LG전자 뉴스룸 '모두의 AX'",
+  "publisher": "LG전자",
+  "url": "https://www.lge.co.kr/story/newsroom/236134",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-021"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "기존 lge-newsroom-kr(L2)에 L4를 더하는 방식으로 합쳐도 됨"
+ },
+ {
+  "id": "lg-press-hsad-ax",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T2",
+   "L4-T4"
+  ],
+  "name": "HSAD AX 성과 보도자료",
+  "publisher": "LG(HSAD)",
+  "url": "https://lg.co.kr/media/release/30615",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-015",
+   "L4-M-016"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "lg-press-release 주간 스캔으로 대체 가능"
+ },
+ {
+  "id": "lg-press-lguplus-aicc",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T5"
+  ],
+  "name": "LG유플러스 AI 네이티브 컨택센터 보도자료",
+  "publisher": "LG(LG유플러스)",
+  "url": "https://lg.co.kr/media/release/30616",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-017",
+   "L4-E-013"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "AICC 2030 목표와 대기시간 결과. lg-press-release 주간 스캔으로 대체 가능"
+ },
+ {
+  "id": "lg-press-lguplus-uone",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T5"
+  ],
+  "name": "LG유플러스 U+one 에이전트 보도자료",
+  "publisher": "LG(LG유플러스)",
+  "url": "https://lg.co.kr/media/release/30666",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-018"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "매장안내 에이전트 4분기 출시 예정이라고 밝힘"
+ },
+ {
+  "id": "lg-press-cns-exec2027",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [],
+  "name": "LG CNS 2027년 임원인사 보도자료",
+  "publisher": "LG(LG CNS)",
+  "url": "https://www.lg.co.kr/media/release/30811",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-E-017"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "연 1회(11월)"
+ },
+ {
+  "id": "zdnet-lgcns-q3-summary",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T7"
+  ],
+  "name": "LG CNS 분기 실적 종합(누적 AI·클라우드)",
+  "publisher": "지디넷코리아",
+  "url": "https://zdnet.co.kr/view/?no=20261030102104",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-009"
+  ],
+  "how": "search",
+  "query": "LG CNS 실적 AI·클라우드 누적",
+  "note": "회사 보도자료에 없는 누적치·비중이 있음. 4분기 실적은 관례상 1월 말(날짜 미확인)"
+ },
+ {
+  "id": "ddaily-lguplus-q3-summary",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T7"
+  ],
+  "name": "LG유플러스 분기 실적 종합(기업인프라·AIDC·솔루션)",
+  "publisher": "디지털데일리",
+  "url": "https://www.ddaily.co.kr/page/view/2026110417345291707",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "quarterly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-013"
+  ],
+  "how": "search",
+  "query": "LG유플러스 실적 기업인프라 솔루션 AICC",
+  "note": "회사 보도자료(lg.co.kr 30748)는 리다이렉트로 열리지 않았음"
+ },
+ {
+  "id": "zdnet-lgcns-lge-copilot",
+  "questions": [
+   "L4",
+   "L6"
+  ],
+  "indicators": [
+   "L4-T8",
+   "L4-T7"
+  ],
+  "name": "LG CNS·LG전자 Copilot 공급 계약 보도",
+  "publisher": "지디넷코리아",
+  "url": "https://zdnet.co.kr/view/?no=20260922173837",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-E-018"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "DART 공시 원문 미열람, 공시로 대체 필요"
+ },
+ {
+  "id": "mtn-lgcns-claude-preferred",
+  "questions": [
+   "L4",
+   "L6"
+  ],
+  "indicators": [
+   "L4-T8"
+  ],
+  "name": "LG CNS Claude 프리퍼드 등급 보도",
+  "publisher": "머니투데이방송(MTN)",
+  "url": "https://news.mtn.co.kr/article/2026101614391479750",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-E-015"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "인력 약 140명·사례 20여 건"
+ },
+ {
+  "id": "khan-claude-reseller",
+  "questions": [
+   "L4",
+   "L6"
+  ],
+  "indicators": [
+   "L4-T8"
+  ],
+  "name": "Anthropic 한·일 리셀러 프로그램 보도",
+  "publisher": "경향신문",
+  "url": "https://khan.co.kr/article/202612152024015",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-E-015",
+   "L4-E-012"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "Anthropic 공식 발표 원문은 미열람"
+ },
+ {
+  "id": "mt-en-lges-ai-design",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T4"
+  ],
+  "name": "LG에너지솔루션 AI 설계·RFx 단축 보도(영문)",
+  "publisher": "머니투데이(영문)",
+  "url": "https://www.mt.co.kr/en/industry/2026/12/17/2026121716313587002",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-019"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "AI 번역본, 한국어 원문으로 교체 필요"
+ },
+ {
+  "id": "herald-lguplus-copilot",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T1"
+  ],
+  "name": "LG유플러스 Copilot 도입 성과 보도(영문)",
+  "publisher": "헤럴드경제",
+  "url": "https://biz.heraldcorp.com/article/10783257",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-020"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "기준선(6월)"
+ },
+ {
+  "id": "herald-innotek-exaone-tabular",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T5"
+  ],
+  "name": "LG이노텍 엑사원 태뷸러 적용 보도(영문)",
+  "publisher": "헤럴드경제",
+  "url": "https://biz.heraldcorp.com/article/10872997",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-022"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "기준선(9월)"
+ },
+ {
+  "id": "herald-ai-lab-forum",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T5"
+  ],
+  "name": "LG AI연구원 헤럴드비즈니스포럼 강연 보도",
+  "publisher": "헤럴드경제",
+  "url": "https://biz.heraldcorp.com/article/10887560",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-014"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "적용 계열사 미공개"
+ },
+ {
+  "id": "herald-lguplus-aicc",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T5"
+  ],
+  "name": "LG유플러스 AICC 전략 보도",
+  "publisher": "헤럴드경제",
+  "url": "https://mbiz.heraldcorp.com/article/10888325",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-017"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": null
+ },
+ {
+  "id": "bizwatch-lgcns-kddi",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T8"
+  ],
+  "name": "LG CNS·KDDI 아태 AX 협약 보도",
+  "publisher": "비즈니스워치",
+  "url": "https://news.bizwatch.co.kr/article/mobile/2026/10/14/0027",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-E-014"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "업무협약, 금액 없음"
+ },
+ {
+  "id": "mydaily-lgcns-ai-revenue",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T7"
+  ],
+  "name": "LG CNS AI 매출 정의 비판 분석",
+  "publisher": "마이데일리",
+  "url": "https://www.mydaily.co.kr/page/view/2026052209555502408",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-023"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "반론 자료(counter 검색어)"
+ },
+ {
+  "id": "hellot-lgcns-2025q3",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [
+   "L4-T7"
+  ],
+  "name": "LG CNS 2025년 3분기 실적 보도",
+  "publisher": "헬로티",
+  "url": "https://www.hellot.net/mobile/article.html?no=106679",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-M-024"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": "전년 비교 기준선"
+ },
+ {
+  "id": "zdnet-it-services-exec2027",
+  "questions": [
+   "L4"
+  ],
+  "indicators": [],
+  "name": "IT서비스 3사 2027 임원인사 보도",
+  "publisher": "지디넷코리아",
+  "url": "https://zdnet.co.kr/view?no=20261204104448",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L4-E-017"
+  ],
+  "how": "fetch",
+  "query": null,
+  "note": null
+ },
+ {
+  "id": "lemat-genbench-leaderboard",
+  "questions": [
+   "L5"
+  ],
+  "indicators": [
+   "L5-T7"
+  ],
+  "name": "LeMat-GenBench 공개 리더보드 (소재 생성 AI 벤치마크)",
+  "publisher": "LeMaterial (Hugging Face Space)",
+  "url": "https://lematerial-lemat-genbench.hf.space/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L5-M-011"
+  ],
+  "how": "fetch",
+  "query": "LeMat-GenBench leaderboard",
+  "note": "모델 소속이 표시되지 않음. LG 모델 이름(또는 소속) 등재 여부와 MSUN+SUN 정렬 기준 순위를 확인한다. 연말 휴지 후 새해 재개 공지(날짜 미표기)."
+ },
+ {
+  "id": "lgresearch-news-l5",
+  "questions": [
+   "L5"
+  ],
+  "indicators": [
+   "L5-T1",
+   "L5-T6",
+   "L5-T7"
+  ],
+  "name": "LG AI연구원 뉴스 (EXAONE Discovery·학회·자율실험실)",
+  "publisher": "LG AI연구원",
+  "url": "https://www.lgresearch.ai/news/view?seq=664",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [],
+  "how": "search",
+  "query": "site:lgresearch.ai/news 엑사원 디스커버리 OR 자율실험실 OR 신소재",
+  "note": "R2 조사에서 seq=664(ICML 2026), seq=705(토크콘서트 Day2)를 열었다. 기존 기록은 같은 내용의 lg.co.kr 보도자료를 출처로 쓴다. 자율실험실 가동 발표(L5-F-008) 확인처."
+ },
+ {
+  "id": "asiatoday-lgchem-medix",
+  "questions": [
+   "L5"
+  ],
+  "indicators": [
+   "L5-T2"
+  ],
+  "name": "아시아투데이 (LG화학 MediX·AI 신약)",
+  "publisher": "아시아투데이",
+  "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261117010006328",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L5-E-014"
+  ],
+  "how": "search",
+  "query": "LG화학 MediX AI 에이전트 신약",
+  "note": "LG화학 블로그(blog.lgchem.com) 원문은 빈 페이지·권한 시간 초과로 열지 못해 언론으로 확인."
+ },
+ {
+  "id": "epnc-lgensol-ai-rnd",
+  "questions": [
+   "L5"
+  ],
+  "indicators": [
+   "L5-T1",
+   "L5-T5"
+  ],
+  "name": "테크월드 (LG에너지솔루션 AI R&D·자동 실험)",
+  "publisher": "테크월드",
+  "url": "https://www.epnc.co.kr/news/articleView.html?idxno=407239",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L5-E-011"
+  ],
+  "how": "search",
+  "query": "LG에너지솔루션 AI 코인셀 자동 제조 소재 탐색",
+  "note": "아이뉴스24(2026-09-21) 동일 내용 교차 확인."
+ },
+ {
+  "id": "aitimes-kr-lg-ai-science",
+  "questions": [
+   "L5"
+  ],
+  "indicators": [
+   "L5-T4"
+  ],
+  "name": "인공지능신문 (LG AI연구원 협력·EXAONE Discovery)",
+  "publisher": "인공지능신문",
+  "url": "https://www.aitimes.kr/news/articleView.html?idxno=42694",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L5-E-008"
+  ],
+  "how": "search",
+  "query": "엑사원 디스커버리 협약 site:aitimes.kr",
+  "note": "한국화학연구원-LG AI연구원 협약 보도."
+ },
+ {
+  "id": "etnews-en-lgchem-ai",
+  "questions": [
+   "L5"
+  ],
+  "indicators": [
+   "L5-T3"
+  ],
+  "name": "전자신문 영문판 (LG화학 AI 바이오)",
+  "publisher": "전자신문",
+  "url": "https://en.etnews.com/20261022200004",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L5-E-007"
+  ],
+  "how": "search",
+  "query": "LG Chem AI mRNA cancer vaccine preclinical site:en.etnews.com",
+  "note": "2027년 전임상을 '완료(finish)'로 적어 국문 보도('진행')와 다름. L5-E-007 상충 플래그."
+ },
+ {
+  "id": "axios-ai-drug-counter",
+  "questions": [
+   "L5"
+  ],
+  "indicators": [],
+  "name": "Axios (AI 신약 임상 성과 반론)",
+  "publisher": "Axios",
+  "url": "https://www.axios.com/2026/09/16/ai-drug-development",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L5-E-016"
+  ],
+  "how": "search",
+  "query": "AI drug discovery clinical impact limited site:axios.com",
+  "note": "반론(counter) 검색어용. 인용한 Nature Reviews Drug Discovery 논문 원문은 열지 못함."
+ },
+ {
+  "id": "koreatimes-lg-ai-science",
+  "questions": [
+   "L5"
+  ],
+  "indicators": [
+   "L5-T8"
+  ],
+  "name": "The Korea Times (LG CNS·CuspAI, LG화학 R&D)",
+  "publisher": "The Korea Times",
+  "url": "https://www.koreatimes.co.kr/business/companies/20260727/lg-cns-joins-global-ai-alliance-for-new-materials-discovery",
+  "grade": "B",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [],
+  "how": "search",
+  "query": "LG CNS CuspAI OR LG Chem R&D AI site:koreatimes.co.kr",
+  "note": "R2에서 열었으나 기존 기록(L5-M-007·L5-E-006, Asia Economy 출처)과 같은 내용이라 새 기록 없음. LG CNS 국내 고객 계약(L5-F-006) 확인처."
+ },
+ {
+  "id": "lge-global-b2b-nvidia-preferred",
+  "questions": [
+   "L6"
+  ],
+  "indicators": [
+   "L6-T2"
+  ],
+  "name": "LG전자 글로벌 뉴스룸 B2B: NVIDIA 전력·냉각 프리퍼드 파트너",
+  "publisher": "LG전자",
+  "url": "https://www.lg.com/global/newsroom/b2b/success-stories/lg-electronics-becomes-an-nvidia-preferred-partner-for-power-and-cooling-solutions/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L6-E-020"
+  ],
+  "how": "fetch",
+  "query": "LG Electronics NVIDIA preferred partner CDU approval",
+  "note": "CDU 승인 용량(600kW·1MW·2.6MW, 4.0MW는 2026년 말 계획). 4.0MW 승인 발표 여부를 L6-F-007 판정에 쓴다"
+ },
+ {
+  "id": "lge-global-vehicle-solutions-news",
+  "questions": [
+   "L6"
+  ],
+  "indicators": [
+   "L6-T7"
+  ],
+  "name": "LG전자 글로벌 뉴스룸 Vehicle Solutions",
+  "publisher": "LG전자",
+  "url": "https://www.lg.com/global/newsroom/news/vehicle-solutions/lg-electronics-expands-automotive-software-collaboration-with-google",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L6-E-031"
+  ],
+  "how": "search",
+  "query": "LG Electronics Google automotive Gemini AAOS",
+  "note": "Google 차량 SW 협력(L3-E-009와 같은 사건). CES 2027 완성차 시연 후속 확인"
+ },
+ {
+  "id": "lge-mobility-ces2027-insight",
+  "questions": [
+   "L6"
+  ],
+  "indicators": [
+   "L6-T1"
+  ],
+  "name": "LG전자 모빌리티 인사이트: CES 2027 안내",
+  "publisher": "LG전자",
+  "url": "https://www.lg.com/global/business/insights/mobility/news/20261201-event-lg-showcase-ces2027/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L6-E-028"
+  ],
+  "how": "fetch",
+  "query": "LG CES 2027 world premiere CLOiD bipedal",
+  "note": "월드 프리미어 2027-01-05 08:00 PST(행사 일정, 발표 기관 예고). L6-F-001 판정용"
+ },
+ {
+  "id": "lg-release-cns-general-atlantic",
+  "questions": [
+   "L6"
+  ],
+  "indicators": [
+   "L6-T5"
+  ],
+  "name": "LG 보도자료: LG CNS–제너럴 애틀랜틱 공동투자",
+  "publisher": "LG",
+  "url": "https://www.lg.co.kr/media/release/30624",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L6-E-021"
+  ],
+  "how": "search",
+  "query": "LG CNS 제너럴 애틀랜틱 공동투자",
+  "note": "투자 건별 공개 원칙. L6-F-009 판정용"
+ },
+ {
+  "id": "lg-release-uplus-token",
+  "questions": [
+   "L6"
+  ],
+  "indicators": [],
+  "name": "LG 보도자료: LG유플러스 토큰 최적화·Chip-Mix",
+  "publisher": "LG",
+  "url": "https://lg.co.kr/media/release/30784",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L6-E-026"
+  ],
+  "how": "search",
+  "query": "LG유플러스 토큰 사업화 Chip-Mix",
+  "note": "멀티 모델·멀티 칩 구성(종속 판단 근거). 2027년 B2B 토큰 사업화 후속 확인"
+ },
+ {
+  "id": "lg-release-cns-robotics-forum",
+  "questions": [
+   "L6"
+  ],
+  "indicators": [],
+  "name": "LG 보도자료: LG CNS 로보틱스 & 피지컬 AI 포럼",
+  "publisher": "LG",
+  "url": "https://lg.co.kr/media/release/30776",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L6-E-024"
+  ],
+  "how": "search",
+  "query": "LG CNS 로보틱스 피지컬 AI 포럼 피지컬웍스",
+  "note": "자체 학습·관제 플랫폼(피지컬웍스 포지·바통)"
+ },
+ {
+  "id": "lge-kr-newsroom-dsx-ready",
+  "questions": [
+   "L6"
+  ],
+  "indicators": [
+   "L6-T2"
+  ],
+  "name": "LG전자 국내 뉴스룸: CDU DSX Ready",
+  "publisher": "LG전자",
+  "url": "https://www.lge.co.kr/story/newsroom/236188",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2026-12-26",
+  "last_record": [
+   "L6-M-002"
+  ],
+  "how": "fetch",
+  "query": "LG전자 CDU 엔비디아 승인",
+  "note": "대용량 CDU 2.6MW로 표기(LG 보도자료는 2.5MW, 확인 필요)"
  }
 ]
