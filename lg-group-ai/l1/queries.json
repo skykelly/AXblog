@@ -5,19 +5,29 @@
   "LG에너지솔루션 데이터센터 ESS BESS 빅테크 공급 계약",
   "LG CNS 데이터센터 DBO 수주 AI 데이터센터 구축",
   "LG유플러스 파주 AIDC 고객 확보 매출",
-  "LG전자 ES사업본부 실적 냉각 수주액"
+  "LG전자 ES사업본부 실적 냉각 수주액",
+  "LG전자 버지니아 칠러 공장 생산 가동",
+  "LG전자 CDU 엔비디아 인증 4MW DSX",
+  "LG CNS 자카르타 AI 데이터센터 KMG 400MW",
+  "LG유플러스 파주 AIDC 준공 본계약 2동",
+  "LG에너지솔루션 ESS 수주잔고 데이터센터 BBU"
  ],
  "en": [
   "LG Electronics AI data center cooling order CDU chiller",
   "LG Energy Solution BESS data center hyperscaler supply agreement",
   "LG CNS data center build operate contract AI",
   "LG Uplus Paju AI data center customer",
-  "LG Microsoft data center cooling supply deal"
+  "LG Microsoft data center cooling supply deal",
+  "LG Electronics Air Control Concept chiller supply",
+  "LG Energy Solution ESS order backlog GWh data center",
+  "LG CNS Jakarta hyperscale AI data center"
  ],
  "counter": [
   "LG CDU supply contract delayed OR not signed",
   "Vertiv Schneider liquid cooling market share CDU competition",
-  "LG data center cooling revenue small share"
+  "LG data center cooling revenue small share",
+  "new cooling supplier qualification data center operators survey",
+  "Vertiv organic orders backlog quarterly results"
  ],
  "watch": [
   "LG전자 뉴스룸·IR (ES사업본부)",
@@ -30,6 +40,9 @@
   "Microsoft",
   "Air Control Concept(AIR)",
   "Vertiv",
-  "Schneider Electric"
+  "Schneider Electric",
+  "GS건설·GRC(액침냉각)",
+  "DTE Energy",
+  "KMG(시나르마스·한국투자리얼에셋운용 합작)"
  ]
 }
