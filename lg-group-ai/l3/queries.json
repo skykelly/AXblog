@@ -5,19 +5,27 @@
   "LG전자 전장 분기 실적 매출 영업이익 수주잔고",
   "LG이노텍 라이다 자율주행 센싱 수주 고객",
   "LG디스플레이 차량용 OLED 공급 점유율",
-  "LG에너지솔루션 BMS 배터리 소프트웨어 SDVerse 고객"
+  "LG에너지솔루션 BMS 배터리 소프트웨어 SDVerse 고객",
+  "LG전자 제네시스 GV90 차량 솔루션 공급",
+  "LG전자 인도법인 전장 텔레매틱스 TCU 양산",
+  "LG유플러스 익시 드라이빙 차량 AI 에이전트 탑재 완성차"
  ],
  "en": [
   "LG Electronics Vehicle Solution order SDV cockpit automaker",
   "LG Electronics NVIDIA DRIVE Hyperion ADAS customer",
   "LG Innotek lidar sensing order OEM",
   "LG Display automotive OLED market share",
-  "LG Magna e-Powertrain new customer Hungary"
+  "LG Magna e-Powertrain new customer Hungary",
+  "LG Electronics SDA smart telematics mass production",
+  "LG Electronics India vehicle solutions TCU Sri City",
+  "Aumovio adjusted EBIT margin quarter"
  ],
  "counter": [
   "LG전자 전장 성장 둔화 전기차 수요 정체",
   "automaker in-house software OS supplier role shrinks",
-  "LG Magna loss EV slowdown"
+  "LG Magna loss EV slowdown",
+  "Samsung Display Genesis GV90 OLED panel supply",
+  "Tier 1 SDV software reuse automaker in-house"
  ],
  "watch": [
   "LG전자 뉴스룸(VS)",
@@ -29,6 +37,9 @@
   "LG마그나 이파워트레인",
   "NVIDIA",
   "Renault Group",
-  "Omdia·UBI리서치·TechInsights"
+  "Omdia·UBI리서치·TechInsights",
+  "LG Electronics India (BSE·NSE 공시)",
+  "LG유플러스 (차량 AI)",
+  "Aumovio·Bosch 분기 실적"
  ]
 }
