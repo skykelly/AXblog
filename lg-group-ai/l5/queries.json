@@ -5,19 +5,28 @@
   "LG화학 AI 신약 후보물질 전임상 임상",
   "LG에너지솔루션 AI 소재 탐색 자동 실험 배터리 개발",
   "람시딜 LG생활건강 제품 출시",
-  "디앤디파마텍 LG AI연구원 펩타이드 후보"
+  "디앤디파마텍 LG AI연구원 펩타이드 후보",
+  "LG AI연구원 자율실험실 가동",
+  "LG화학 MediX AI 에이전트 신약",
+  "LG화학 mRNA 항암백신 신항원 AI 전임상",
+  "한국화학연구원 LG AI연구원 엑사원 디스커버리 실험 검증",
+  "LG CNS AI 신약개발 플랫폼 구축"
  ],
  "en": [
   "LG AI Research EXAONE Discovery materials",
   "LG Chem AI drug discovery candidate preclinical",
   "LG Energy Solution AI battery materials discovery autonomous lab",
   "LabGenius LG Chem option",
-  "CuspAI AI Materials Foundry LG CNS customer"
+  "CuspAI AI Materials Foundry LG CNS customer",
+  "LeMat-GenBench leaderboard LG",
+  "LG AI Research Reaxys Elsevier chemical vision AI"
  ],
  "counter": [
   "AI drug discovery clinical failure hype",
   "AI materials discovery claims not validated experiment",
-  "AI designed drug candidates phase 1 success rate"
+  "AI designed drug candidates phase 1 success rate",
+  "AI drug discovery clinical impact limited Nature Reviews Drug Discovery",
+  "autonomous lab AI materials discovery criticism"
  ],
  "watch": [
   "LG AI연구원 (lgresearch.ai, lg.co.kr 보도자료)",
@@ -30,6 +39,8 @@
   "갤럭스(Galux)",
   "CuspAI",
   "한국화학연구원(KRICT)",
-  "Flagship Pioneering"
+  "Flagship Pioneering",
+  "LeMat-GenBench 리더보드 (lematerial-lemat-genbench.hf.space)",
+  "LG AI연구원 뉴스 (lgresearch.ai/news)"
  ]
 }
