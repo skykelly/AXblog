@@ -5,19 +5,28 @@
   "LG 마이크로소프트 파트너십 코파일럿 도입",
   "LG CNS 전략적 협력 MOU AI",
   "LG테크놀로지벤처스 AI 로봇 투자",
-  "엑사원 파트너 공개 API 협력"
+  "엑사원 파트너 공개 API 협력",
+  "LG CNS 클로드 프리퍼드 리셀러 고객",
+  "LG전자 엔비디아 CDU 승인 4.0MW",
+  "LG전자 글로벌 파트너십 센터 협력",
+  "LG CNS 제너럴 애틀랜틱 공동투자"
  ],
  "en": [
   "LG Group NVIDIA partnership humanoid GR00T",
   "LG Microsoft partnership Copilot data center",
   "LG CNS partnership Anthropic OpenAI Palantir",
   "LG Technology Ventures invests robotics AI startup",
-  "EXAONE partnership enterprise customers"
+  "EXAONE partnership enterprise customers",
+  "LG Electronics NVIDIA preferred partner CDU approval",
+  "LG CNS Anthropic Claude reseller customer",
+  "LG Electronics Google automotive Gemini AAOS"
  ],
  "counter": [
   "LG AI partnership no contract value undisclosed",
   "LG reliance on foreign AI models sovereign AI",
-  "LG humanoid robot delay"
+  "LG humanoid robot delay",
+  "LG humanoid NVIDIA reference robot dependence",
+  "LG CNS Claude customers undisclosed"
  ],
  "watch": [
   "LG 보도자료(lg.co.kr)",
@@ -34,6 +43,9 @@
   "Skild AI",
   "Google",
   "Amazon",
-  "Meta"
+  "Meta",
+  "General Atlantic",
+  "KDDI",
+  "LG전자 글로벌 파트너십 센터"
  ]
 }

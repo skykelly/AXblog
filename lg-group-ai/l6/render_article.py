@@ -1,5 +1,6 @@
-"""records.jsonl → 기준 아티클 HTML (L6 R1).
-순서: 한 줄 답 → 해석 → 주요 사건 → 전망 → 파트너별 협력 단계 → 핵심 지표 → 미확인·경고
+"""records.jsonl → 아티클 HTML (L6 R2 딥리서치 회차, 2026-12-26).
+순서: 한 줄 답(+R1 대비 바뀐 판정) → 해석 → 주요 사건 → 전망 → 파트너별 협력 단계 → 핵심 지표 → 미확인·경고
+출력: article_r2.html, signal_r2.json (R1 보관본 article_r1.html·signal_r1.json은 건드리지 않는다)
 """
 import json, html, re, sys
 from pathlib import Path
@@ -23,35 +24,65 @@ TITLE = "LG의 AI 동맹은 무엇을 바꾸고 있나"
 QUESTION = "LG는 자체 AI 역량과 외부 파트너를 어떻게 결합하며, 협력이 기술·고객·공급망·시장 접근에 어떤 변화를 만드는가?"
 
 # 1. 한 줄 답 ----------------------------------------------------------
-ONE_LINE = ("2026년 10월 현재 LG의 AI 동맹 가운데 상용 계약까지 간 것은 LG가 '고객'인 협력이다. Palantir(그룹 PoC → 본 계약)와 Anthropic(그룹 통합 Claude 계약)이 그렇다. "
-            "LG가 '공급자'가 되는 협력은 공급망 입구에 섰다. NVIDIA와는 세 분야·여섯 계열사가 공동개발 중이고 LG전자 CDU와 엔솔 ESS가 DSX Ready에 들어갔으며, Microsoft와는 9월 냉각·전력·IT 공급 기회를 함께 찾기로 했다. 다만 의사결정(Palantir)·로봇 두뇌(Skild·GR00T)·컴퓨팅(NVIDIA) 같은 핵심층은 외부에 기대고 있다.")
-ONE_LINE_BASIS = ["L6-I-001", "L6-I-002", "L6-I-003", "L6-I-004"]
+ONE_LINE = ("2026년 12월 현재 LG의 AI 동맹 가운데 상용 계약까지 간 것은 여전히 LG가 '고객'인 협력이다. Palantir·Anthropic에 Microsoft(LG유플러스 Copilot 전사 도입, LG전자 대상 5년 2,578억 원 Copilot 계약 보도)가 더해졌고, "
+            "Anthropic은 LG CNS가 국내 첫 프리퍼드 등급과 국내 리셀러 자격을 얻어 유통으로 넓어졌다. LG가 '공급자'인 협력은 NVIDIA 파트너 인증(전력·냉각 프리퍼드 파트너, CDU 3종·BESS 승인)과 Microsoft의 LG 솔루션 검토 단계이고, 공개된 공급 계약은 없다. "
+            "업무 AI·추론 칩은 여러 파트너를 섞어 쓰지만, 로봇 두뇌는 CES 2027 이족보행 로봇까지 NVIDIA 스택에 기댄다.")
+ONE_LINE_BASIS = ["L6-I-001", "L6-I-009", "L6-I-002", "L6-I-003", "L6-I-008"]
 ANSWER_ROWS = [
-    ("상용 계약 (LG가 고객)", "Palantir: 계열사 PoC 뒤 본 계약, FDE 조직. Anthropic: 그룹 통합 Claude Enterprise(2023년부터 지분 보유).", ["L6-E-002", "L6-E-006"]),
-    ("공급망 입구 (LG가 공급자)", "NVIDIA: M.A.P. 세 분야·여섯 계열사, CDU·ESS가 DSX Ready에 포함. Microsoft: 냉각·전력·IT 공급 기회 탐색(금액 미공개).", ["L6-M-001", "L6-M-002", "L6-M-003"]),
-    ("공동개발·투자", "Skild AI(RFM, 지분 투자), Dexmate(투자 3개월 뒤 물류 실증), D&D Pharmatech·LabGenius(신약), Aeva(라이다), CuspAI(소재).", ["L6-E-001", "L6-E-007", "L6-E-008", "L6-E-010"]),
-    ("재판매", "LG CNS가 ChatGPT Enterprise 약 10곳, Palantir·CuspAI를 외부 고객에 공급.", ["L6-M-007", "L6-I-006"]),
-    ("종속 위험", "의사결정·로봇 두뇌·컴퓨팅은 외부. LG가 쥔 축은 EXAONE, PhysicalWorks, 현장 데이터.", ["L6-I-004"]),
+    ("상용 계약 (LG가 고객)", "Palantir: 계열사 PoC 뒤 본 계약. Anthropic: 그룹 통합 Claude Enterprise. Microsoft: LG유플러스 Copilot 전사 도입(6월), LG CNS–LG전자 Copilot 공급 계약 2,578억 원(5년, 보도·DART 미확인).", ["L6-E-002", "L6-E-006", "L6-E-015", "L6-M-008"]),
+    ("유통·재판매 (LG CNS)", "Claude: 국내 첫 CPN 프리퍼드(구축 20여 건, 그룹 내외 구분 없음), 국내 리셀러 4곳 중 하나. ChatGPT Enterprise: 1분기 고객 약 10곳. 그룹 밖 Claude 고객 수는 미공개.", ["L6-M-009", "L6-E-030", "L6-M-007"]),
+    ("공급망 입구 (LG가 공급자)", "NVIDIA: LG전자 전력·냉각 프리퍼드 파트너, CDU 3종 승인(4.0MW는 2026년 말 승인 계획), LG에너지솔루션 BESS DSX Ready. Microsoft: 냉각·에너지 솔루션 검토 중. 공급 계약은 미공개.", ["L6-E-020", "L6-M-002", "L6-E-016"]),
+    ("공동개발·투자", "NVIDIA 이족보행 레퍼런스 로봇(CES 2027 공개 발표), Google 차량 SW(AAOS·Gemini 통합 시험), Skild AI·Dexmate·신약 파트너, KDDI(아태 MOU)·제너럴 애틀랜틱(공동투자 틀).", ["L6-E-012", "L6-E-028", "L6-E-031", "L6-E-001", "L6-E-007", "L6-E-014", "L6-E-021"]),
+    ("종속 위험", "업무 AI·추론 칩은 다중화(EXAONE·Gemini·자체 모델, 퓨리오사AI·NVIDIA·AMD). 의사결정은 Palantir, 로봇 두뇌·컴퓨팅은 NVIDIA. LG가 쥔 축은 EXAONE, 액추에이터, 자체 학습·관제 플랫폼, 현장 데이터.", ["L6-I-008", "L6-I-004"]),
 ]
 answer_rows = "".join(f'<div class="arow"><dt>{E(k)}</dt><dd>{E(v)} {tags(ids)}</dd></div>' for k, v, ids in ANSWER_ROWS)
 
+# 1-1. R1 대비 바뀐 판정 -------------------------------------------------
+R1_ONE_LINE = ("2026년 10월 현재 LG의 AI 동맹 가운데 상용 계약까지 간 것은 LG가 '고객'인 협력이다. Palantir(그룹 PoC → 본 계약)와 Anthropic(그룹 통합 Claude 계약)이 그렇다. "
+               "LG가 '공급자'가 되는 협력은 공급망 입구에 섰다. NVIDIA와는 세 분야·여섯 계열사가 공동개발 중이고 LG전자 CDU와 엔솔 ESS가 DSX Ready에 들어갔으며, Microsoft와는 9월 냉각·전력·IT 공급 기회를 함께 찾기로 했다. 다만 의사결정(Palantir)·로봇 두뇌(Skild·GR00T)·컴퓨팅(NVIDIA) 같은 핵심층은 외부에 기대고 있다.")
+CHANGES = [
+    ("한 줄 답", R1_ONE_LINE, ONE_LINE,
+     "Microsoft가 고객 쪽 상용 계약에 더해졌고, Anthropic은 프리퍼드 등급·리셀러 지정으로 유통이 넓어졌다. NVIDIA 공급망 입구는 파트너 등급과 CDU 3종 승인으로 구체화됐다. 종속 판단은 층별로 나눴다(업무 AI·칩 다중화, 로봇 두뇌 NVIDIA). '고객 쪽만 상용 계약' 판정은 그대로다.",
+     ["L6-M-008", "L6-E-015", "L6-E-030", "L6-E-020", "L6-E-028", "L6-I-008"]),
+    ("Microsoft 협력 단계", "발표·MOU", "상용 계약 (LG가 고객)",
+     "LG유플러스가 Copilot을 표준 업무 도구로 전사 도입했고, LG CNS가 LG전자에 Copilot을 공급하는 5년 2,578억 원 계약이 보도됐다(DART 원문 미확인). 공급 쪽은 여전히 검토 단계다.",
+     ["L6-E-015", "L6-M-008", "L6-E-016", "L6-I-003"]),
+    ("판정 대상 파트너", "10곳", "13곳",
+     "Google(차량 SW 공동개발·실증), KDDI(아태 MOU), 제너럴 애틀랜틱(공동투자 틀)을 더했다.",
+     ["L6-E-031", "L6-E-014", "L6-E-021"]),
+    ("포털 칩", "상용 계약 3곳, 모두 LG가 고객", "상용 계약 4곳, 모두 LG가 고객", "Microsoft 단계 상향의 결과다. LG가 공급자인 상용 계약은 여전히 없다.", ["L6-I-001"]),
+    ("포털 게이지 · 상용 계약 이상", "10곳 중 3곳", "13곳 중 4곳", "Microsoft 상향(+1)과 파트너 3곳 추가.", ["L6-M-008", "L6-E-031"]),
+    ("포털 경계값", "NVIDIA 공동개발 → 계약", "NVIDIA 파트너 인증 → 공급 계약",
+     "LG전자가 NVIDIA 전력·냉각 프리퍼드 파트너가 되고 CDU 3종이 승인돼, 남은 관문이 고객 프로젝트 공급 계약으로 좁혀졌다.", ["L6-E-020", "L6-M-002"]),
+    ("핵심층 종속 지도", "핵심층 5행", "핵심층 6행 (차량 SW 추가)",
+     "로봇 두뇌 행에 NVIDIA 스택(Jetson Thor·GR00T·Cosmos)과 LG 자산(액추에이터·자체 학습·관제 플랫폼·서울대 공동연구)을, 업무 AI 행에 LG유플러스 멀티 모델을 넣었다. 층별 종속도 판정은 그대로다.",
+     ["L6-E-028", "L6-E-029", "L6-E-024", "L6-E-026", "L6-E-031", "L6-I-008"]),
+    ("추적 지표 값 확보", "7/8", "8/8", "T3 그룹이 고객인 플랫폼 계약에 첫 값(LG전자 대상 Copilot 계약 2,578억 원)이 생겼다.", ["L6-M-008"]),
+]
+change_rows = "".join(f"""<tr><td class="tgt">{E(k)}</td><td class="muted">{E(a)}</td><td>{E(b)}</td><td>{E(w)} {tags(ids)}</td></tr>""" for k, a, b, w, ids in CHANGES)
+changes_html = f"""<h3 class="subhead">R1 대비 바뀐 판정</h3><p class="lead muted">'상용 계약은 LG가 고객인 협력에서만' 판정과 NVIDIA·Palantir의 단계·종속도는 유지했다. 바뀐 항목만 적는다.</p>
+  <div class="tablewrap"><table><thead><tr><th>항목</th><th>R1 (2026-10-09)</th><th>R2 (2026-12-26)</th><th>이유 · 근거</th></tr></thead><tbody>{change_rows}</tbody></table></div>"""
+
 # 2. 해석 --------------------------------------------------------------
 NARRATIVE = [
-    ("상용 계약까지 간 협력은 LG가 고객인 쪽이다. LG CNS는 3월 Palantir와 전략적 파트너십을 맺었는데, LG 계열사 품질 관리 PoC를 거쳐 본 계약이 됐다. 6월에는 Anthropic과 그룹 전 계열사에 적용할 수 있는 Claude Enterprise 통합 계약을 맺었다. "
-     "LG테크놀로지벤처스가 2023년부터 지분을 가진 회사다. 반면 LG가 공급자가 되는 협력은 아직 계약 이전이다.",
-     ["L6-E-002", "L6-E-006", "L6-I-001"]),
-    ("NVIDIA는 가장 넓은 축이다. 6월 구광모 회장과 젠슨 황 CEO가 모빌리티·AI 인프라·피지컬 AI의 M.A.P. 협력과 레퍼런스 로봇 공동 개발에 합의했고, 여섯 계열사가 참여한다. 2주 뒤 30여 명의 워킹그룹이 NVIDIA 본사를 찾았다. "
-     "9월에는 LG전자의 대용량 CDU와 LG에너지솔루션의 ESS가 NVIDIA의 AI 팩토리 프로그램 'DSX Ready' 제품에 들어가, NVIDIA 기반 데이터센터의 공급망 입구에 섰다.",
-     ["L6-E-005", "L6-M-001", "L6-E-009", "L6-M-002", "L6-I-002"]),
-    ("Microsoft와는 LG가 고객이자 공급자 후보인 양면 관계다. 9월 LG그룹 사장단이 Microsoft 본사에서 AI 데이터센터·AX·피지컬 AI 세 분야의 전략적 파트너십을 맺었다. LG는 사무직에 Copilot 등을 도입하고, Microsoft 데이터센터에 냉각·전력·IT를 공급할 기회를 함께 찾는다. "
-     "공급 쪽은 금액·물량이 공개되지 않은 탐색 단계다.",
-     ["L6-E-011", "L6-M-003", "L6-I-003"]),
-    ("CVC 투자는 협력과 실증으로 이어지는 옵션이다. 확인된 AI·로봇 지분 투자는 Anthropic, Skild AI, Dexmate, 스마트레이더시스템 네 건이다. 가장 빠른 전환은 Dexmate로, 3월 투자 뒤 6월 LX판토스 물류 실증에 투입됐다. "
-     "파트너 기술은 LG CNS의 외부 사업으로도 흐른다. ChatGPT Enterprise를 약 10곳에 팔았고, CuspAI 소재 AI 협력체(48개 기관)에서는 국내 공급 파트너를 맡았다.",
-     ["L6-M-004", "L6-E-007", "L6-M-007", "L6-E-010", "L6-I-005", "L6-I-006"]),
-    ("빠른 속도의 이면에는 종속 위험이 있다. 구광모 회장이 4월 실리콘밸리(Palantir·Skild), 6월 젠슨 황, 9월 사티아 나델라를 직접 만나며 협력을 끌어올렸지만, 의사결정·온톨로지는 Palantir, 로봇 두뇌는 Skild AI와 NVIDIA GR00T, 컴퓨팅은 NVIDIA에 기댄다. "
-     "LG가 직접 쥔 축은 EXAONE, PhysicalWorks 같은 운영 플랫폼, 그리고 공장·배터리·차량의 현장 데이터다.",
-     ["L6-E-003", "L6-E-005", "L6-E-011", "L6-I-004", "L6-I-007"]),
+    ("상용 계약까지 간 협력은 여전히 LG가 고객인 쪽이다. LG CNS는 3월 Palantir와 계열사 품질 관리 PoC를 거쳐 본 계약을 맺었고, 6월 Anthropic과 그룹 전 계열사에 적용할 수 있는 Claude Enterprise 통합 계약을 맺었다. "
+     "Microsoft도 이 쪽으로 들어왔다. LG유플러스는 6월 Copilot을 표준 업무 도구로 전사 도입했고, LG CNS가 LG전자에 Copilot을 공급하는 5년 2,578억 원 계약(LG CNS 전년 매출의 4.21%)이 9월 보도됐다. 계약 기간은 11월 1일 시작됐다.",
+     ["L6-E-002", "L6-E-006", "L6-E-015", "L6-M-008", "L6-I-001"]),
+    ("Anthropic 협력은 그룹 도입에서 외부 유통으로 넓어졌다. LG CNS는 10월 Claude 파트너 네트워크의 프리퍼드 등급을 국내 처음 받았고(전문 인력 약 140명, 구축 20여 건), 12월 Anthropic이 한국에서 처음 연 리셀러 프로그램의 국내 4곳에 들어갔다. "
+     "OpenAI ChatGPT Enterprise도 1분기 약 10곳에 재판매했다. 다만 Claude 구축 사례 중 그룹 밖 고객이 몇 곳인지는 공개되지 않았다.",
+     ["L6-E-006", "L6-M-009", "L6-E-030", "L6-M-007", "L6-I-009", "L6-I-006"]),
+    ("NVIDIA는 가장 넓은 축이고, 공급망 입구가 구체화됐다. 8월 MOU로 이족보행 레퍼런스 로봇(2027년 1분기)과 AI 팩토리 레퍼런스 사이트(2027년 상반기) 일정이 정해졌다. 9월 LG전자는 NVIDIA 파트너 네트워크의 전력·냉각 프리퍼드 파트너가 됐고, CDU는 600kW·1MW·대용량 모델이 승인됐다. "
+     "대용량 모델 용량은 출처마다 2.5MW와 2.6MW로 다르다. LG에너지솔루션 BESS도 DSX Ready에 들어갔다. 11월에는 GR00T·Cosmos로 학습한 클로이드가 세탁기 공정 작업을 시연했다고 보도됐다. 고객 프로젝트 공급 발표는 아직 없다.",
+     ["L6-E-012", "L6-E-020", "L6-M-002", "L6-E-023", "L6-I-002"]),
+    ("LG가 공급자인 다른 협력도 계약 이전이다. Microsoft와는 9월 AI 데이터센터·AX·피지컬 AI 세 분야 파트너십을 맺었고, 12월 신년사 영상에서 Microsoft 임원은 LG 냉각·에너지 솔루션을 검토 중이라고 말했다. "
+     "새 파트너는 공동개발과 MOU 단계다. LG전자는 Google과 차량 플랫폼에 AAOS·Gemini를 통합해 시험하고, LG CNS는 KDDI와 아시아·태평양 AX 사업 MOU를, 제너럴 애틀랜틱과 공동투자 틀을 맺었다. 세 협력 모두 금액은 공개되지 않았다.",
+     ["L6-E-011", "L6-M-003", "L6-E-016", "L6-E-031", "L6-E-014", "L6-E-021", "L6-I-003", "L6-I-011"]),
+    ("종속 위험은 층마다 방향이 다르다. 업무 AI와 추론 칩은 다중화가 진행된다. LG유플러스는 EXAONE·Gemini·자체 모델과 퓨리오사AI·NVIDIA·AMD 칩을 섞어 쓰고, LG AI연구원은 K-EXAONE API를 무료로 열고 SI·클라우드 파트너를 거쳐 EXAONE을 외부에 공급한다. "
+     "로봇 두뇌는 반대다. CES 2027 이족보행 클로이드는 Jetson Thor·GR00T·Cosmos를 쓴다고 보도됐고, LG 보도자료도 이 로봇을 'NVIDIA 레퍼런스 로봇'이라 부른다. LG가 따로 쥔 로봇 자산은 액추에이터, 학습 데이터, LG CNS의 자체 학습·관제 플랫폼, 서울대 공동연구센터다.",
+     ["L6-E-026", "L6-E-013", "L6-E-019", "L6-E-028", "L6-E-025", "L6-E-029", "L6-E-024", "L6-E-017", "L6-I-008", "L6-I-004"]),
+    ("협력 창구는 오너 회동에서 상설 조직으로 옮겨가는 순서다. 구광모 대표는 6·8월 NVIDIA, 9월 Microsoft 경영진을 직접 만났고, 11월 LG전자가 CEO 직속 글로벌 파트너십 센터를 만들어 9월 회동 참석자에게 맡겼다. 12월 신년사는 외부 역량과의 협력을 다시 강조했다. "
+     "투자 쪽에서는 LG테크놀로지벤처스가 8억 9천만 달러 펀드로 2026년 1분기에만 6개 라운드에 참여했고, 확인된 AI·로봇 지분 투자는 다섯 건이다.",
+     ["L6-E-005", "L6-E-012", "L6-E-011", "L6-E-027", "L6-E-016", "L6-M-010", "L6-M-004", "L6-I-010", "L6-I-005"]),
 ]
 narrative_html = "".join(para(t, ids) for t, ids in NARRATIVE)
 DIR = {"강화": "up", "약화": "down", "중립": "flat"}
@@ -60,14 +91,16 @@ irows = "".join(f"""<tr id="{E(r['id'])}"><td><span class="dir {DIR[r['direction
   for r in recs if r["type"] == "해석")
 
 # 3. 주요 사건 (최신순) ------------------------------------------------
-EVENTS_LEAD = ("9월 Microsoft 사장단 파트너십과 NVIDIA DSX Ready 포함이 가장 최근의 큰 사건이다. 6월에는 NVIDIA M.A.P.·Claude Enterprise·신약 협력이 몰렸고, 3월 Palantir 본 계약과 4월 구광모 회장의 실리콘밸리 방문이 그 앞에 있다.")
+EVENTS_LEAD = ("R1 이후 사건은 세 갈래다. NVIDIA 쪽은 9월 LG전자의 전력·냉각 프리퍼드 파트너 등재와 12월 CES 2027 이족보행 클로이드 공개 발표, Anthropic 쪽은 10월 프리퍼드 등급과 12월 국내 리셀러 지정, "
+               "조직 쪽은 11월 LG전자 글로벌 파트너십 센터 신설과 12월 신년사다. Google(차량 SW)·KDDI·제너럴 애틀랜틱이 새 파트너로 더해졌다.")
 events = sorted([r for r in recs if r["type"] == "사건" and r.get("verified")], key=lambda r: r["date"], reverse=True)
 erows = "".join(f"""<li id="{E(r['id'])}"><time>{E(r['date'])}</time><div><b>{E(r['actor'])}</b> {E(r['statement'])}
   <div class="src">{src_links(r)} <code>{E(r['id'])}</code></div></div></li>""" for r in events)
 
 # 4. 전망 --------------------------------------------------------------
 FORECAST_LEAD = ("2027년 말을 기준으로 두 시나리오를 세웠다. 갈림길은 협력이 LG의 공급 계약(NVIDIA·Microsoft)과 현장 성과(외부 로봇 파운데이션 모델)로 이어지는지, "
-                 "아니면 회동·MOU·프로그램 참여에 머물며 외부 의존만 깊어지는지다.")
+                 "아니면 회동·MOU·프로그램 참여에 머물며 외부 의존만 깊어지는지다. R2에서는 4.0MW CDU 승인, Claude 그룹 밖 고객 공개, 제너럴 애틀랜틱 첫 투자 공개에 대한 세부 전망 3건을 더했다. "
+                 "Copilot 도입 전망(2026년 말 마감)은 전망 작성 전 발표를 셀지 기준이 정해지지 않아 마감 뒤 판정한다.")
 scen = sorted([r for r in recs if r["type"] == "전망" and r.get("scenario")], key=lambda r: 0 if r["scenario"] == "낙관" else 1)
 scen_html = ""
 for r in scen:
@@ -97,8 +130,8 @@ SG_DEF = {
     "상용 계약": "유료 계약이 확인됐다 (LG가 고객이든 공급자든).",
     "매출·시장 접근": "협력으로 생긴 LG의 매출, 또는 파트너를 통한 새 시장 진입이 공개됐다.",
 }
-STAGE_LEAD = ("상용 계약까지 간 협력은 Palantir·Anthropic·OpenAI 세 곳이고, 모두 LG가 도구를 사거나 재판매하는 쪽이다. NVIDIA·Skild·Dexmate·신약 파트너는 공동개발·실증, "
-              "Microsoft·CuspAI·SDVerse는 발표 단계다. 협력으로 생긴 LG의 매출이나 새 시장 진입이 공개된 곳은 아직 없다. 개별 제품·계약 성과는 L1~L5에 기록한다.")
+STAGE_LEAD = ("상용 계약까지 간 협력은 Palantir·Anthropic·OpenAI·Microsoft 네 곳이고, 모두 LG가 도구를 사거나 재판매하는 쪽이다. NVIDIA·Google·Skild·Dexmate·신약 파트너는 공동개발·실증, "
+              "KDDI·제너럴 애틀랜틱·CuspAI·SDVerse는 발표·MOU 단계다. Anthropic은 리셀러 자격을 얻었지만 그룹 밖 고객·매출이 공개되지 않아 상용 계약에 둔다. 개별 제품·계약 성과는 L1~L5에 기록한다.")
 CUST = {"종속 높음": "agent", "종속 중간": "platform", "종속 낮음": "brand"}
 CUST_DEF = {
     "종속 높음": "LG 사업의 핵심층(의사결정·로봇 두뇌·컴퓨팅)이 그 파트너 기술에 의존하고, 병행하는 대안이 확인되지 않았다.",
@@ -108,13 +141,16 @@ CUST_DEF = {
 # (파트너, 단계, 잠정, 종속도, 근거, 기록)
 STAGES = [
     ("Palantir (LG CNS)", "상용 계약", False, "종속 높음", "계열사 품질 PoC → 본 계약, FDE 조직. 의사결정·온톨로지층에 병행 대안 미확인", ["L6-E-002"]),
-    ("Anthropic (LG CNS·그룹)", "상용 계약", False, "종속 중간", "Claude Enterprise 그룹 통합 계약, 2023년 지분 투자. OpenAI·EXAONE과 병행", ["L6-E-006"]),
+    ("Anthropic (LG CNS·그룹)", "상용 계약", False, "종속 중간", "그룹 통합 계약(6월) → 국내 첫 CPN 프리퍼드(10월) → 국내 리셀러(12월). 그룹 밖 고객 수 미공개. OpenAI·EXAONE과 병행", ["L6-E-006", "L6-M-009", "L6-E-030"]),
     ("OpenAI (LG CNS 재판매)", "상용 계약", False, "종속 낮음", "ChatGPT Enterprise 외부 고객 약 10곳, 재판매 매출 규모 미공개", ["L6-M-007"]),
-    ("NVIDIA (6개 계열사)", "공동개발·실증", False, "종속 높음", "M.A.P. 공동개발, CDU 인증·DSX Ready 포함, 레퍼런스 로봇 공동 개발. 컴퓨팅층에 대안 없음", ["L6-M-001", "L6-M-002"]),
+    ("Microsoft (그룹)", "상용 계약", False, "종속 중간", "LG가 고객: LG유플러스 Copilot 전사 도입, LG전자 대상 2,578억 원 계약(보도, DART 미확인). LG가 공급자: 냉각·에너지 솔루션 검토 단계", ["L6-E-015", "L6-M-008", "L6-E-016", "L6-M-003"]),
+    ("NVIDIA (6개 계열사)", "공동개발·실증", False, "종속 높음", "MOU·레퍼런스 로봇 공동 개발, 전력·냉각 프리퍼드 파트너, CDU 3종·BESS 승인. 고객 프로젝트 공급 미발표. 로봇 두뇌·컴퓨팅층에 대안 없음", ["L6-E-012", "L6-E-020", "L6-M-002", "L6-E-023"]),
+    ("Google (LG전자)", "공동개발·실증", False, "종속 중간", "차량 플랫폼에 AAOS·Gemini 통합 구현·시험, CES 2027 완성차 시연. 계약·고객 미공개", ["L6-E-031"]),
     ("Skild AI (LG CNS·LGTV)", "공동개발·실증", False, "종속 중간", "로봇 파운데이션 모델 협력·지분 투자, 현장 실증 결과 미공개. 로봇 두뇌층은 NVIDIA 레퍼런스 로봇과 병행", ["L6-E-001", "L6-E-003"]),
     ("Dexmate (LG CNS)", "공동개발·실증", False, "종속 낮음", "3월 투자 → LX판토스 물류 실증 투입", ["L6-E-007"]),
     ("D&D Pharmatech · LabGenius", "공동개발·실증", False, "종속 낮음", "AI 신약 공동개발, LabGenius 라이선스 옵션", ["L6-E-008"]),
-    ("Microsoft (그룹)", "발표·MOU", False, "종속 중간", "사장단 파트너십: 공급 기회 탐색·Copilot 도입·모델 학습 인프라. 금액 미공개", ["L6-M-003"]),
+    ("KDDI (LG CNS)", "발표·MOU", False, "종속 낮음", "아시아·태평양 AX·DX MOU, 우선 시장 5개국. 금액 미공개", ["L6-E-014"]),
+    ("General Atlantic (LG CNS)", "발표·MOU", False, "종속 낮음", "엔터프라이즈 SW·AI 공동투자 틀, 투자 건 미공개", ["L6-E-021"]),
     ("CuspAI (LG CNS)", "발표·MOU", False, "종속 중간", "소재 AI 협력체 창립 멤버, 국내 공급 파트너", ["L6-E-010"]),
     ("SDVerse (LG에너지솔루션)", "발표·MOU", False, "종속 낮음", "배터리 SW 5종 등록, 고객 미공개", ["L6-M-006"]),
 ]
@@ -130,16 +166,18 @@ criteria_html = criteria_panel([
     ("판정 단계: 협력 단계", ["단계", "기준"], [[gauge(SG, k), E(v)] for k, v in SG_DEF.items()]),
     ("옆 표시: 핵심층 종속도", ["판정", "정의"], [[side(k), E(v)] for k, v in CUST_DEF.items()]),
 ], extra_rules=[L_RULE])
-LEDGER_LEAD = "LG 사업의 핵심층마다 외부 파트너와 LG가 직접 쥔 자산을 나란히 놓았다. 다음 회차부터 오른쪽 칸이 두꺼워지는지(내재화)를 본다."
+LEDGER_LEAD = ("LG 사업의 핵심층마다 외부 파트너와 LG가 직접 쥔 자산을 나란히 놓았다. R2에서는 업무 AI·추론 칩 쪽 오른쪽 칸이 두꺼워졌고(멀티 모델·멀티 칩, EXAONE 외부 공급), "
+               "로봇 두뇌는 왼쪽 칸이 NVIDIA 스택으로 구체화됐다.")
 LEDGER = [
     ("의사결정·온톨로지", "Palantir Foundry·AIP", "LG CNS FDE 조직, 그룹 업무 데이터", "높음", "PoC → 본 계약", ["L6-E-002"]),
-    ("업무 AI 모델", "Anthropic Claude, OpenAI", "EXAONE (LG AI연구원)", "중간", "그룹 통합 계약", ["L6-E-006", "L6-M-007"]),
-    ("로봇 두뇌", "Skild AI RFM, NVIDIA GR00T", "PhysicalWorks(학습·운영), 현장 데이터", "높음", "공동개발", ["L6-E-001", "L6-E-005"]),
-    ("컴퓨팅·AI 팩토리", "NVIDIA GPU·DSX", "LG 냉각(CDU)·전력(ESS)이 공급망에 진입", "높음", "DSX Ready 포함", ["L6-M-002"]),
-    ("클라우드·사무 AI", "Microsoft Azure·Copilot", "LG 냉각·전력·IT 공급 후보", "중간", "공급 기회 탐색", ["L6-M-003"]),
+    ("업무 AI 모델", "Anthropic Claude, OpenAI, Microsoft Copilot, Google Gemini", "EXAONE(API 무료 개방·SI·클라우드 경유 외부 공급), LG유플러스 멀티 모델 조합", "중간", "그룹 도입 계약, 재판매", ["L6-E-006", "L6-M-007", "L6-E-015", "L6-E-013", "L6-E-019", "L6-E-026"]),
+    ("로봇 두뇌", "NVIDIA Jetson Thor·Isaac GR00T·Cosmos, Skild AI RFM", "액추에이터(AXIUM), 학습 데이터(목표 50만 시간), PhysicalWorks 포지·바통, 서울대 공동연구센터", "높음", "공동개발·시연", ["L6-E-028", "L6-E-029", "L6-E-025", "L6-E-001", "L6-E-023", "L6-E-024", "L6-E-017"]),
+    ("컴퓨팅·AI 팩토리", "NVIDIA GPU·DSX", "LG 냉각(CDU 3종)·BESS가 승인 목록 진입, LG유플러스 추론은 퓨리오사AI NPU 병행", "높음", "파트너 인증", ["L6-E-020", "L6-M-002", "L6-E-026"]),
+    ("클라우드·사무 AI", "Microsoft Azure·Copilot", "LG 냉각·에너지·전자기기·네트워크 공급 후보", "중간", "고객 계약 · 공급 검토", ["L6-M-008", "L6-E-016"]),
+    ("차량 SW", "Google AAOS·Gemini", "LG전자 차량 플랫폼(시스템 개발·통합)", "중간", "공동개발·시험", ["L6-E-031"]),
 ]
 ledger_rows = "".join(f"""<tr><td class="tgt">{E(a)}</td><td>{E(b)}</td><td>{E(c)}</td><td>{E(d)}</td><td>{E(e)}</td><td>{tags(ids)}</td></tr>""" for a, b, c, d, e, ids in LEDGER)
-STAGE_NOTE = "판정: 상용 계약은 LG가 고객인 협력(Palantir·Anthropic·OpenAI)에서, LG가 공급자인 협력(NVIDIA·Microsoft)은 공동개발·발표 단계. 핵심층 다섯 중 셋의 종속이 높다."
+STAGE_NOTE = "판정: 상용 계약은 LG가 고객인 협력(Palantir·Anthropic·OpenAI·Microsoft)에서만 확인되고, LG가 공급자인 협력(NVIDIA·Microsoft 공급 쪽)은 인증·검토 단계다. 핵심층 여섯 중 셋의 종속이 높다."
 
 # 6. 핵심 지표 ---------------------------------------------------------
 INDICATOR_NAMES = {"L6-T1": "NVIDIA 협력 범위", "L6-T2": "파트너 공급망 진입", "L6-T3": "그룹이 고객인 플랫폼 계약",
@@ -148,8 +186,8 @@ INDICATOR_NAMES = {"L6-T1": "NVIDIA 협력 범위", "L6-T2": "파트너 공급�
 metrics = sorted([r for r in recs if r["type"] == "지표"], key=lambda r: (r["indicator"], -r["importance"]))
 filled = {r["indicator"] for r in metrics if r.get("verified")}
 empty_ind = [f"{k} {v}" for k, v in INDICATOR_NAMES.items() if k not in filled]
-METRICS_LEAD = (f"추적 지표 8개 중 {len(filled)}개의 값을 원문으로 확인했다. "
-                "T3 그룹이 고객인 플랫폼 계약(Palantir·Anthropic)은 사건으로 추적한다. 회동·MOU는 계약과 구분했고, 금액이 공개되지 않은 협력에는 주의 표시를 달았다.")
+METRICS_LEAD = (f"추적 지표 8개 중 {len(filled)}개의 값을 원문 또는 주요 언론 보도로 확인했다. "
+                "T3는 LG전자 대상 Copilot 계약(보도, DART 원문 미확인)으로 첫 값이 생겼다. T8 Claude 구축 사례는 그룹 내외 구분이 없어 외부 고객 수로 쓰지 않는다. 회동·MOU는 계약과 구분했고, 금액이 공개되지 않은 협력에는 주의 표시를 달았다.")
 def fmt_val(r):
     v, u = r.get("value"), r.get("unit", "")
     if v is None: return "—"
@@ -165,18 +203,19 @@ warns = [(r, "원문 미확인" if r["type"] in ("지표", "사건") and not r.g
 wrows = "".join(f"""<tr><td><code>{E(r['id'])}</code></td><td><span class="wk">{E(k)}</span></td><td>{E(r['statement'])}</td><td class="muted">{E('; '.join(r.get('check_flags', [])))}</td></tr>""" for r, k in warns)
 counts = {t: sum(1 for r in recs if r["type"] == t) for t in ("지표", "사건", "해석", "전망")}
 
-page = f"""<title>L6 LG 글로벌 AI 동맹 R1</title>
+page = f"""<title>L6 LG 글로벌 AI 동맹 · R2 딥리서치 회차 · 2026-12-26</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@600;800&display=swap">
 <style>{CSS}</style>
 <main>
   <header class="narrow">
-    <div class="eyebrow"><span>LG Group AI</span><span>L6 · Global AI Alliance / Open Innovation</span><span>R1 기준 회차 · 2026-10-09</span></div>
+    <div class="eyebrow"><span>LG Group AI</span><span>L6 · Global AI Alliance / Open Innovation</span><span>R2 딥리서치 회차 · 2026-12-26</span></div>
     <h1>{E(TITLE)}</h1>
     <p class="question">고정 질문 v1.0 — {E(QUESTION)}</p>
   </header>
   <section class="answer-box"><h2>한 줄 답</h2>
-    <p class="answer narrow">{E(ONE_LINE)} {tags(ONE_LINE_BASIS)}</p><dl class="arows">{answer_rows}</dl></section>
+    <p class="answer narrow">{E(ONE_LINE)} {tags(ONE_LINE_BASIS)}</p><dl class="arows">{answer_rows}</dl>
+    {changes_html}</section>
   <section><h2>해석</h2><div class="narrative">{narrative_html}</div>
     <div class="tablewrap"><table><thead><tr><th>방향</th><th>대상</th><th>해석</th><th>근거</th><th>기록</th></tr></thead><tbody>{irows}</tbody></table></div></section>
   <section><h2>주요 사건 <small>최신순 · 원문 확인된 것만</small></h2><p class="lead">{E(EVENTS_LEAD)}</p><ul class="timeline">{erows}</ul></section>
@@ -200,21 +239,21 @@ page = f"""<title>L6 LG 글로벌 AI 동맹 R1</title>
   </footer>
 </main>
 """
-(ROOT / "article_r1.html").write_text(page, encoding="utf-8")
+(ROOT / "article_r2.html").write_text(page, encoding="utf-8")
 anchors = set(re.findall(r'id="(L6-[A-Z]-\d{3})"', page))
 bad = sorted({i for i in re.findall(r'href="#(L6-[A-Z]-\d{3})"', page) if i not in anchors})
 order = [page.index(f"<h2>{h}") for h in ("한 줄 답", "해석", "주요 사건", "전망", "파트너별 협력 단계", "핵심 지표")]
-print("article_r1.html 생성,", len(page), "bytes; 앵커 없는 근거 링크:", bad or "없음", "; 섹션 순서 정상:", order == sorted(order))
+print("article_r2.html 생성,", len(page), "bytes; 앵커 없는 근거 링크:", bad or "없음", "; 섹션 순서 정상:", order == sorted(order))
 # ---------- 포털 신호: 판정 칩과 게이지를 판정 데이터에서 계산해 내보낸다
-SIGNAL_CHIP = '상용 계약 3곳, 모두 LG가 고객'
-SIGNAL_GAUGE = '파트너 10곳 중 상용 계약 이상'
-SIGNAL_FRONTIER = 'NVIDIA 공동개발 → 계약'
-signal = {"question": 'L6', "round": 1, "chip": SIGNAL_CHIP, "gauge": SIGNAL_GAUGE, "frontier": SIGNAL_FRONTIER,
+SIGNAL_CHIP = '상용 계약 4곳, 모두 LG가 고객'
+SIGNAL_GAUGE = '파트너 13곳 중 상용 계약 이상'
+SIGNAL_FRONTIER = 'NVIDIA 파트너 인증 → 공급 계약'
+signal = {"question": 'L6', "round": 2, "chip": SIGNAL_CHIP, "gauge": SIGNAL_GAUGE, "frontier": SIGNAL_FRONTIER,
           "on": sum(1 for r in STAGES if SG.index(r[1]) >= SG.index("상용 계약")), "of": len(STAGES)}
 # 포털 띠: 항목마다 단계(0~3)와 잠정 여부
 signal["kind"] = "band"
 signal["levels"] = list(SG)
 signal["items"] = [[r[0], SG.index(r[1]), bool(r[2])] for r in STAGES if True]
-(ROOT / "signal_r1.json").write_text(json.dumps(signal, ensure_ascii=False, indent=1), encoding="utf-8")
-print("signal_r1.json:", signal["chip"], f'{signal["on"]}/{signal["of"]}')
+(ROOT / "signal_r2.json").write_text(json.dumps(signal, ensure_ascii=False, indent=1), encoding="utf-8")
+print("signal_r2.json:", signal["chip"], f'{signal["on"]}/{signal["of"]}')
 sys.exit(1 if bad or order != sorted(order) else 0)
