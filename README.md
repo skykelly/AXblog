@@ -69,7 +69,7 @@ Customer `C1~` · Industry Trend `I1~` · Sales & Marketing `S1~` · LG Group `L
 3. **전망 근거**: `weekly.py due --days 60` 중 이 카테고리 전망의 method로 근거를 찾는다. 결과가 확정됐으면 `judge`, 아니면 '전망 점검' `revise`.
 4. **확인 필요**: `weekly.py flags X`(카테고리 앞 글자 대신 질문 번호로도 가능)에서 가장 중요한 5건을 원문으로 해소(`revise` 누락정정·단정반증·상충)하거나 미해결 사유를 남긴다.
 5. `weekly.py render <바뀐 질문>` → `python3 lib/diff_day.py --note "주간 수집 X: ..."` → `python3 site/build_site.py`(깨진 링크 0) → 커밋·푸시 → 포털 재게시(아래 '포털 게시').
-6. `weekly.py run-log --cat X --checked N --searches N --opened N --added N --skipped N --flags N --note '..'` 후 커밋·푸시.
+6. `weekly.py run-log --cat X --checked N --searches N --opened N --added N --skipped N --flags N --note '..'` 후 커밋·푸시. 건너뛴 후보(skipped)가 있으면 note에 후보마다 '건너뜀: <내용 한 줄> (사유: 중복 <기록 ID>·상충·등급·범위 밖 등)'을 적는다. 승인 카드의 '반영하지 않은 후보'는 이 note에서 만든다.
 
 규칙
 - 질문당 신규는 한 번에 최대 8건, 중요도 순. 0건인 질문은 보고서에 확인한 출처·검색어를 적는다.
