@@ -1681,14 +1681,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I1-M-001",
    "I1-M-002"
   ],
   "how": "search",
   "query": "METR capability update time horizon",
-  "note": "11-20 Q4 업데이트 이후 새 측정 없음(검색 기준)"
+  "note": "페이지 열람 승인 대기, METR 블로그 기준 11-20 Q4 업데이트 이후 새 측정 없음"
  },
  {
   "id": "arcprize-leaderboard",
@@ -1705,13 +1705,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I1-M-003"
   ],
   "how": "fetch",
   "query": "ARC Prize verified ARC-AGI-3 standard",
-  "note": "12-14 이후 새 항목 없음"
+  "note": "Claude Opus 5.6 86.6%·Sonnet 5.6 70.7%(12-21) 표준 조건 신규, 최고 기록 갱신"
  },
  {
   "id": "arcprize-results",
@@ -1728,14 +1728,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I1-M-003",
    "I1-M-004"
   ],
   "how": "fetch",
   "query": "arcprize.org/results new model",
-  "note": "GPT-6.3 Astra 83.0% 표준(12-11)"
+  "note": "결과 페이지 승인 대기, 리더보드로 12-21 항목 확인"
  },
  {
   "id": "aa-articles",
@@ -1753,15 +1753,16 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I1-M-008",
    "I1-M-010",
-   "I1-M-015"
+   "I1-M-015",
+   "I1-E-030"
   ],
   "how": "search",
   "query": "Artificial Analysis Intelligence Index v5 open weights gap",
-  "note": "v5.1 개정(12-18)"
+  "note": "Opus 5.6 v5.1 65점 1위(12-21), Kimi K3.2 Flash 43점(12-21), DeepRSI v1.1(12-24)"
  },
  {
   "id": "aa-models-korea",
@@ -1801,11 +1802,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-29",
+  "last_record": [
+   "I1-E-031"
+  ],
   "how": "fetch",
   "query": "Epoch FrontierMath Erdős solved",
-  "note": "68개 미해결 문제 중 Lean(Comparator) 검증으로 풀린 수와 공식 실행 점수"
+  "note": "12-16 갱신 26/68 그대로, GPT-Ada 25개(보도)는 페이지 미반영"
  },
  {
   "id": "scale-swe-bench-pro",
@@ -1893,14 +1896,15 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I1-E-011",
-   "I1-E-016"
+   "I1-E-016",
+   "I1-E-031"
   ],
   "how": "search",
   "query": "openai.com/index introducing GPT",
-  "note": "신모델·Preparedness 등급·수학 결과 발표. 날짜는 페이지에 없을 수 있어 ARC·언론으로 보완"
+  "note": "Voyager·GPT-Ada 발표(날짜 표기 없음, 보도 12-21)"
  },
  {
   "id": "nvidia-newsroom",
@@ -1940,13 +1944,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I1-E-019"
   ],
   "how": "search",
   "query": "LG AI연구원 엑사원 보도자료",
-  "note": "K-엑사원 신버전 성능(자체 측정)·공개 방식·목표 시점"
+  "note": "K-엑사원 새 발표 못 찾음(검색 기준)"
  },
  {
   "id": "skt-newsroom",
@@ -1963,11 +1967,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "SK텔레콤 A.X 독파모 모델 공개",
-  "note": "A.X 계열 모델 규모·공개·벤치마크(자체 발표)"
+  "note": "A.X 새 모델 발표 못 찾음(검색 기준)"
  },
  {
   "id": "newsis-it",
@@ -1984,11 +1988,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "독자 AI 파운데이션 모델 최종 2개 팀 발표",
-  "note": "과기정통부 독파모 3차 평가·최종 선정, 모두의 AI 관련 발표"
+  "note": "독파모 최종 2개 팀 발표 없음(검색 기준)"
  },
  {
   "id": "mit-tech-review-ai",
@@ -2006,11 +2010,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "technologyreview METR time horizon",
-  "note": "METR·AI 과학 성과에 대한 B등급 교차 확인"
+  "note": "새 METR·AI 과학 기사 못 찾음(검색 기준)"
  },
  {
   "id": "alphabet-ceo-earnings-remarks",
@@ -2098,7 +2102,7 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I2-E-002",
    "I2-E-007",
@@ -2106,7 +2110,7 @@
   ],
   "how": "search",
   "query": "서울시 자율주행 택시 상암 강남 유료 보도자료",
-  "note": "상암 운전석 무인 택시(12-15), 서울시 미디어허브 원문"
+  "note": "12-15 상암 이후 새 자율주행 택시 보도자료 못 찾음(검색 기준)"
  },
  {
   "id": "openai-news-index",
@@ -2125,13 +2129,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I2-M-014"
   ],
   "how": "search",
   "query": "openai.com index ChatGPT weekly users Codex ChatGPT Work",
-  "note": "주간 이용자 새 공식 수치 없음, building-abundant-intelligence 원문 승인 대기"
+  "note": "PBC 영향 보고서: 주간 활성 12억(10월 기준), 90%+ 무료"
  },
  {
   "id": "anthropic-claude-blog",
@@ -2149,11 +2153,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "claude.com blog Claude Code Cowork usage",
-  "note": "Claude Code·Cowork 이용 통계(표본인지 총량인지 구분)"
+  "note": "Claude Code·Cowork 새 이용 통계 못 찾음(검색 기준)"
  },
  {
   "id": "sec-anthropic-s1",
@@ -2262,11 +2266,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "fetch",
   "query": "AI agent production incidents tracker public cases",
-  "note": "에이전트 자체 행동으로 운영 데이터·시스템이 손상된 공개 사례 수(업체 집계)"
+  "note": "총 56건(사고 33·공격 18·평가 탈출 5), 목록 12-11까지, 사고 수 변화 없음"
  },
  {
   "id": "byline-network-ai",
@@ -2283,11 +2287,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "AI 에이전트 쇼핑 국내 출시 차단 네이버 쿠팡",
-  "note": "국내 AI 에이전트 서비스 출시·플랫폼 대응"
+  "note": "12-22 주간 리포트 피클 DAU 150만, C2-M-016과 중복"
  },
  {
   "id": "electrek-robotaxi",
@@ -2304,11 +2308,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "Electrek Tesla Robotaxi Waymo new city launch unsupervised",
-  "note": "12-16~22 Tesla·Waymo 신규 도시 발표 확인 못 함"
+  "note": "12-23~29 Tesla·Waymo 신규 도시 발표 못 찾음(검색 기준)"
  },
  {
   "id": "amazon-ir-quarterly",
@@ -2499,11 +2503,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "Anthropic 10-Q OR 8-K revenue run-rate quarter results ANT",
-  "note": "상장 후 Anthropic 분기 보고(10-Q)·Run-Rate Revenue 공시 확인. 원문은 SEC EDGAR CIK 2130357"
+  "note": "12-23~29 Anthropic 10-Q·8-K 등 새 공시 보도 없음, last10k 열리지 않음"
  },
  {
   "id": "dealroom-ai-news",
@@ -2521,13 +2525,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I3-M-004"
   ],
   "how": "search",
   "query": "OpenAI revenue run rate loss quarter The Information WSJ",
-  "note": "The Information·WSJ·FT 단독 보도의 수치와 출처 확인용. 원 보도 병기"
+  "note": "기간 내 OpenAI·Anthropic 새 재무 보도 없음(12-16 대출·라운드 보도는 기간 전)"
  },
  {
   "id": "tnw-ai-finance",
@@ -2545,11 +2549,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "OpenAI cash burn 2026 operating loss quarter",
-  "note": "OpenAI 현금 소진·영업손실 보도, 빅테크 실적 요약"
+  "note": "기간 내 OpenAI 현금 소진·손실 새 보도 없음"
  },
  {
   "id": "mixed-news-model-pricing",
@@ -2566,11 +2570,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "API pricing per million tokens new model price cut introductory",
-  "note": "가격 변화 단서. 확정은 각 사 공식 가격표(ai.google.dev, platform.claude.com, developers.openai.com)로"
+  "note": "기간 내 주요 API 가격 변경 없음"
  },
  {
   "id": "msit-budget-news-mtn",
@@ -2608,11 +2612,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
-  "last_record": [],
+  "last_checked": "2026-12-29",
+  "last_record": [
+   "I3-E-015"
+  ],
   "how": "search",
   "query": "정부 GPU 확보 베라루빈 장 예산",
-  "note": "국가 GPU 확보 장수·금액"
+  "note": "정부 GPU 2월 말 배분·9,704장 확보(지디넷 12-24)"
  },
  {
   "id": "census-btos-releases",
@@ -2631,7 +2637,7 @@
   "lang": "en",
   "cadence": "biweekly",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I4-M-001",
    "I4-M-002",
@@ -2639,7 +2645,7 @@
   ],
   "how": "search",
   "query": "\"Business Trends and Outlook Survey Data Release\" 2026",
-  "note": "보도자료에는 수치가 없다. AI 사용률은 BTOS 데이터 페이지·National 엑셀에서 'AI 사용(최근 2주, 어떤 업무 기능이든)' 행을 본다. 이번 조사에서는 데이터 페이지 접근이 막혔다"
+  "note": "12월 BTOS 발표 보도자료 검색 안 됨, 데이터 페이지 열람 승인 대기"
  },
  {
   "id": "census-btos-program",
@@ -2702,11 +2708,13 @@
   "lang": "en",
   "cadence": "monthly",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-29",
+  "last_record": [
+   "I4-M-012"
+  ],
   "how": "fetch",
   "query": "Ramp AI Index adoption month",
-  "note": "카드·청구서 결제 기준 유료 AI 도입 기업 비율(전체·업종 최고·최저). BTOS와 정의가 다르다"
+  "note": "11월 57.8% 이미 기록, 새 월 값 없음"
  },
  {
   "id": "bok-ai-productivity",
@@ -2767,11 +2775,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "fetch",
   "query": "In re OpenAI copyright litigation summary judgment Stein",
-  "note": "블로그 자체는 C. 첨부된 법원 명령 PDF(A)를 열어 기록한다. 약식판결(학습 공정 이용) 결정 여부 감시"
+  "note": "12-11 OpenAI 약식판결 반대서면만, 법원 판단 없음"
  },
  {
   "id": "bloomberg-energyconnects",
@@ -2788,14 +2796,15 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I4-E-026",
-   "I4-E-018"
+   "I4-E-018",
+   "I4-E-028"
   ],
   "how": "search",
   "query": "data center delayed canceled grid ERCOT Sightline 2026",
-  "note": "데이터센터 전력 연결 지연·취소. 텍사스 PUC가 12월 17일 ERCOT 감사 결과 검토 예정"
+  "note": "PJM 2029/30 경매 부족 16,313MW(PJM 원문)"
  },
  {
   "id": "securityweek-ai",
@@ -2812,11 +2821,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "AI agent breach attack campaign securityweek",
-  "note": "실제 운영 환경을 노린 Agent 악용 사고"
+  "note": "기간 내 새 Agent 악용 사고 없음"
  },
  {
   "id": "owasp-genai-roundup",
@@ -2875,13 +2884,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I4-E-020"
   ],
   "how": "search",
   "query": "Commerce BIS AI chip export rule China remote access",
-  "note": "미국 AI 칩 수출 통제 규칙. BIS 원문(관보) 함께 확인"
+  "note": "기간 내 새 BIS 규칙 없음"
  },
  {
   "id": "zdnet-kr-ai-policy",
@@ -2898,11 +2907,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
-  "last_record": [],
+  "last_checked": "2026-12-29",
+  "last_record": [
+   "I4-E-004"
+  ],
   "how": "search",
   "query": "AI 기본법 하위법령 과태료 계도기간 과기정통부",
-  "note": "AI 기본법 하위법령 정비·과태료 계도기간(2027년 1월 22일 전후) 동향"
+  "note": "12-18 공청회, 규제 유예 1월 말 종료·연장 미정"
  },
  {
   "id": "challenger-job-cuts",
@@ -2919,11 +2930,11 @@
   "lang": "en",
   "cadence": "monthly",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "Challenger job cuts report December 2026 artificial intelligence",
-  "note": "AI 사유 감원 월간·누계, 사유 순위, 기술 업종 감원. PDF는 이번에 직접 열지 못해 TheStreet Pro·CFO Dive 보도로 확인(월초 첫째 목요일 무렵 발표)"
+  "note": "11월 보고서 이미 I5-M-019. 조사 기간 신규 보고서 없음(12월분은 1월 초). PDF 승인 대기"
  },
  {
   "id": "bls-employment-situation",
@@ -2963,11 +2974,13 @@
   "lang": "en",
   "cadence": "monthly",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-29",
+  "last_record": [
+   "I5-M-031"
+  ],
   "how": "search",
   "query": "Stanford AI Economic Indicators monthly update AIEI",
-  "note": "AI 노출 최상위 직무 22~25세 고용 YoY, 22~34세 대 35세 이상, 업무 AI 사용률"
+  "note": "12-17 12월 업데이트: 11월 22~25세 노출 최상위 -4.2%, 업무 AI 사용 40.5%(8월)"
  },
  {
   "id": "fred-indeed-softdev",
@@ -2984,11 +2997,11 @@
   "lang": "en",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "fetch",
   "query": "IHLIDXUSTPSOFTDEVE",
-  "note": "2020-02-01=100 기준 최신값. F-004 판정용(2027년 6월값)"
+  "note": "그래프 URL로 확인: 최신 12-11 82.43, I5-M-021과 같음"
  },
  {
   "id": "fred-indeed-total",
@@ -3027,11 +3040,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "Indeed Hiring Lab AI tracker share of job postings AI",
-  "note": "AI 용어 포함 공고 비중(AI Tracker), 직급별 공고, 연간 트렌드 보고서(11월)"
+  "note": "조사 기간 새 글 못 찾음, 7.8% 원문 여전히 미확인"
  },
  {
   "id": "nyfed-liberty-street-ai",
@@ -3070,11 +3083,11 @@
   "lang": "ko",
   "cadence": "monthly",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "국가데이터처 고용동향 청년층 고용률 취업자",
-  "note": "청년(15~29세) 고용률·취업자 증감·연속 감소 개월, 직업별 사무·전문가 증감. F-003·F-102 판정용"
+  "note": "11월 고용동향(12-16) 이미 I5-M-029. 다음 발표 2027년 1월 중순(원문 날짜 미확인)"
  },
  {
   "id": "moel-press",
@@ -3092,7 +3105,7 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "고용노동부 AI 일자리 녹서 국민일자리 프로젝트 AX 훈련",
@@ -3114,13 +3127,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I5-M-002"
   ],
   "how": "search",
   "query": "한국은행 BOK 이슈노트 AI 고용 청년",
-  "note": "12월 신규 이슈노트 없음, 8월 원문 PDF 미열람(보도로 기간·총수 확인)"
+  "note": "12월 신규 AI·고용 이슈노트 없음"
  },
  {
   "id": "anthropic-economic-research",
@@ -3137,14 +3150,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I5-E-023",
    "I5-E-024"
   ],
   "how": "fetch",
   "query": "Anthropic Economic Index report",
-  "note": "직무·업무별 Claude 사용, 자동화 대 보조 비율, 기업 인터뷰(채용 축소)"
+  "note": "최신 12-15 Economic Index(이미 I5-E-023), 이후 신규 없음"
  },
  {
   "id": "brookings-ai-labor",
@@ -3161,7 +3174,7 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "Brookings generative AI labor market employment study",
@@ -3231,14 +3244,16 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I6-M-010",
-   "I6-E-033"
+   "I6-E-033",
+   "I2-M-017",
+   "I6-M-025"
   ],
   "how": "fetch",
   "query": "",
-  "note": "12월 글에 주간 운행·차량 수·고속도로 재개 언급 없음"
+  "note": "12-22 2026 결산: 직전 주 92.5만 회(유료 미표기), 7,000대+, 15개 도시, 누적 4.2억 마일. 1-5 CES 기조연설 예고"
  },
  {
   "id": "nhtsa-recall-reports",
@@ -3255,7 +3270,7 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I6-M-014"
   ],
@@ -3278,7 +3293,7 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [],
   "how": "search",
   "query": "California DMV order Waymo OR Zoox OR Tesla autonomous suspend",
@@ -3345,13 +3360,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
-   "I6-M-016"
+   "I6-M-016",
+   "I6-E-024"
   ],
   "how": "search",
   "query": "Walmart drone delivery Wing Zipline deliveries sites",
-  "note": "12-09 탬파 Wing 3개 매장 개시, 누적 건수 갱신 없음"
+  "note": "11-05 보도자료 원문에서 누적 200만 건+ 확인(E-024 누락정정)"
  },
  {
   "id": "korea-kr-autonomous",
@@ -3368,7 +3384,7 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I6-E-008",
    "I6-E-029",
@@ -3376,7 +3392,7 @@
   ],
   "how": "search",
   "query": "국토교통부 자율주행 규제 합리화 실증도시 시범운행지구",
-  "note": "12-17 로드맵은 보도로 확인, korea.kr 원문 미열람"
+  "note": "조사 기간 신규 발표 없음. 12-17 로드맵 korea.kr 원문 여전히 미열람"
  },
  {
   "id": "gwangju-pilot-news",
@@ -3393,13 +3409,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-29",
   "last_record": [
    "I6-E-029"
   ],
   "how": "search",
   "query": "광주 자율주행 실증도시 투입 대수 시험운전자",
-  "note": "2027년 광주 1,000대 계획, 현재 운행 대수 보도 없음"
+  "note": "현재 운행 대수 보도 없음(연말 120대 목표만)"
  },
  {
   "id": "gartner-cio-agenda",

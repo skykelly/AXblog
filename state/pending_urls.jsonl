@@ -61,3 +61,16 @@
 {"q": "L3", "added": "2026-12-24", "status": "확인", "id": "L3-E-009", "url": "https://www.lg.com/global/newsroom/", "reason": "승인 대기 — LG전자 Google 차량 SW 협력 확대(12-21) 원문", "checked": "2026-12-28"}
 {"q": "L5", "added": "2026-12-24", "status": "확인", "id": "L5-M-009", "url": "https://news.lgensol.com/company-news/supplementary-stories/4920/", "reason": "승인 대기 — LG에너지솔루션 뉴스룸 AI R&D", "checked": "2026-12-28"}
 {"q": "L5", "added": "2026-12-24", "status": "확인", "id": "L5-E-003", "url": "https://www.biospectator.com/news/view/30144", "reason": "승인 대기 — 바이오스펙테이터 LG화학 AI 신약", "checked": "2026-12-28"}
+{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-M-001", "url": "https://metr.org/time-horizons/", "reason": "승인 대기 — METR time horizons 페이지"}
+{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-M-003", "url": "https://arcprize.org/results", "reason": "승인 대기 — ARC Prize 결과 페이지"}
+{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-E-031", "url": "https://epoch.ai/models/gpt-ada", "reason": "승인 대기 — Epoch GPT-Ada 페이지(Erdős 25/68 확인)"}
+{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-E-026", "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/", "reason": "승인 대기 — Lean·Mathlib 공동 성명"}
+{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-M-013", "url": "https://artificialanalysis.ai/ko/models/k-exaone-2-0", "reason": "승인 대기 — AA 국내 모델 v5.1 점수"}
+{"q": "I2", "added": "2026-12-29", "status": "대기", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", "reason": "승인 대기 — Google Gemini agent 12-14(I2 누락 후보)"}
+{"q": "I3", "added": "2026-12-29", "status": "대기", "id": "I3-M-018", "url": "https://last10k.com/sec-filings/ant", "reason": "승인 대기 — Anthropic SEC 공시(사이트 오류)"}
+{"q": "I4", "added": "2026-12-29", "status": "대기", "id": "I4-M-001", "url": "https://www.census.gov/programs-surveys/btos.html", "reason": "승인 대기 — Census BTOS 프로그램 페이지"}
+{"q": "I4", "added": "2026-12-29", "status": "대기", "id": "I4-F-002", "url": "https://thelatent.co/data/demand/census-btos-ai-adoption-overall", "reason": "승인 대기 — BTOS AI 사용률 시계열(C, 단서용)"}
+{"q": "I5", "added": "2026-12-29", "status": "대기", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE", "reason": "승인 대기 — FRED Indeed 소프트웨어 개발 지수"}
+{"q": "I5", "added": "2026-12-29", "status": "대기", "url": "https://fred.stlouisfed.org/series/IHLIDXUS", "reason": "승인 대기 — FRED Indeed 전체 지수"}
+{"q": "I5", "added": "2026-12-29", "status": "대기", "id": "I5-M-019", "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf", "reason": "승인 대기 — Challenger 11월 보고서 PDF"}
+{"q": "I5", "added": "2026-12-29", "status": "대기", "id": "I5-M-029", "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788701", "reason": "승인 대기 — 11월 고용동향 원문(직업별)"}
