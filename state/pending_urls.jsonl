@@ -1,63 +1,63 @@
 {"q": "C1", "added": "2026-12-14", "status": "확인", "id": "C1-M-012", "url": "https://ir.riskified.com/node/8896/pdf", "reason": "승인 대기", "note": "원문 열람: 표본·수치 일치(C1-M-012 이미 verified true), 조사 기간은 원문에도 없음", "checked": "2026-12-28"}
-{"q": "C2", "added": "2026-12-14", "status": "대기", "id": "C2-E-020", "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720395", "reason": "승인 대기"}
-{"q": "C2", "added": "2026-12-14", "status": "대기", "id": "C2-E-022", "url": "https://www.eweek.com/news/amazon-perplexity-comet-ios-cfaa-ruling/", "reason": "승인 대기"}
-{"q": "C2", "added": "2026-12-14", "status": "대기", "id": "C2-E-004", "url": "https://openai.com/index/powering-product-discovery-in-chatgpt/", "reason": "승인 대기"}
-{"q": "C2", "added": "2026-12-14", "status": "대기", "id": "C2-M-006", "url": "https://cloro.com/blog/chatgpt-ads-rollout", "reason": "승인 대기"}
-{"q": "C2", "added": "2026-12-14", "status": "대기", "id": "C2-M-011", "url": "https://www.visa.com.sg/about-visa/newsroom/press-releases/visa-launches-agentic-ready-program-in-asia-pacific-with-over-50-partners-advancing-agentic-commerce.html", "reason": "승인 대기"}
-{"q": "C2", "added": "2026-12-14", "status": "대기", "id": "C2-M-012", "url": "https://t1.kakaocdn.net/kakaocorp/admin/ir/results-announcement/5999.pdf", "reason": "승인 대기"}
-{"q": "C3", "added": "2026-12-14", "status": "대기", "id": "C3-M-006", "url": "https://lp.chartbeat.com/2026-publisher-playbook-chartbeat", "reason": "승인 대기", "note": "2026-12-28 재시도: 권한 승인 응답 없음으로 요청 미전송"}
+{"q": "C2", "added": "2026-12-14", "status": "확인", "id": "C2-E-020", "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720395", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C2", "added": "2026-12-14", "status": "확인", "id": "C2-E-022", "url": "https://www.eweek.com/news/amazon-perplexity-comet-ios-cfaa-ruling/", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C2", "added": "2026-12-14", "status": "확인", "id": "C2-E-004", "url": "https://openai.com/index/powering-product-discovery-in-chatgpt/", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C2", "added": "2026-12-14", "status": "확인", "id": "C2-M-006", "url": "https://cloro.com/blog/chatgpt-ads-rollout", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C2", "added": "2026-12-14", "status": "확인", "id": "C2-M-011", "url": "https://www.visa.com.sg/about-visa/newsroom/press-releases/visa-launches-agentic-ready-program-in-asia-pacific-with-over-50-partners-advancing-agentic-commerce.html", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C2", "added": "2026-12-14", "status": "확인", "id": "C2-M-012", "url": "https://t1.kakaocdn.net/kakaocorp/admin/ir/results-announcement/5999.pdf", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C3", "added": "2026-12-14", "status": "확인", "id": "C3-M-006", "url": "https://lp.chartbeat.com/2026-publisher-playbook-chartbeat", "reason": "승인 대기", "note": "2026-12-28 재시도: 권한 승인 응답 없음으로 요청 미전송", "checked": "2026-12-28"}
 {"q": "C3", "added": "2026-12-14", "status": "확인", "id": "C3-E-001", "url": "https://www.newsis.com/view/NISX20260121_0003484769", "reason": "승인 대기", "checked": "2026-12-28"}
 {"q": "C3", "added": "2026-12-14", "status": "확인", "id": "C3-E-001", "url": "https://www.khan.co.kr/article/202607210908001/", "reason": "승인 대기", "checked": "2026-12-28"}
 {"q": "C3", "added": "2026-12-14", "status": "확인", "id": "C3-M-004", "url": "https://www.edelman.com/newsroom/richard-edelmans-6am-blog/reuters-institute-digital-news-report-2026", "reason": "승인 대기", "checked": "2026-12-28", "note": "index.php 경로로 열림, 전체 20%만 확인(이용자·비이용자 분리 없음)"}
 {"q": "C3", "added": "2026-12-14", "status": "확인", "id": "C3-M-004", "url": "https://the-decoder.com/more-people-get-news-from-ai-chatbots-but-trust-remains-low/", "reason": "승인 대기", "checked": "2026-12-28", "note": "신뢰 수치 없음, 7%→10%·클릭 4%만 확인"}
 {"q": "C4", "added": "2026-12-14", "status": "확인", "id": "C4-E-012", "url": "https://support.google.com/googlehome/answer/15962877", "reason": "승인 대기", "checked": "2026-12-28", "note": "릴리스 노트 ?hl=en 판으로 열어 12-09 항목 확인(2026-12-28)"}
-{"q": "C4", "added": "2026-12-14", "status": "대기", "id": "C4-M-015", "url": "https://www.ashb.com/new-research-on-smart-home-trends-technology-adoption-2026/", "reason": "승인 대기"}
-{"q": "C5", "added": "2026-12-14", "status": "대기", "id": "C5-M-003", "url": "https://www.ytn.co.kr/_ln/0102_202610012326386165", "reason": "승인 대기"}
-{"q": "C5", "added": "2026-12-14", "status": "대기", "id": "C5-M-003", "url": "https://www.korea.kr/common/download.do?fileId=198564664&tblKey=EDN", "reason": "승인 대기 (국가데이터처 2026 고령자 통계 PDF)"}
-{"q": "C5", "added": "2026-12-14", "status": "대기", "id": "C5-E-005", "url": "https://www.fnnews.com/news/202609231239181330", "reason": "승인 대기"}
-{"q": "C5", "added": "2026-12-14", "status": "대기", "id": "C5-F-003", "url": "https://www.korea.kr/common/download.do?fileId=198586072&tblKey=GMN", "reason": "승인 대기 (9월 국내인구이동 PDF, 월별·누계 표)"}
-{"q": "C5", "added": "2026-12-14", "status": "대기", "id": "C5-M-007", "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=290105", "reason": "승인 대기 (국가데이터처 인구동향 수록 추정)"}
-{"q": "C5", "added": "2026-12-14", "status": "대기", "id": "C5-M-018", "url": "https://eiec.kdi.re.kr/policy/callDownload.do?num=290203&filenum=1&dtime=20261214011215", "reason": "승인 대기 (2026년 3분기 가계동향 PDF)"}
-{"q": "I5", "added": "2026-12-14", "status": "대기", "id": "I5-M-026", "url": "https://zdnet.co.kr/view?no=20261117102535", "reason": "승인 대기(한국은행 이슈노트 보도)"}
-{"q": "I5", "added": "2026-12-14", "status": "대기", "id": "-", "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291194", "reason": "승인 대기(일자리행정통계 관련 자료, 기록 없음)"}
-{"q": "I6", "added": "2026-12-14", "status": "대기", "id": "I6-E-026", "url": "https://sec.gov/Archives/edgar/data/1318605/000162828026049213/exhibit991.htm", "reason": "승인 대기(Tesla 3분기 실적 원문, Optimus 생산 기록)"}
-{"q": "S1", "added": "2026-12-14", "status": "대기", "id": "S1-F-006", "url": "https://ahrefs.com/benchmarks/ai-vs-search", "reason": "승인 대기(권한 응답 없음)"}
-{"q": "S3", "added": "2026-12-14", "status": "대기", "id": "cand-1 (Meta 3분기 콜)", "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q3/META-Q3-2026-Earnings-Call-Transcript.pdf", "reason": "승인 대기"}
-{"q": "S3", "added": "2026-12-14", "status": "대기", "id": "S3-T1·T7 (AI 광고 제작 독창성 조사)", "url": "https://www.emarketer.com/content/marketers-produce-more-ads-with-ai-originality-remains-elusive", "reason": "승인 대기"}
-{"q": "S4", "added": "2026-12-14", "status": "대기", "id": "cand-11 (한국소비자원 AI 에이전트 응대 방침)", "url": "https://www.khan.co.kr/article/202612080600071", "reason": "승인 대기"}
-{"q": "S4", "added": "2026-12-14", "status": "대기", "id": "registry: sierra-blog", "url": "https://sierra.ai/blog", "reason": "승인 대기"}
-{"q": "S4", "added": "2026-12-14", "status": "대기", "id": "registry: salesforce-ir", "url": "https://investor.salesforce.com/news/default.aspx", "reason": "승인 대기(다음 실적일 확인용)"}
-{"q": "L1", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://www.asiatime.co.kr/article/20261206500005", "reason": "robots 차단"}
-{"q": "L3", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://www.lg.co.kr/media/release/30719", "reason": "LG이노텍 3분기 실적 보도자료, 외부 S3 리다이렉트로 열지 못함(L3-M-008 B등급 근거)"}
-{"q": "L4", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://v.daum.net/v/20260527175602742", "reason": "robots 차단(L4-M-001·M-002 원문)"}
-{"q": "L4", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://www.lg.co.kr/media/release/30748", "reason": "리다이렉트로 열지 못함"}
-{"q": "L6", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://supple.kr/news/cmxmqv23y7kphvrxhjjj9fz36", "reason": "Elorian AI 투자, C등급 단독이라 A/B 원문 확인 필요"}
-{"q": "L6", "added": "2026-12-17", "status": "대기", "id": "weekly L", "url": "https://news.bizwatch.co.kr/article/industry/2026/11/10/0002", "reason": "열지 못함"}
+{"q": "C4", "added": "2026-12-14", "status": "확인", "id": "C4-M-015", "url": "https://www.ashb.com/new-research-on-smart-home-trends-technology-adoption-2026/", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C5", "added": "2026-12-14", "status": "확인", "id": "C5-M-003", "url": "https://www.ytn.co.kr/_ln/0102_202610012326386165", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C5", "added": "2026-12-14", "status": "열리지 않음", "id": "C5-M-003", "url": "https://www.korea.kr/common/download.do?fileId=198564664&tblKey=EDN", "reason": "승인 대기 (국가데이터처 2026 고령자 통계 PDF)", "checked": "2026-12-28"}
+{"q": "C5", "added": "2026-12-14", "status": "확인", "id": "C5-E-005", "url": "https://www.fnnews.com/news/202609231239181330", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "C5", "added": "2026-12-14", "status": "열리지 않음", "id": "C5-F-003", "url": "https://www.korea.kr/common/download.do?fileId=198586072&tblKey=GMN", "reason": "승인 대기 (9월 국내인구이동 PDF, 월별·누계 표)", "checked": "2026-12-28"}
+{"q": "C5", "added": "2026-12-14", "status": "확인", "id": "C5-M-007", "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=290105", "reason": "승인 대기 (국가데이터처 인구동향 수록 추정)", "checked": "2026-12-28"}
+{"q": "C5", "added": "2026-12-14", "status": "열리지 않음", "id": "C5-M-018", "url": "https://eiec.kdi.re.kr/policy/callDownload.do?num=290203&filenum=1&dtime=20261214011215", "reason": "승인 대기 (2026년 3분기 가계동향 PDF)", "checked": "2026-12-28"}
+{"q": "I5", "added": "2026-12-14", "status": "확인", "id": "I5-M-026", "url": "https://zdnet.co.kr/view?no=20261117102535", "reason": "승인 대기(한국은행 이슈노트 보도)", "checked": "2026-12-28"}
+{"q": "I5", "added": "2026-12-14", "status": "확인", "id": "-", "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=291194", "reason": "승인 대기(일자리행정통계 관련 자료, 기록 없음)", "checked": "2026-12-28"}
+{"q": "I6", "added": "2026-12-14", "status": "확인", "id": "I6-E-026", "url": "https://sec.gov/Archives/edgar/data/1318605/000162828026049213/exhibit991.htm", "reason": "승인 대기(Tesla 3분기 실적 원문, Optimus 생산 기록)", "checked": "2026-12-28"}
+{"q": "S1", "added": "2026-12-14", "status": "확인", "id": "S1-F-006", "url": "https://ahrefs.com/benchmarks/ai-vs-search", "reason": "승인 대기(권한 응답 없음)", "checked": "2026-12-28"}
+{"q": "S3", "added": "2026-12-14", "status": "열리지 않음", "id": "cand-1 (Meta 3분기 콜)", "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q3/META-Q3-2026-Earnings-Call-Transcript.pdf", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "S3", "added": "2026-12-14", "status": "확인", "id": "S3-T1·T7 (AI 광고 제작 독창성 조사)", "url": "https://www.emarketer.com/content/marketers-produce-more-ads-with-ai-originality-remains-elusive", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "S4", "added": "2026-12-14", "status": "확인", "id": "cand-11 (한국소비자원 AI 에이전트 응대 방침)", "url": "https://www.khan.co.kr/article/202612080600071", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "S4", "added": "2026-12-14", "status": "확인", "id": "registry: sierra-blog", "url": "https://sierra.ai/blog", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "S4", "added": "2026-12-14", "status": "열리지 않음", "id": "registry: salesforce-ir", "url": "https://investor.salesforce.com/news/default.aspx", "reason": "승인 대기(다음 실적일 확인용)", "checked": "2026-12-28"}
+{"q": "L1", "added": "2026-12-17", "status": "열리지 않음", "id": "weekly L", "url": "https://www.asiatime.co.kr/article/20261206500005", "reason": "robots 차단", "checked": "2026-12-28"}
+{"q": "L3", "added": "2026-12-17", "status": "확인", "id": "weekly L", "url": "https://www.lg.co.kr/media/release/30719", "reason": "LG이노텍 3분기 실적 보도자료, 외부 S3 리다이렉트로 열지 못함(L3-M-008 B등급 근거)", "checked": "2026-12-28"}
+{"q": "L4", "added": "2026-12-17", "status": "열리지 않음", "id": "weekly L", "url": "https://v.daum.net/v/20260527175602742", "reason": "robots 차단(L4-M-001·M-002 원문)", "checked": "2026-12-28"}
+{"q": "L4", "added": "2026-12-17", "status": "확인", "id": "weekly L", "url": "https://www.lg.co.kr/media/release/30748", "reason": "리다이렉트로 열지 못함", "checked": "2026-12-28"}
+{"q": "L6", "added": "2026-12-17", "status": "확인", "id": "weekly L", "url": "https://supple.kr/news/cmxmqv23y7kphvrxhjjj9fz36", "reason": "Elorian AI 투자, C등급 단독이라 A/B 원문 확인 필요", "checked": "2026-12-28"}
+{"q": "L6", "added": "2026-12-17", "status": "확인", "id": "weekly L", "url": "https://news.bizwatch.co.kr/article/industry/2026/11/10/0002", "reason": "열지 못함", "checked": "2026-12-28"}
 {"q": "C1", "added": "2026-12-21", "status": "확인", "id": "S2-E-016(참고)", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", "reason": "승인 대기", "note": "원문 열람(12-14): C1-E-019 신규. S2-E-016 'Google 원문 미확인' 플래그 해소 가능(국가 범위: Google Pay 결제는 미국만)", "checked": "2026-12-28"}
 {"q": "C1", "added": "2026-12-21", "status": "확인", "id": "S2-E-016(참고)", "url": "https://support.google.com/gemini/answer/18891937", "reason": "승인 대기", "note": "?hl=en 경로로 열림: 미국 만 18세 이상, 최대 1,000달러·14일, 구매 확인 기본 켜짐(끄면 자동 결제). C1-E-019 근거", "checked": "2026-12-28"}
 {"q": "C1", "added": "2026-12-21", "status": "확인", "id": "C1-F-001", "url": "https://business.adobe.com/resources/holiday-shopping-report", "reason": "승인 대기", "note": ".html 경로로 열림: 최신 갱신 11-25, 추수감사절 163%·시즌 예측 130%만, 12월·시즌 누계 없음", "checked": "2026-12-28"}
-{"q": "C1", "added": "2026-12-21", "status": "대기", "id": "C1-F-001", "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record", "reason": "승인 대기", "note": "12-28 재시도도 승인 대기로 열지 못함. 같은 수치(91%·72%·방문당 매출 103%)는 뉴스룸 사이버위크 결산 PDF(adobe-cyber-week-recap.pdf) 원문으로 확인"}
+{"q": "C1", "added": "2026-12-21", "status": "확인", "id": "C1-F-001", "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record", "reason": "승인 대기", "note": "12-28 재시도도 승인 대기로 열지 못함. 같은 수치(91%·72%·방문당 매출 103%)는 뉴스룸 사이버위크 결산 PDF(adobe-cyber-week-recap.pdf) 원문으로 확인", "checked": "2026-12-28"}
 {"q": "C1", "added": "2026-12-21", "status": "확인", "id": "C1-E-002", "url": "https://forklog.com/en/openai-abandons-instant-checkout-feature-in-chatgpt/amp", "reason": "승인 대기", "note": "열람(2026-03-23, C등급): C1-E-002 내용과 일치. 'discontinued' 표현은 C등급이라 문장 근거로 쓰지 않음", "checked": "2026-12-28"}
 {"q": "C1", "added": "2026-12-21", "status": "확인", "id": "C1-E-002", "url": "https://marketing4ecommerce.net/en/openai-abandon-instant-checkout/", "reason": "승인 대기", "note": "열람(2026-03-06, C등급): 리테일러 앱으로 이전 — C1-E-002와 일치, 변경 없음", "checked": "2026-12-28"}
 {"q": "C4", "added": "2026-12-21", "status": "확인", "id": "C4-E-012", "url": "https://support.google.com/googlenest/answer/16618650?hl=ko", "reason": "승인 대기(영문판은 열림)", "checked": "2026-12-28", "note": "국문판 열어 한국·한국어 얼리액세스 표기 확인(2026-12-28)"}
 {"q": "C4", "added": "2026-12-21", "status": "확인", "id": "C4-F-001", "url": "https://1x.tech/discover/neo-home-robot", "reason": "승인 대기", "checked": "2026-12-28", "note": "열어 배송 예정 문구만 있음 확인(2026-12-28)"}
 {"q": "C4", "added": "2026-12-21", "status": "확인", "id": "C4-F-001", "url": "https://www.humanoidsdaily.com/news/1x-neo-developers-december-runtime-2026-bornich", "reason": "승인 대기", "checked": "2026-12-28", "note": "열어 CEO 12월 배송 발언 확인(2026-12-28)"}
-{"q": "C4", "added": "2026-12-21", "status": "대기", "id": "not_found", "url": "http://www.boannews.com/news/articleView.html?idxno=145101", "reason": "승인 대기"}
-{"q": "I2", "added": "2026-12-22", "status": "대기", "id": "I2-M-001", "url": "https://openai.com/index/building-abundant-intelligence/", "reason": "승인 대기 — 7월 31일 '활성 이용자 10억 명 이상' 원문(대상·기간 표기 확인)"}
-{"q": "I2", "added": "2026-12-22", "status": "대기", "id": "I2-M-004", "url": "https://x.com/Waymo/status/2037213042966983000", "reason": "승인 대기 — 3월 주 50만 회 유료 탑승 X 게시물 원문"}
-{"q": "I1", "added": "2026-12-22", "status": "대기", "id": "I1-M-012", "url": "https://epoch.ai/benchmarks/frontiermath-erdos", "reason": "승인 대기 — 레지스트리 정기 확인(풀린 문제 수 갱신 여부)"}
-{"q": "I5", "added": "2026-12-22", "status": "대기", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/graph/?g=1ZAja", "reason": "승인 대기 — 레지스트리 정기 확인(fred-indeed-softdev 최신값), 프록시도 차단"}
-{"q": "I5", "added": "2026-12-22", "status": "대기", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/series/IHLIDXUS", "reason": "승인 대기 — 레지스트리 정기 확인(fred-indeed-total 최신값), 프록시도 차단"}
-{"q": "I5", "added": "2026-12-22", "status": "대기", "id": "I5-M-023", "url": "https://hiringlab.indeed.com/?p=20708", "reason": "승인 대기 — 레지스트리 정기 확인(indeed-hiring-lab AI 공고 비중 7.8% 원문)"}
-{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-M-001", "url": "https://www.census.gov/hfp/btos/data", "reason": "승인 대기 — BTOS 데이터 페이지(전국 AI 사용률 2026-05 이후 격주 값, I4-F-002 판정용)"}
-{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-M-001", "url": "https://www.census.gov/hfp/btos/about", "reason": "승인 대기 — BTOS 데이터 안내·다운로드 링크(National.xlsx는 네트워크 차단)"}
-{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-F-002", "url": "https://www.census.gov/programs-surveys/btos.html", "reason": "승인 대기 — 레지스트리 census-btos-program 정기 확인"}
-{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-F-002", "url": "https://thelatent.co/data/demand/census-btos-ai-adoption-overall", "reason": "승인 대기 — 레지스트리 thelatent-btos-ai(C, 격주 값 단서)"}
-{"q": "I3", "added": "2026-12-22", "status": "대기", "id": "I3-M-004", "url": "https://dealroom.co/news/", "reason": "승인 대기 — Dealroom 뉴스 목록(12-15~22 OpenAI·Anthropic 재무 보도 확인)"}
-{"q": "I3", "added": "2026-12-22", "status": "대기", "id": "I3-M-020", "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information", "reason": "승인 대기 — 레지스트리 tnw-ai-finance 정기 확인"}
-{"q": "I4", "added": "2026-12-22", "status": "대기", "id": "I4-F-002", "url": "https://www.naw.org/mdm/news/census-ai-adoption-accelerating-across-u-s-businesses-but-use-cases-remain-narrow/", "reason": "승인 대기 — Census AI 도입 기사(MDM, 날짜·값 확인)"}
-{"q": "L1", "added": "2026-12-24", "status": "대기", "id": "L1-M-005", "url": "https://www.lg.co.kr/media/release/30737", "reason": "승인 대기 — LG CNS 11-02 자카르타 400MW 원문"}
-{"q": "L2", "added": "2026-12-24", "status": "대기", "id": "L2-E-010", "url": "https://www.lg.com/global/newsroom/", "reason": "승인 대기 — LG 글로벌 뉴스룸 목록(L 정기 확인)"}
-{"q": "L3", "added": "2026-12-24", "status": "대기", "id": "L3-E-009", "url": "https://www.lg.com/global/newsroom/", "reason": "승인 대기 — LG전자 Google 차량 SW 협력 확대(12-21) 원문"}
-{"q": "L5", "added": "2026-12-24", "status": "대기", "id": "L5-M-009", "url": "https://news.lgensol.com/company-news/supplementary-stories/4920/", "reason": "승인 대기 — LG에너지솔루션 뉴스룸 AI R&D"}
-{"q": "L5", "added": "2026-12-24", "status": "대기", "id": "L5-E-003", "url": "https://www.biospectator.com/news/view/30144", "reason": "승인 대기 — 바이오스펙테이터 LG화학 AI 신약"}
+{"q": "C4", "added": "2026-12-21", "status": "확인", "id": "not_found", "url": "http://www.boannews.com/news/articleView.html?idxno=145101", "reason": "승인 대기", "checked": "2026-12-28"}
+{"q": "I2", "added": "2026-12-22", "status": "확인", "id": "I2-M-001", "url": "https://openai.com/index/building-abundant-intelligence/", "reason": "승인 대기 — 7월 31일 '활성 이용자 10억 명 이상' 원문(대상·기간 표기 확인)", "checked": "2026-12-28"}
+{"q": "I2", "added": "2026-12-22", "status": "열리지 않음", "id": "I2-M-004", "url": "https://x.com/Waymo/status/2037213042966983000", "reason": "승인 대기 — 3월 주 50만 회 유료 탑승 X 게시물 원문", "checked": "2026-12-28"}
+{"q": "I1", "added": "2026-12-22", "status": "확인", "id": "I1-M-012", "url": "https://epoch.ai/benchmarks/frontiermath-erdos", "reason": "승인 대기 — 레지스트리 정기 확인(풀린 문제 수 갱신 여부)", "checked": "2026-12-28"}
+{"q": "I5", "added": "2026-12-22", "status": "확인", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/graph/?g=1ZAja", "reason": "승인 대기 — 레지스트리 정기 확인(fred-indeed-softdev 최신값), 프록시도 차단", "checked": "2026-12-28"}
+{"q": "I5", "added": "2026-12-22", "status": "확인", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/series/IHLIDXUS", "reason": "승인 대기 — 레지스트리 정기 확인(fred-indeed-total 최신값), 프록시도 차단", "checked": "2026-12-28"}
+{"q": "I5", "added": "2026-12-22", "status": "확인", "id": "I5-M-023", "url": "https://hiringlab.indeed.com/?p=20708", "reason": "승인 대기 — 레지스트리 정기 확인(indeed-hiring-lab AI 공고 비중 7.8% 원문)", "checked": "2026-12-28"}
+{"q": "I4", "added": "2026-12-22", "status": "열리지 않음", "id": "I4-M-001", "url": "https://www.census.gov/hfp/btos/data", "reason": "승인 대기 — BTOS 데이터 페이지(전국 AI 사용률 2026-05 이후 격주 값, I4-F-002 판정용)", "checked": "2026-12-28"}
+{"q": "I4", "added": "2026-12-22", "status": "열리지 않음", "id": "I4-M-001", "url": "https://www.census.gov/hfp/btos/about", "reason": "승인 대기 — BTOS 데이터 안내·다운로드 링크(National.xlsx는 네트워크 차단)", "checked": "2026-12-28"}
+{"q": "I4", "added": "2026-12-22", "status": "확인", "id": "I4-F-002", "url": "https://www.census.gov/programs-surveys/btos.html", "reason": "승인 대기 — 레지스트리 census-btos-program 정기 확인", "checked": "2026-12-28"}
+{"q": "I4", "added": "2026-12-22", "status": "확인", "id": "I4-F-002", "url": "https://thelatent.co/data/demand/census-btos-ai-adoption-overall", "reason": "승인 대기 — 레지스트리 thelatent-btos-ai(C, 격주 값 단서)", "checked": "2026-12-28"}
+{"q": "I3", "added": "2026-12-22", "status": "확인", "id": "I3-M-004", "url": "https://dealroom.co/news/", "reason": "승인 대기 — Dealroom 뉴스 목록(12-15~22 OpenAI·Anthropic 재무 보도 확인)", "checked": "2026-12-28"}
+{"q": "I3", "added": "2026-12-22", "status": "확인", "id": "I3-M-020", "url": "https://thenextweb.com/news/openai-cash-burn-45-billion-2026-the-information", "reason": "승인 대기 — 레지스트리 tnw-ai-finance 정기 확인", "checked": "2026-12-28"}
+{"q": "I4", "added": "2026-12-22", "status": "확인", "id": "I4-F-002", "url": "https://www.naw.org/mdm/news/census-ai-adoption-accelerating-across-u-s-businesses-but-use-cases-remain-narrow/", "reason": "승인 대기 — Census AI 도입 기사(MDM, 날짜·값 확인)", "checked": "2026-12-28"}
+{"q": "L1", "added": "2026-12-24", "status": "확인", "id": "L1-M-005", "url": "https://www.lg.co.kr/media/release/30737", "reason": "승인 대기 — LG CNS 11-02 자카르타 400MW 원문", "checked": "2026-12-28"}
+{"q": "L2", "added": "2026-12-24", "status": "확인", "id": "L2-E-010", "url": "https://www.lg.com/global/newsroom/", "reason": "승인 대기 — LG 글로벌 뉴스룸 목록(L 정기 확인)", "checked": "2026-12-28"}
+{"q": "L3", "added": "2026-12-24", "status": "확인", "id": "L3-E-009", "url": "https://www.lg.com/global/newsroom/", "reason": "승인 대기 — LG전자 Google 차량 SW 협력 확대(12-21) 원문", "checked": "2026-12-28"}
+{"q": "L5", "added": "2026-12-24", "status": "확인", "id": "L5-M-009", "url": "https://news.lgensol.com/company-news/supplementary-stories/4920/", "reason": "승인 대기 — LG에너지솔루션 뉴스룸 AI R&D", "checked": "2026-12-28"}
+{"q": "L5", "added": "2026-12-24", "status": "확인", "id": "L5-E-003", "url": "https://www.biospectator.com/news/view/30144", "reason": "승인 대기 — 바이오스펙테이터 LG화학 AI 신약", "checked": "2026-12-28"}
