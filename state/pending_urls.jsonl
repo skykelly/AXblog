@@ -74,3 +74,12 @@
 {"q": "I5", "added": "2026-12-29", "status": "대기", "url": "https://fred.stlouisfed.org/series/IHLIDXUS", "reason": "승인 대기 — FRED Indeed 전체 지수"}
 {"q": "I5", "added": "2026-12-29", "status": "대기", "id": "I5-M-019", "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf", "reason": "승인 대기 — Challenger 11월 보고서 PDF"}
 {"q": "I5", "added": "2026-12-29", "status": "대기", "id": "I5-M-029", "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788701", "reason": "승인 대기 — 11월 고용동향 원문(직업별)"}
+{"q": "S1", "added": "2026-12-30", "status": "대기", "id": "S1-E-021", "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms", "reason": "승인 대기 — 서치 콘솔 API AI 플랫폼 공지 원문"}
+{"q": "S1", "added": "2026-12-30", "status": "대기", "id": "S1-E-018", "url": "https://support.google.com/google-ads/answer/18826097?hl=en", "reason": "승인 대기 — Google Ads AI 경험 광고 도움말"}
+{"q": "S3", "added": "2026-12-30", "status": "대기", "id": "S3-E-012", "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034952", "reason": "승인 대기 — 네이버 광고 보도자료"}
+{"q": "S3", "added": "2026-12-30", "status": "대기", "id": "S3-M-020", "url": "https://www.wppmedia.com/news/report-this-year-next-year-end-of-year-2026", "reason": "승인 대기 — WPP Media TYNY 12월판(1,200억 달러 연도)"}
+{"q": "S2", "added": "2026-12-30", "status": "대기", "id": "S2-E-023", "url": "https://www.kakaocorp.com/page/detail/12231", "reason": "승인 대기 — 카카오 카나나 비즈니스 커넥트 발표"}
+{"q": "S2", "added": "2026-12-30", "status": "대기", "id": "S2-M-007", "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt", "reason": "승인 대기 — Shopify ChatGPT 채널 수수료 도움말"}
+{"q": "S4", "added": "2026-12-30", "status": "대기", "id": "S4-E-022", "url": "https://www.twilio.com/en-us/blog/partners/spotlights/twilio-joins-poppy-design-partner", "reason": "승인 대기 — Twilio Poppy 원문"}
+{"q": "S4", "added": "2026-12-30", "status": "대기", "id": "S4-M-011", "url": "https://fin.ai/benchmarks", "reason": "승인 대기 — Fin 벤치마크"}
+{"q": "S5", "added": "2026-12-30", "status": "대기", "id": "S5-F-006", "url": "https://www.ishares.com/us/products/239771/ishares-north-american-tech-software-etf", "reason": "승인 대기 — IGV 레지스트리 URL(12-31 종가 판정)"}

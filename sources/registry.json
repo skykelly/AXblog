@@ -3581,11 +3581,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-30",
   "last_record": [],
   "how": "search",
   "query": "Shopify agentic storefronts Shop Pay new AI channel merchants economics",
-  "note": "새 AI 채널(Muse 등) 자동 등록, 판매자 수수료·판매 당사자 조건"
+  "note": "Shopify 도움말·3-24 뉴스로 수수료 확인(S2-M-007)"
  },
  {
   "id": "meta-earnings-call",
@@ -3624,13 +3624,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S2-E-023"
   ],
   "how": "search",
   "query": "금융위원회 AI 에이전트 지급 이체 실증 샌드박스 지급지시업",
-  "note": "2027년 에이전트 지급·이체 실증 단계, 금결원 결제 실증 참여사"
+  "note": "금융위 원문 새 자료 없음"
  },
  {
   "id": "kr-card-agent-pay",
@@ -3648,8 +3648,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-30",
+  "last_record": [
+   "S2-E-026",
+   "S2-E-027"
+  ],
   "how": "search",
   "query": "카드사 AI 에이전트 결제 실증 출시 신한카드 KB국민카드 비자 마스터카드",
   "note": "카드사별 실증·출시 시점(목표 2027년 상반기)"
@@ -3875,13 +3878,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S3-M-020"
   ],
   "how": "search",
   "query": "WPP Media This Year Next Year forecast generative search advertising",
-  "note": "6월·12월 발표. 세계 광고 매출 전망, 생성형 검색 광고 규모"
+  "note": "WARC 12-14 인용으로 S3-M-020 상충 표시(2030/2031), 원문 미열람"
  },
  {
   "id": "dentsu-ad-spend-forecast",
@@ -3900,13 +3903,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S5-M-020"
   ],
   "how": "search",
   "query": "dentsu Global Ad Spend Forecasts algorithmic share",
-  "note": "5월·12월 발표. 디지털 비중, 알고리즘 기반 광고 비중(2027년 75%)"
+  "note": "12월판 이후 새 발표 없음"
  },
  {
   "id": "ishares-igv",
@@ -3923,13 +3926,13 @@
   "lang": "en",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S5-F-006"
   ],
   "how": "fetch",
   "query": "IGV year to date return",
-  "note": "최신 확인값 12-10 NAV YTD -7.46%, 이후 값 미확인"
+  "note": "12-28 NAV YTD -1.30%(/239771/igv), F-006 점검"
  },
  {
   "id": "openai-chatgpt-ads-news",
@@ -3946,11 +3949,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [],
   "how": "search",
   "query": "openai.com ChatGPT ads expands countries advertisers",
-  "note": "광고 국가 수·광고주 수·형식(스폰서 에이전트 등) 발표"
+  "note": "10-21 89개국 공지 이후 신규 발표 없음, 연말 인센티브는 Digiday 보도(S1-E-022)"
  },
  {
   "id": "google-ads-help-ai-experiences",
@@ -4107,11 +4110,11 @@
   "lang": "en",
   "cadence": "monthly",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-30",
   "last_record": [],
   "how": "fetch",
   "query": "",
-  "note": "AI 플랫폼별 웹 트래픽 점유·AI 유입·AI 요약 노출률(추정치)"
+  "note": "gen-ai-stats 9-17 수정본에서 멈춤"
  },
  {
   "id": "seranking-ai-traffic-study",
@@ -4129,14 +4132,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S1-M-033",
    "S1-M-034"
   ],
   "how": "search",
   "query": "SE Ranking AI traffic study ChatGPT Gemini share",
-  "note": "10만여 사이트 AI 유입 비중·플랫폼 점유(S1-F-006 대조 패널)"
+  "note": "/blog/ai-traffic 12-22판 그대로, 기존 S1-M-033"
  },
  {
   "id": "naver-reports",
@@ -4153,11 +4156,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [],
   "how": "search",
   "query": "navercorp 리포트 AI탭 AI 브리핑",
-  "note": "AI탭·AI 브리핑 이용·전환 지표, 광고 효과 리포트"
+  "note": "최신 리포트 seq=10034930(11-30), AI 브리핑 비율 없음"
  },
  {
   "id": "naver-earnings-news",
@@ -4267,13 +4270,14 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
-   "S3-E-011"
+   "S3-E-011",
+   "S3-E-012"
   ],
   "how": "search",
   "query": "네이버 애드부스트 AI 브리핑 광고 AI탭 광고",
-  "note": "AI 광고 상품 출시·확대와 효과 리포트(비교 방식 확인)"
+  "note": "보도자료 페이지 열람 승인 미응답, 머니투데이 보도로 대체"
  },
  {
   "id": "gartner-marketing-newsroom",
@@ -4335,11 +4339,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-30",
   "last_record": [],
   "how": "search",
   "query": "WARC generative AI creative effectiveness marketers survey",
-  "note": "AI 크리에이티브 효과·에이전트 광고 구매 조사(IAB Europe 등 인용)"
+  "note": "2026-02 이후 보도자료 없음"
  },
  {
   "id": "meta-newsroom-ads",
@@ -4357,8 +4361,10 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-30",
+  "last_record": [
+   "S3-E-013"
+  ],
   "how": "search",
   "query": "Meta Advantage+ AI business assistant agentic ads announcement",
   "note": "Advantage+·에이전트 광고 기능 발표와 자체 보고 성과"
@@ -4399,13 +4405,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S3-M-007"
   ],
   "how": "search",
   "query": "Haus incrementality report AI Max Performance Max Advantage+",
-  "note": "2026-07 재분석은 증분 기여 설정 비교만"
+  "note": "최신 12-11 글, 무관"
  },
  {
   "id": "gartner-newsroom",
@@ -4447,13 +4453,13 @@
   "lang": "en",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S4-M-011"
   ],
   "how": "fetch",
   "query": "help.salesforce.com Help Agent resolution rate",
-  "note": "자사 고객 지원 사이트 AI 해결률·대화 수(주간 카운터는 스크립트 로딩이라 값이 안 보일 수 있음)"
+  "note": "62%·75% 변동 없음, 페이지 수정일 2026-12-21"
  },
  {
   "id": "fin-customers-salesforce",
@@ -4470,13 +4476,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S4-M-011"
   ],
   "how": "fetch",
   "query": "Fin Salesforce help site resolution rate",
-  "note": "Salesforce 지원 사이트의 Fin 해결률·CX 점수·적용 범위(언어 확대)"
+  "note": "62%·약76% 변동 없음, 게시일 미표기"
  },
  {
   "id": "fin-benchmarks",
@@ -4562,11 +4568,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-30",
+  "last_record": [
+   "S4-E-021"
+  ],
   "how": "fetch",
   "query": "Zendesk CX Trends AI agents resolution",
-  "note": "CX Trends 연례 조사(11월)·AI 에이전트 해결률·과금 발표"
+  "note": "AU 뉴스룸 경유"
  },
  {
   "id": "forrester-cs-blog",
@@ -4627,8 +4635,10 @@
   "lang": "en",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-14",
-  "last_record": [],
+  "last_checked": "2026-12-30",
+  "last_record": [
+   "S4-E-022"
+  ],
   "how": "search",
   "query": "cxtoday AI agent resolution rate contact center",
   "note": "CS 에이전트 업체 해결률·감원·재채용 보도"
@@ -5349,9 +5359,12 @@
   "lang": "en",
   "cadence": "weekly",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-30",
   "last_record": [
-   "S1-E-014"
+   "S1-E-014",
+   "S1-E-018",
+   "S1-E-020",
+   "S1-E-021"
   ],
   "how": "search",
   "query": "seroundtable ads AI Mode AI Overviews Copilot",
@@ -5372,13 +5385,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-30",
   "last_record": [
-   "S1-M-025"
+   "S1-M-025",
+   "S1-E-018"
   ],
   "how": "search",
   "query": "ChatGPT ads run rate OpenAI",
-  "note": "OpenAI 임원 발언 기반 연환산 매출. 공식 문서가 아니므로 check_flags 필수"
+  "note": "TNW 12-24 구글 Intentional Discovery 보도"
  },
  {
   "id": "ddaily-internettrend-halfyear",
@@ -5513,13 +5527,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S2-E-013"
   ],
   "how": "fetch",
   "query": "Visa Intelligent Commerce press release",
-  "note": "investor.visa.com 같은 보도자료가 권한 대기로 열리지 않을 때 대체 경로"
+  "note": "11-17 보도자료 이후 새 보도자료 없음"
  },
  {
   "id": "amazon-earnings-ppcland",
@@ -5562,14 +5576,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S3-M-019",
    "S3-E-008"
   ],
   "how": "search",
   "query": "Amazon Ads announcements AI agent advertisers results",
-  "note": "플랫폼 자체 보고 — 업체 주장으로만 인정. 베타 성과는 비교 기준을 함께 적는다"
+  "note": "조사 기간 새 발표 없음"
  },
  {
   "id": "marketing-science-genai-ads",
@@ -5586,14 +5600,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-30",
   "last_record": [
    "S3-M-009",
    "S3-M-021"
   ],
   "how": "search",
   "query": "Marketing Science generative AI advertising experiment",
-  "note": "학술지 게재·INFORMS 보도자료로 AI 소재 대 사람 소재 비교 연구 추적. 클릭 기준인지 매출 기준인지 구분"
+  "note": "새 게재 없음"
  },
  {
   "id": "hubspot-quarterly-results",
