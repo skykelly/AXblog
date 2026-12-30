@@ -61,19 +61,19 @@
 {"q": "L3", "added": "2026-12-24", "status": "확인", "id": "L3-E-009", "url": "https://www.lg.com/global/newsroom/", "reason": "승인 대기 — LG전자 Google 차량 SW 협력 확대(12-21) 원문", "checked": "2026-12-28"}
 {"q": "L5", "added": "2026-12-24", "status": "확인", "id": "L5-M-009", "url": "https://news.lgensol.com/company-news/supplementary-stories/4920/", "reason": "승인 대기 — LG에너지솔루션 뉴스룸 AI R&D", "checked": "2026-12-28"}
 {"q": "L5", "added": "2026-12-24", "status": "확인", "id": "L5-E-003", "url": "https://www.biospectator.com/news/view/30144", "reason": "승인 대기 — 바이오스펙테이터 LG화학 AI 신약", "checked": "2026-12-28"}
-{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-M-001", "url": "https://metr.org/time-horizons/", "reason": "승인 대기 — METR time horizons 페이지"}
-{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-M-003", "url": "https://arcprize.org/results", "reason": "승인 대기 — ARC Prize 결과 페이지"}
-{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-E-031", "url": "https://epoch.ai/models/gpt-ada", "reason": "승인 대기 — Epoch GPT-Ada 페이지(Erdős 25/68 확인)"}
-{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-E-026", "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/", "reason": "승인 대기 — Lean·Mathlib 공동 성명"}
-{"q": "I1", "added": "2026-12-29", "status": "대기", "id": "I1-M-013", "url": "https://artificialanalysis.ai/ko/models/k-exaone-2-0", "reason": "승인 대기 — AA 국내 모델 v5.1 점수"}
-{"q": "I2", "added": "2026-12-29", "status": "대기", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", "reason": "승인 대기 — Google Gemini agent 12-14(I2 누락 후보)"}
-{"q": "I3", "added": "2026-12-29", "status": "대기", "id": "I3-M-018", "url": "https://last10k.com/sec-filings/ant", "reason": "승인 대기 — Anthropic SEC 공시(사이트 오류)"}
-{"q": "I4", "added": "2026-12-29", "status": "대기", "id": "I4-M-001", "url": "https://www.census.gov/programs-surveys/btos.html", "reason": "승인 대기 — Census BTOS 프로그램 페이지"}
-{"q": "I4", "added": "2026-12-29", "status": "대기", "id": "I4-F-002", "url": "https://thelatent.co/data/demand/census-btos-ai-adoption-overall", "reason": "승인 대기 — BTOS AI 사용률 시계열(C, 단서용)"}
-{"q": "I5", "added": "2026-12-29", "status": "대기", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE", "reason": "승인 대기 — FRED Indeed 소프트웨어 개발 지수"}
-{"q": "I5", "added": "2026-12-29", "status": "대기", "url": "https://fred.stlouisfed.org/series/IHLIDXUS", "reason": "승인 대기 — FRED Indeed 전체 지수"}
-{"q": "I5", "added": "2026-12-29", "status": "대기", "id": "I5-M-019", "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf", "reason": "승인 대기 — Challenger 11월 보고서 PDF"}
-{"q": "I5", "added": "2026-12-29", "status": "대기", "id": "I5-M-029", "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788701", "reason": "승인 대기 — 11월 고용동향 원문(직업별)"}
+{"q": "I1", "added": "2026-12-29", "status": "확인", "id": "I1-M-001", "url": "https://metr.org/time-horizons/", "reason": "승인 대기 — METR time horizons 페이지", "checked_on": "2026-12-31"}
+{"q": "I1", "added": "2026-12-29", "status": "확인", "id": "I1-M-003", "url": "https://arcprize.org/results", "reason": "승인 대기 — ARC Prize 결과 페이지", "checked_on": "2026-12-31"}
+{"q": "I1", "added": "2026-12-29", "status": "확인", "id": "I1-E-031", "url": "https://epoch.ai/models/gpt-ada", "reason": "승인 대기 — Epoch GPT-Ada 페이지(Erdős 25/68 확인)", "checked_on": "2026-12-31"}
+{"q": "I1", "added": "2026-12-29", "status": "확인", "id": "I1-E-026", "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/", "reason": "승인 대기 — Lean·Mathlib 공동 성명", "checked_on": "2026-12-31"}
+{"q": "I1", "added": "2026-12-29", "status": "확인", "id": "I1-M-013", "url": "https://artificialanalysis.ai/ko/models/k-exaone-2-0", "reason": "승인 대기 — AA 국내 모델 v5.1 점수", "checked_on": "2026-12-31", "note": "열림. v5.1 한국 모델 점수 N/A"}
+{"q": "I2", "added": "2026-12-29", "status": "확인", "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/", "reason": "승인 대기 — Google Gemini agent 12-14(I2 누락 후보)", "checked_on": "2026-12-31"}
+{"q": "I3", "added": "2026-12-29", "status": "확인", "id": "I3-M-018", "url": "https://last10k.com/sec-filings/ant", "reason": "승인 대기 — Anthropic SEC 공시(사이트 오류)", "checked_on": "2026-12-31"}
+{"q": "I4", "added": "2026-12-29", "status": "확인", "id": "I4-M-001", "url": "https://www.census.gov/programs-surveys/btos.html", "reason": "승인 대기 — Census BTOS 프로그램 페이지", "checked_on": "2026-12-31"}
+{"q": "I4", "added": "2026-12-29", "status": "확인", "id": "I4-F-002", "url": "https://thelatent.co/data/demand/census-btos-ai-adoption-overall", "reason": "승인 대기 — BTOS AI 사용률 시계열(C, 단서용)", "checked_on": "2026-12-31"}
+{"q": "I5", "added": "2026-12-29", "status": "확인", "id": "I5-M-021", "url": "https://fred.stlouisfed.org/series/IHLIDXUSTPSOFTDEVE", "reason": "승인 대기 — FRED Indeed 소프트웨어 개발 지수", "checked_on": "2026-12-31"}
+{"q": "I5", "added": "2026-12-29", "status": "확인", "url": "https://fred.stlouisfed.org/series/IHLIDXUS", "reason": "승인 대기 — FRED Indeed 전체 지수", "checked_on": "2026-12-31"}
+{"q": "I5", "added": "2026-12-29", "status": "확인", "id": "I5-M-019", "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf", "reason": "승인 대기 — Challenger 11월 보고서 PDF", "checked_on": "2026-12-31"}
+{"q": "I5", "added": "2026-12-29", "status": "확인", "id": "I5-M-029", "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156788701", "reason": "승인 대기 — 11월 고용동향 원문(직업별)", "checked_on": "2026-12-31", "note": "열림. 10월 고용동향이며 11월 원문은 미확인"}
 {"q": "S1", "added": "2026-12-30", "status": "확인", "id": "S1-E-021", "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms", "reason": "승인 대기 — 서치 콘솔 API AI 플랫폼 공지 원문"}
 {"q": "S1", "added": "2026-12-30", "status": "확인", "id": "S1-E-018", "url": "https://support.google.com/google-ads/answer/18826097?hl=en", "reason": "승인 대기 — Google Ads AI 경험 광고 도움말"}
 {"q": "S3", "added": "2026-12-30", "status": "확인", "id": "S3-E-012", "url": "https://navercorp.com/media/pressReleasesDetail?seq=10034952", "reason": "승인 대기 — 네이버 광고 보도자료"}
@@ -83,7 +83,7 @@
 {"q": "S4", "added": "2026-12-30", "status": "확인", "id": "S4-E-022", "url": "https://www.twilio.com/en-us/blog/partners/spotlights/twilio-joins-poppy-design-partner", "reason": "승인 대기 — Twilio Poppy 원문"}
 {"q": "S4", "added": "2026-12-30", "status": "확인", "id": "S4-M-011", "url": "https://fin.ai/benchmarks", "reason": "승인 대기 — Fin 벤치마크"}
 {"q": "S5", "added": "2026-12-30", "status": "확인", "id": "S5-F-006", "url": "https://www.ishares.com/us/products/239771/ishares-north-american-tech-software-etf", "reason": "승인 대기 — IGV 레지스트리 URL(12-31 종가 판정)"}
-{"q": "L4", "added": "2026-12-31", "status": "대기", "id": "L4-M-019", "url": "https://www.mt.co.kr/industry/2026/12/17/2026121716313587002", "reason": "승인 대기 — 국문 원문 확인(L 주간 12-31 권한 무응답)"}
-{"q": "L5", "added": "2026-12-31", "status": "대기", "id": "L5-E-007", "url": "https://www.lg.co.kr/media/release/30563", "reason": "승인 대기 — LG 보도자료 원문(전임상 2027 진행·완료 표현)"}
-{"q": "L6", "added": "2026-12-31", "status": "대기", "id": "L6-M-003", "url": "https://blogs.nvidia.com/blog/2026/06/07/nvidia-and-lg-group-ai-factory/", "reason": "승인 대기 — NVIDIA 블로그 원문(L 주간 12-31 권한 무응답)"}
-{"q": "L1", "added": "2026-12-31", "status": "대기", "id": "L1-F-001", "url": "https://www.lg.co.kr/media/release/", "reason": "승인 대기 — LG 보도자료 목록 12-23~31분(전망 4건 판정 근거)"}
+{"q": "L4", "added": "2026-12-31", "status": "확인", "id": "L4-M-019", "url": "https://www.mt.co.kr/industry/2026/12/17/2026121716313587002", "reason": "승인 대기 — 국문 원문 확인(L 주간 12-31 권한 무응답)", "checked_on": "2026-12-31"}
+{"q": "L5", "added": "2026-12-31", "status": "확인", "id": "L5-E-007", "url": "https://www.lg.co.kr/media/release/30563", "reason": "승인 대기 — LG 보도자료 원문(전임상 2027 진행·완료 표현)", "checked_on": "2026-12-31", "note": "열림. 9-14 행사 자료로 전임상 표현 없음"}
+{"q": "L6", "added": "2026-12-31", "status": "확인", "id": "L6-M-003", "url": "https://blogs.nvidia.com/blog/2026/06/07/nvidia-and-lg-group-ai-factory/", "reason": "승인 대기 — NVIDIA 블로그 원문(L 주간 12-31 권한 무응답)", "checked_on": "2026-12-31", "note": "열림. 대상 기록은 L6-M-001"}
+{"q": "L1", "added": "2026-12-31", "status": "확인", "id": "L1-F-001", "url": "https://www.lg.co.kr/media/release/", "reason": "승인 대기 — LG 보도자료 목록 12-23~31분(전망 4건 판정 근거)", "checked_on": "2026-12-31"}

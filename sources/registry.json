@@ -3475,11 +3475,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-31",
   "last_record": [],
   "how": "search",
   "query": "site:blog.google UCP checkout expands",
-  "note": "UCP 결제 지면(YouTube·AI Mode·Gemini)·국가·연동 플랫폼, 판매 당사자 구조"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "google-canada-blog",
@@ -3496,11 +3496,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-31",
   "last_record": [],
   "how": "search",
   "query": "Google AI Mode agentic checkout UCP launch Canada OR Australia OR UK OR India",
-  "note": "미국 밖 UCP 결제 출시 국가·참여 유통사(S2-F-004 근거)"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "visa-earnings-call",
@@ -3852,14 +3852,14 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S5-M-008",
    "S5-M-022"
   ],
   "how": "search",
   "query": "Gartner CMO spend survey AI marketing budget",
-  "note": "연례 CMO Spend Survey(5월) 예산 대비 AI 비중, CMO 조사"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "wpp-media-tyny",
@@ -4039,13 +4039,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S1-M-003"
   ],
   "how": "search",
   "query": "news.adobe.com holiday shopping season AI traffic",
-  "note": "리테일 AI 유입 증가율·전환율(시즌 합계는 통상 1월 발표)"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "ahrefs-blog-aio",
@@ -4063,13 +4063,13 @@
   "lang": "en",
   "cadence": "monthly",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S1-M-012"
   ],
   "how": "search",
   "query": "ahrefs blog AI Overviews study",
-  "note": "AI 요약 노출 비율·인용 도메인·순위 상관(이해관계자 자료 표시)"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "chartbeat-via-sej",
@@ -4200,13 +4200,13 @@
   "lang": "ko",
   "cadence": "monthly",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S1-M-015"
   ],
   "how": "search",
   "query": "인터넷트렌드 검색 점유율 네이버 구글",
-  "note": "국내 검색엔진 점유율(월·연간)"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "meta-ir-earnings",
@@ -4430,13 +4430,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-16",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S4-E-013"
   ],
   "how": "fetch",
   "query": "Gartner survey customer service leaders OR sales",
-  "note": "12-14 개인 AI 25% 예측"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "salesforce-customer-zero",
@@ -4499,11 +4499,11 @@
   "lang": "en",
   "cadence": "monthly",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-31",
   "last_record": [],
   "how": "fetch",
   "query": "Fin average resolution rate customers",
-  "note": "고객 평균 해결률·고객 수·주간 해결 건수(업체 발표, 기준일 미표기 주의)"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "salesforce-earnings",
@@ -4658,13 +4658,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S4-E-008"
   ],
   "how": "fetch",
   "query": "AB 1609 customer service chatbot human enforcement",
-  "note": "LegiScan 등록본 조문으로 확인, CalMatters·leginfo 직접 열지 못함"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "koreatimes-banking",
@@ -4681,11 +4681,11 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-31",
   "last_record": [],
   "how": "search",
   "query": "Korea banks call center AI agents",
-  "note": "은행 콜센터·AI 대리 상담 보도"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "ajunews-finance",
@@ -4702,11 +4702,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-16",
+  "last_checked": "2026-12-31",
   "last_record": [],
   "how": "search",
   "query": "은행 콜센터 상담 인력 AI 상담",
-  "note": "새 값 없음(S4-M-012와 동일)"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "bizwatch-finance",
@@ -4724,11 +4724,11 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-14",
+  "last_checked": "2026-12-31",
   "last_record": [],
   "how": "search",
   "query": "금감원 콜센터 대기시간 민원 AI",
-  "note": "금감원 민원·콜센터 기준, 금융사 AI 상담 관련 보도"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "lge-newsroom-earnings",
@@ -5336,13 +5336,13 @@
   "lang": "de",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S1-M-028"
   ],
   "how": "search",
   "query": "Ahrefs AI brand visibility correlations YouTube mentions",
-  "note": "독일어 재수록판(2026-12-10). 영문 원본(2025-12) URL은 이번에 열지 못함. 이해관계자 자료"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "seroundtable-ai-ads",
@@ -5432,13 +5432,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S2-M-012"
   ],
   "how": "fetch",
   "query": "Shopify news AI channels orders",
-  "note": "BFCM 실적에 AI 채널 주문·유입 배수 공개(절대 규모 없음). 'AI 채널' 정의 미공개"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "forrester-commerce-blog",
@@ -5481,13 +5481,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S2-E-019"
   ],
   "how": "search",
   "query": "카카오 카나나 비즈니스 커넥트 협력사 카카오페이",
-  "note": "실적 보도자료(12190)와 별개의 서비스 발표 페이지. 협력사 확대·수수료 발표 확인용"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "naver-press-agent",
@@ -5504,13 +5504,13 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S2-E-020"
   ],
   "how": "search",
   "query": "네이버 버드 에이전트 결제 네이버페이 확대",
-  "note": "버드 장바구니·결제 범위, 친구 초대 확대 상황 추적"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "visa-corporate-newsroom",
@@ -5742,13 +5742,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S5-M-002"
   ],
   "how": "fetch",
   "query": "",
-  "note": "Agentforce ARR 15억 달러 정의(Q2부터 Slackbot·Headless 360 포함) 기준선. 기존 salesforce 항목이 Q3 URL만 가리키면 참고용"
+  "note": "12-31 승인 후 원문 확인"
  },
  {
   "id": "accertify-press",
