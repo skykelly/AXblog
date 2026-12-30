@@ -3970,13 +3970,13 @@
   "lang": "en",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S1-F-004"
   ],
   "how": "fetch",
   "query": "",
-  "note": "16297775 대체 페이지로 확인"
+  "note": "12-31 열람: 12개국 영어 AI 요약·AI Mode 광고, 기존 캠페인 자동 자격"
  },
  {
   "id": "alphabet-earnings-remarks",
@@ -4270,14 +4270,14 @@
   "lang": "ko",
   "cadence": "event",
   "next_release": null,
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "last_record": [
    "S3-E-011",
    "S3-E-012"
   ],
   "how": "search",
   "query": "네이버 애드부스트 AI 브리핑 광고 AI탭 광고",
-  "note": "보도자료 페이지 열람 승인 미응답, 머니투데이 보도로 대체"
+  "note": "12-31 원문 열람(12-04 효과성 리포트), AI탭 광고 언급 없음"
  },
  {
   "id": "gartner-marketing-newsroom",
