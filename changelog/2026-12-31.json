@@ -4,7 +4,8 @@
   "주간 수집 L: 12-25~31 신규 0(연말 보도 공백), 갱신 13·상충 5(CDU 2.5MW·2.6MW 원문 대조, L1-E-019 공시일 병기, L5-E-007 전임상 표현), 전망 점검 6, 판정 0(12-31 마감 4건은 다음 실행에서 판정)",
   "승인 원문 반영(S): 정정·갱신 5, 전망 점검 1",
   "주간 수집 I 후속: 12-29에 건너뛴 후보 재조사. 신규 15(I1 1·I3 2·I4 6·I5 5·I6 1), 정정 1(I4-M-009 기업 AI 활용 30.3%의 기준연도 2024→2023), 판정 0.",
-  "승인 반영(12-31): I·L 대기 원문과 S 출처 18곳 확인, 검토자 결정 3건 판정 기준 보완, I3-E-009 공모 금액 정정"
+  "승인 반영(12-31): I·L 대기 원문과 S 출처 18곳 확인, 검토자 결정 3건 판정 기준 보완, I3-E-009 공모 금액 정정",
+  "I1 보완: ECI 178, 리만 증명 성명 범위 표시"
  ],
  "items": [
   {
@@ -576,6 +577,23 @@
    "now": "Meta는 2026년 4분기 실적 발표에서 Advantage+ 연환산 매출을 900억 달러 이상이라고 밝힐 것이다.",
    "why": "검토자 결정(12-31): Meta가 4분기 실적 발표에서도 Advantage+ 규모를 밝히지 않으면 판정 불가로 한다.",
    "origin": null
+  },
+  {
+   "q": "I1",
+   "id": "I1-E-026",
+   "kind": "갱신",
+   "now": "Anthropic 수학자 Levent Alpöge가 Claude와 함께 리만 가설 증명을 찾았다며 4쪽 메모와 Lean 코드를 공개했다. 사람이 읽을 논문은 없고 증명은 약 1,700만 줄의 Lean 코드로만 있다. MIT의 Andrew Sutherland가 같은 날 코드를 독자적으로 컴파일했다. 다음 날(11월 21일) Lean FRO와 Mathlib Initiative는 공동 성명에서 진술과 증명이 모두 맞다고 인증했다. 진술이 Mathlib의 리만 가설과 같은지는 비교 도구 두 개로 확인했고, 증명은 Lean 커널을 포함한 여러 독립 증명 검사기가 받아들였다. 증명 범위는 디리클레 L-함수의 일반화 리만 가설까지다. James Maynard는 98~99% 확신한다고 했고, Brian Conrad는 저자도 다 이해하지 못한 증명을 공개한 것을 비판했고, Association for Human Mathematics는 지금은 누구도 이 문서를 책임지거나 이해한다고 말할 수 없다고 반대했다.",
+   "why": "공동 성명 원문은 Mathlib의 리만 가설 정의만 대상으로 적고 디리클레 L-함수 일반화 범위는 언급하지 않는다. 해당 범위는 보도 기준임을 표시한다.",
+   "origin": "weekly"
+  },
+  {
+   "q": "I1",
+   "id": "I1-E-031",
+   "kind": "갱신",
+   "now": "OpenAI가 일부 기업·연구기관에 신청과 용도별 심사로 먼저 여는 'Voyager' 프로그램을 시작하고, 첫 모델 GPT-Ada를 Codex·API·파트너 플랫폼으로 제공했다. 첫 파트너는 AMD·Shopify·Higgsfield·Epic Games·Diode Computers이고, 일반 공개 일정과 가격은 밝히지 않았다. OpenAI 위험 평가(Preparedness)에서 GPT-Ada는 GPT-6.3 Astra와 같이 사이버보안 Critical, 생물·화학과 AI 자기 개선 High 등급이다. OpenAI는 칩 설계 평가 GDPx 37.1점(Claude Fable 5.2 15.6점), RISC-V CPU 설계에서 90%가 세 기준 충족(참조 코어 대비 추정 처리량 평균 5.0배, GPT-6.3 Astra 2.1배), 에이전트로 이틀 만에 만든 JavaScript 엔진의 시험 99,162개 통과율 98% 이상을 밝혔다. Epoch AI 역량 지수(ECI)에서 GPT-Ada는 178로 1위이고 2위는 Claude Opus 5.6(176)이다. Epoch AI의 GPT-Ada 모델 페이지에서 FrontierMath Erdős(68문제) 점수는 37%(25개에 해당)로 1위이며 GPT-6.3 Astra는 31%다.",
+   "why": "Epoch AI의 GPT-Ada 모델 페이지(12-30 저장본)는 역량 지수(ECI)를 178로 1위, 2위를 Claude Opus 5.6 176으로 표시한다. 12-28 벤치마크 허브의 177에서 갱신하고 2위 미확인 표시를 해소했다.",
+   "origin": "weekly",
+   "before": "OpenAI가 일부 기업·연구기관에 신청과 용도별 심사로 먼저 여는 'Voyager' 프로그램을 시작하고, 첫 모델 GPT-Ada를 Codex·API·파트너 플랫폼으로 제공했다. 첫 파트너는 AMD·Shopify·Higgsfield·Epic Games·Diode Computers이고, 일반 공개 일정과 가격은 밝히지 않았다. OpenAI 위험 평가(Preparedness)에서 GPT-Ada는 GPT-6.3 Astra와 같이 사이버보안 Critical, 생물·화학과 AI 자기 개선 High 등급이다. OpenAI는 칩 설계 평가 GDPx 37.1점(Claude Fable 5.2 15.6점), RISC-V CPU 설계에서 90%가 세 기준 충족(참조 코어 대비 추정 처리량 평균 5.0배, GPT-6.3 Astra 2.1배), 에이전트로 이틀 만에 만든 JavaScript 엔진의 시험 99,162개 통과율 98% 이상을 밝혔다. Epoch AI 역량 지수(ECI)에서 GPT-Ada는 177로 1위다. Epoch AI의 GPT-Ada 모델 페이지에서 FrontierMath Erdős(68문제) 점수는 37%(25개에 해당)로 1위이며 GPT-6.3 Astra는 31%다."
   }
  ]
 }
