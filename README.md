@@ -64,7 +64,7 @@ Customer `C1~` · Industry Trend `I1~` · Sales & Marketing `S1~` · LG Group `L
 
 ### 주간 수집 한 번의 순서 (카테고리 X)
 0. `git pull`. `python3 tools/weekly.py health --cat X` → 노후(21일 넘게 신규 없음) 질문과 실행 누락(8일 넘게 실행 없음)을 확인한다. 누락이면 그 기간 전체를 이번 범위에 넣는다. 조사 기간 = 이 카테고리 직전 실행일(없으면 직전 changelog 날짜) 다음 날 ~ 오늘.
-1. **발표 캘린더**: `weekly.py calendar --cat X --days 7`에 나온 출처를 모두 연다. 새 값이 있으면 `add`(지표·사건), 다 보면 `source-done <id> [--next <원문에서 확인한 다음 발표일>] [--record <ID>]`.
+1. **발표 캘린더**: `weekly.py calendar --cat X --days 7`에 나온 출처를 모두 확인한다. 파일에서 읽은 주소를 그대로 열면 승인 창이 뜨므로 registry의 query로 먼저 검색해 결과에 나온 주소를 열고, 나오지 않는 주소는 `tools/pending.py add`로 큐에 넣는다. 새 값이 있으면 `add`(지표·사건), 다 보면 `source-done <id> [--next <원문에서 확인한 다음 발표일>] [--record <ID>]`.
 2. **고정 검색어**: `weekly.py queries <질문>`의 ko·en·counter 검색어로 조사 기간을 검색한다. 감시 대상(watch)의 뉴스룸도 훑는다.
 3. **전망 근거**: `weekly.py due --days 60` 중 이 카테고리 전망의 method로 근거를 찾는다. 결과가 확정됐으면 `judge`, 아니면 '전망 점검' `revise`.
 4. **확인 필요**: `weekly.py flags X`(카테고리 앞 글자 대신 질문 번호로도 가능)에서 가장 중요한 5건을 원문으로 해소(`revise` 누락정정·단정반증·상충)하거나 미해결 사유를 남긴다.
@@ -81,7 +81,7 @@ Customer `C1~` · Industry Trend `I1~` · Sales & Marketing `S1~` · LG Group `L
 
 ### 주간 승인 카드 (사람 승인 단계)
 예약 실행은 승인 요청에 답할 사람이 없어 일부 원문을 열지 못하고, 판정 기준 같은 결정은 사람이 해야 한다. 매주 일요일 저녁 예약 작업이 아래 네 가지를 한 장의 카드로 정리해 알림을 보내고, 사용자가 그 세션에 답하면 대화형으로 처리한다(월 05:37 C 주간 수집 전에 큐를 비운다).
-1. 승인 대기 원문: `state/pending_urls.jsonl`의 status '대기'. 승인되면 열어 확인하고 기록을 verified true로 올린 뒤 status를 '확인'(또는 '열리지 않음')으로 바꾼다.
+1. 승인 대기 원문: 세 저장소(AXblog·kr_electronics_market·crPlatform)의 `state/pending_urls.jsonl` status '대기'. `python3 tools/pending.py card --repos ../kr_electronics_market ../crplatform`이 링크 묶음을 만든다. **사용자가 그 묶음을 채팅에 붙여 넣는 것이 승인이다**(번호 답장만으로는 주소마다 승인 창이 다시 뜬다). 붙여 넣은 주소만 하위 에이전트 없이 그 세션에서 직접 열어 확인하고 기록을 verified true로 올린 뒤 status를 '확인'(또는 '열리지 않음')으로 바꾼다.
 2. 판정 기준 결정이 필요한 전망: 지난 7일 '전망 점검' revisions 중 "검토자가 정해야" 류 문구가 있는 것, 마감 30일 안 전망.
 3. 반영하지 않은 후보: 중복·상충으로 --skip 한 것(실행 기록 note와 커밋 메시지), `apply_collect.py --dedup` 경고.
 4. 찾지 못한 단서: 지난 7일 조사 결과의 not_found 요약. 다음 주 조사 범위에 넣을지 정한다.

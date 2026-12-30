@@ -78,13 +78,10 @@ for i, c in enumerate(d.get("candidates", []), 1):
         run(args)
 
 if not dry and d.get("pending_urls"):
-    pp = ROOT / "state/pending_urls.jsonl"
-    seen = {json.loads(l)["url"] for l in pp.read_text().splitlines() if l.strip()} if pp.exists() else set()
-    with pp.open("a") as f:
-        for u in d["pending_urls"]:
-            if u.get("url") and u["url"] not in seen:
-                f.write(json.dumps({"q": q, "added": weekly.TODAY, "status": "대기", **u}, ensure_ascii=False) + "\n"); seen.add(u["url"])
-    print("pending_urls", len(d["pending_urls"]))
+    import pending  # noqa: E402
+    for u in d["pending_urls"]:
+        if u.get("url"):
+            print("pending", pending.add(ROOT, q, u["url"], u.get("reason") or "승인 대기", u.get("id")), u["url"][:100])
 
 if not dry:
     reg_p = ROOT / "sources/registry.json"
