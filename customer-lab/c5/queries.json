@@ -6,18 +6,23 @@
   "가계동향조사 가정용품·가사서비스 소비지출",
   "아파트 입주 물량 전망 부동산R114 직방",
   "유아용품 혼수 가전 매출 증가 유통",
-  "2026 고령자 통계 65세 이상 가구 비율 장래가구추계"
+  "2026 고령자 통계 65세 이상 가구 비율 장래가구추계",
+  "국토교통부 주택통계 매매거래량 준공 인허가",
+  "인구전략위원회 혼인지원금 아이맞이지원금 시행",
+  "한샘 현대리바트 분기 매출 주택거래"
  ],
  "en": [
   "South Korea births marriages monthly Statistics Korea",
   "Korea domestic migration movers record low",
   "Korea household spending quarterly survey household goods",
-  "Korea baby products sales birth rebound retailers"
+  "Korea baby products sales birth rebound retailers",
+  "Korea housing transactions completions Ministry of Land monthly"
  ],
  "counter": [
   "출생아 증가세 둔화 기저효과",
   "혼인 건수 감소 전환",
-  "인구이동 최저 주택거래 위축 입주 감소"
+  "인구이동 최저 주택거래 위축 입주 감소",
+  "대형마트 가전 매출 감소 가구업계 실적 부진"
  ],
  "watch": [
   "국가데이터처",
@@ -27,6 +32,7 @@
   "부동산R114",
   "직방",
   "저출산고령사회위원회",
+  "인구전략위원회",
   "신세계백화점",
   "현대백화점",
   "롯데백화점",
@@ -34,6 +40,8 @@
   "SSG닷컴",
   "쿠팡",
   "삼성전자",
-  "LG전자"
+  "LG전자",
+  "한샘",
+  "현대리바트"
  ]
 }
