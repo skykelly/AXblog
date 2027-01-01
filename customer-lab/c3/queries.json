@@ -7,19 +7,23 @@
   "AI 가짜 리뷰 쿠팡 네이버 배민 정책",
   "AI 챗봇 뉴스 이용 신뢰 조사 언론진흥재단",
   "AI기본법 생성물 표시 계도기간 종료일 과기정통부",
-  "디지털뉴스리포트 2026 한국 AI 챗봇 뉴스 이용 순위"
+  "디지털뉴스리포트 2026 한국 AI 챗봇 뉴스 이용 순위",
+  "AI 가상 전문가 광고 금지 식약처",
+  "AI 후기 외부 AI 에이전트 제한 무신사 쿠팡"
  ],
  "en": [
   "Reuters Institute generative AI news report trust",
   "Pew AI summaries search results chatbots news",
   "Chartbeat Google search referral publishers AI chatbots",
   "most-cited domains AI Overviews ChatGPT Ahrefs",
-  "AI-generated reviews share Amazon study"
+  "AI-generated reviews share Amazon study",
+  "Muck Rack What Is AI Reading journalism citations"
  ],
  "counter": [
   "AI chatbot referrals publishers decline tiny share",
   "consumers distrust AI-generated ads survey",
-  "AI-generated content share plateau human-written"
+  "AI-generated content share plateau human-written",
+  "shoppers cautious AI-generated product images reviews survey"
  ],
  "watch": [
   "Reuters Institute",
@@ -42,6 +46,8 @@
   "한국언론진흥재단",
   "쿠팡",
   "네이버",
-  "무신사"
+  "무신사",
+  "식품의약품안전처",
+  "Muck Rack"
  ]
 }
