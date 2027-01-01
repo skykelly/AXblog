@@ -7409,5 +7409,429 @@
   "how": "search",
   "query": "정책브리핑 국내인구이동 주요 유통업체 매출 동향",
   "note": "newsId가 매달 바뀌므로 검색으로 찾는다. motir·mods 페이지가 막힐 때 대체"
+ },
+ {
+  "id": "triple-whale-agentic-bfcm-blog",
+  "questions": [
+   "C1"
+  ],
+  "indicators": [
+   "C1-T7",
+   "C1-T4"
+  ],
+  "name": "Triple Whale Agentic Commerce BFCM 분석",
+  "publisher": "Triple Whale",
+  "url": "https://www.triplewhale.com/blog/agentic-commerce-black-friday-2026",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2027-01-02",
+  "last_record": [],
+  "how": "search",
+  "query": "Triple Whale agentic commerce Black Friday",
+  "note": "에이전트 직접 주문 수·비중, AI 클릭 주문 수, 에이전트별 점유 (대시보드 triple-whale-bfcm와 값 대조)"
+ },
+ {
+  "id": "adyen-bfcm-knowledge-hub",
+  "questions": [
+   "C1"
+  ],
+  "indicators": [
+   "C1-T7"
+  ],
+  "name": "Adyen BFCM 리테일 트렌드",
+  "publisher": "Adyen",
+  "url": "https://www.adyen.com/knowledge-hub/retail-trends-bfcm-2026",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2027-01-02",
+  "last_record": [],
+  "how": "search",
+  "query": "Adyen retail trends BFCM agentic",
+  "note": "플랫폼 거래 중 에이전트 거래 비중, 에이전트 거래 실패"
+ },
+ {
+  "id": "pew-ai-chatbot-use",
+  "questions": [
+   "C1"
+  ],
+  "indicators": [
+   "C1-T2"
+  ],
+  "name": "Pew Americans and AI 차트",
+  "publisher": "Pew Research Center",
+  "url": "https://www.pewresearch.org/chart/about-half-of-u-s-adults-now-use-ai-chatbots-up-from-a-third-in-2024/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2027-01-02",
+  "last_record": [],
+  "how": "search",
+  "query": "Pew adults use AI chatbots",
+  "note": "미국 성인 AI 챗봇 이용률 연간값"
+ },
+ {
+  "id": "ahrefs-aio-ctr",
+  "questions": [
+   "C1"
+  ],
+  "indicators": [
+   "C1-T3"
+  ],
+  "name": "Ahrefs AI Overviews 클릭률 연구",
+  "publisher": "Ahrefs",
+  "url": "https://ahrefs.com/blog/ai-overviews-reduce-clicks-update",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2027-01-02",
+  "last_record": [],
+  "how": "search",
+  "query": "Ahrefs AI Overviews reduce clicks",
+  "note": "AI 개요 노출 시 1위 클릭률 변화"
+ },
+ {
+  "id": "walmart-earnings-news",
+  "indicators": [
+   "C2-T8",
+   "C2-T5"
+  ],
+  "name": "Walmart 분기 실적 뉴스",
+  "publisher": "Walmart",
+  "url": "https://corporate.walmart.com/news/2026/11/walmart-releases-q3-fy27-earnings",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "quarterly",
+  "next_release": null,
+  "how": "search",
+  "query": "Walmart releases Q4 FY27 earnings",
+  "note": "글로벌 광고·Walmart Connect 성장률, Sparky·Agent Gateway 언급",
+  "questions": [
+   "C2"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": [
+   "C2-M-020"
+  ]
+ },
+ {
+  "id": "gartner-cs-2026-12",
+  "indicators": [
+   "C2-T4"
+  ],
+  "name": "Gartner 고객 서비스 예측 릴리스",
+  "publisher": "Gartner",
+  "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-predicts-25-percent-of-customers-will-use-personal-ai-to-initiate-service-issues-by-2028",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "how": "search",
+  "query": "Gartner personal AI customer service",
+  "note": "고객 개인 AI의 서비스 접점 진입 예측",
+  "questions": [
+   "C2"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": [
+   "C2-M-015"
+  ]
+ },
+ {
+  "id": "newsis-wiseapp-agent",
+  "indicators": [
+   "C2-T7"
+  ],
+  "name": "와이즈앱 AI Agent 앱 주간 이용자 보도",
+  "publisher": "뉴시스",
+  "url": "https://mobile.newsis.com/view/NISX20261230_0003929566",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "weekly",
+  "next_release": null,
+  "how": "search",
+  "query": "피클 주간 이용자 와이즈앱",
+  "note": "피클·뮤즈·버드·에이닷올 WAU",
+  "questions": [
+   "C2"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": [
+   "C2-M-019"
+  ]
+ },
+ {
+  "id": "kdi-eiec-kftc-ai",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T7",
+   "C3-T8"
+  ],
+  "name": "KDI 경제정책자료(공정위·소비자원 AI 소비자 보도자료 게재)",
+  "publisher": "KDI 경제교육·정보센터",
+  "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=290393",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "last_checked": "2027-01-02",
+  "last_record": [
+   "C3-M-017"
+  ],
+  "how": "search",
+  "query": "공정위 소비자원 AI 역량 진단 가상인물 표시",
+  "note": "공정위 보도자료 원문. AI 소비자문제·가상인물 표시 수치와 2027 모니터링 계획(기존 kftc-kca-ai는 B 보도 주소)"
+ },
+ {
+  "id": "journalist-or-kr-kpf",
+  "questions": [
+   "C3"
+  ],
+  "indicators": [
+   "C3-T3",
+   "C3-T8"
+  ],
+  "name": "기자협회보(한국언론진흥재단 미디어브리프 보도)",
+  "publisher": "한국기자협회",
+  "url": "https://journalist.or.kr/news/article.html?no=62143",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2027-01-02",
+  "last_record": [
+   "C3-M-022"
+  ],
+  "how": "search",
+  "query": "KPF 미디어브리프 AI 뉴스 출처",
+  "note": "한국 AI 뉴스 이용자의 출처 인지·신뢰 수치. 원문은 한국언론진흥재단 미디어브리프에서 확인"
+ },
+ {
+  "id": "1x-discover-updates",
+  "indicators": [
+   "C4-T3"
+  ],
+  "name": "1X 회사 업데이트(Discover)",
+  "publisher": "1X Technologies",
+  "url": "https://www.1x.tech/discover/1x-2026-update",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "how": "search",
+  "query": "1X NEO update deliveries",
+  "note": "인도 단계(Friends & Family→개발자→일반), 생산능력, 원격 조작 여부",
+  "questions": [
+   "C4"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": []
+ },
+ {
+  "id": "alexa-smarthome-whats-new",
+  "indicators": [
+   "C4-T1",
+   "C4-T7"
+  ],
+  "name": "Alexa 스마트홈 개발자 What's New",
+  "publisher": "Amazon Developer",
+  "url": "https://developer.amazon.com/docs/alexaplus/smarthome/whats-new.html",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "monthly",
+  "next_release": null,
+  "how": "fetch",
+  "query": "Alexa+ smart home what's new",
+  "note": "월별 Alexa+ 스마트홈 기능, Matter 버전 지원",
+  "questions": [
+   "C4"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": []
+ },
+ {
+  "id": "samsung-global-newsroom-ces",
+  "indicators": [
+   "C4-T1",
+   "C4-T3"
+  ],
+  "name": "삼성전자 글로벌 뉴스룸(CES·비스포크 AI)",
+  "publisher": "Samsung Electronics",
+  "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": "2027-01-04",
+  "how": "search",
+  "query": "Samsung First Look 2027 Bespoke AI",
+  "note": "1월 4일 발표 내용(에이전틱 AI 가전, 스마트싱스)",
+  "questions": [
+   "C4"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": []
+ },
+ {
+  "id": "samsung-kr-newsroom-column",
+  "indicators": [
+   "C4-T2",
+   "C4-T5"
+  ],
+  "name": "삼성전자 뉴스룸 경영진 기고",
+  "publisher": "삼성전자",
+  "url": "https://news.samsung.com/kr/%EA%B8%B0%EA%B3%A0%EB%AC%B8-%EC%82%B6%EC%9D%98-%EC%A7%84%EC%A0%95%ED%95%9C-%EB%8F%99%EB%B0%98%EC%9E%90%EA%B0%80-%EB%90%98%EA%B8%B0-%EC%9C%84%ED%95%9C-%EC%A1%B0%EA%B1%B4-%EC%8B%A0%EB%A2%B0",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "how": "search",
+  "query": "삼성전자 기고문 스마트싱스 이용자",
+  "note": "스마트싱스 이용자·파트너·지원 기기 수 갱신",
+  "questions": [
+   "C4"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": []
+ },
+ {
+  "id": "okta-newsroom-ai-agents",
+  "indicators": [
+   "C4-T5",
+   "C4-T6"
+  ],
+  "name": "Okta 뉴스룸 AI 에이전트 소비자 조사",
+  "publisher": "Okta (Harris Poll)",
+  "url": "https://www.okta.com/newsroom/articles/shoppers-want-ai-agents-to-hunt-for-holiday-deals-but-theyve-got-concerns/",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "event",
+  "next_release": null,
+  "how": "search",
+  "query": "Okta survey consumers AI agents trust",
+  "note": "에이전트 위임(검토 없는 결제) 비율, 개인정보 우려. 한국 미포함",
+  "questions": [
+   "C4"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": []
+ },
+ {
+  "id": "lg-kr-release-aihome",
+  "indicators": [
+   "C4-T1",
+   "C4-T2"
+  ],
+  "name": "LG전자 국문 보도자료(AI홈)",
+  "publisher": "LG전자",
+  "url": "https://lg.co.kr/media/release/30933",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "event",
+  "next_release": null,
+  "how": "search",
+  "query": "LG전자 씽큐 보도자료",
+  "note": "씽큐 프로·씽큐 온·씽큐 클로 출시와 공급 가구 수",
+  "questions": [
+   "C4"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": []
+ },
+ {
+  "id": "altman-solon-home-robot-survey",
+  "indicators": [
+   "C4-T5"
+  ],
+  "name": "Altman Solon 홈 휴머노이드 소비자 조사",
+  "publisher": "Altman Solon",
+  "url": "https://www.altmansolon.com/thought-leadership/humanoid-home-robotics-survey-altman-solon",
+  "grade": "A",
+  "lang": "en",
+  "cadence": "annual",
+  "next_release": null,
+  "how": "search",
+  "query": "Altman Solon humanoid home robot survey",
+  "note": "홈로봇 관심·지불 의향 가격대",
+  "questions": [
+   "C4"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": []
+ },
+ {
+  "id": "counterpoint-smart-home-tracker",
+  "indicators": [
+   "C4-T8"
+  ],
+  "name": "Counterpoint Smart Home Tracker(전자신문 인용)",
+  "publisher": "전자신문",
+  "url": "https://www.etnews.com/20261230000249",
+  "grade": "B",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "how": "search",
+  "query": "카운터포인트 스마트홈 가전 출하량",
+  "note": "스마트홈 가전 출하 증감·비중. 카운터포인트 원문은 미열람",
+  "questions": [
+   "C4"
+  ],
+  "last_checked": "2027-01-02",
+  "last_record": []
+ },
+ {
+  "id": "molit-housing-stats-monthly",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T5",
+   "C5-T6"
+  ],
+  "name": "국토교통부 월간 주택통계(매매거래·인허가·착공·준공)",
+  "publisher": "국토교통부",
+  "url": "https://www.newsis.com/view/NISX20261230_0003929924",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "monthly",
+  "next_release": null,
+  "last_checked": "2027-01-02",
+  "last_record": [
+   "C5-M-032",
+   "C5-M-033"
+  ],
+  "how": "search",
+  "query": "국토교통부 주택통계 매매거래량 준공 인허가 착공",
+  "note": "이사 선행(매매거래량)과 입주 선행(준공). 원문 게재처 미확인이라 보도 주소, 월말 발표"
+ },
+ {
+  "id": "kdi-eiec-elderly-statistics",
+  "questions": [
+   "C5"
+  ],
+  "indicators": [
+   "C5-T2"
+  ],
+  "name": "고령자 통계(KDI 경제정보센터 게재본)",
+  "publisher": "KDI 경제정보센터(국가데이터처 원자료)",
+  "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=287674",
+  "grade": "A",
+  "lang": "ko",
+  "cadence": "annual",
+  "next_release": null,
+  "last_checked": "2027-01-02",
+  "last_record": [
+   "C5-M-003"
+  ],
+  "how": "search",
+  "query": "고령자 통계 국가데이터처 고령자 가구",
+  "note": "고령인구 비중은 본문, 가구주 65세 이상 가구 수·비중은 첨부 PDF. 매년 9월 말~10월 초. 등록센서스 '고령자가 있는 가구'와 정의 다름"
  }
 ]

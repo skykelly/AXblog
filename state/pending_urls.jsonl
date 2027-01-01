@@ -87,3 +87,15 @@
 {"q": "L5", "added": "2026-12-31", "status": "확인", "id": "L5-E-007", "url": "https://www.lg.co.kr/media/release/30563", "reason": "승인 대기 — LG 보도자료 원문(전임상 2027 진행·완료 표현)", "checked_on": "2026-12-31", "note": "열림. 9-14 행사 자료로 전임상 표현 없음"}
 {"q": "L6", "added": "2026-12-31", "status": "확인", "id": "L6-M-003", "url": "https://blogs.nvidia.com/blog/2026/06/07/nvidia-and-lg-group-ai-factory/", "reason": "승인 대기 — NVIDIA 블로그 원문(L 주간 12-31 권한 무응답)", "checked_on": "2026-12-31", "note": "열림. 대상 기록은 L6-M-001"}
 {"q": "L1", "added": "2026-12-31", "status": "확인", "id": "L1-F-001", "url": "https://www.lg.co.kr/media/release/", "reason": "승인 대기 — LG 보도자료 목록 12-23~31분(전망 4건 판정 근거)", "checked_on": "2026-12-31"}
+{"q": "C1", "added": "2027-01-02", "status": "대기", "id": "C1-E-016", "url": "https://www.navercorp.com/media/naverReportsDetail?seq=10034853", "reason": "검색 결과에 안 나옴(레지스트리 주소) — 쇼핑 에이전트 배수·결제 시범 원문"}
+{"q": "C1", "added": "2027-01-02", "status": "대기", "id": "C1-M-032", "url": "https://ai.forter.com/agentic-commerce-statistics", "reason": "검색 결과에 안 나옴 — Forter 에이전트 주문 비중·증가 배수 원문"}
+{"q": "C1", "added": "2027-01-02", "status": "대기", "id": "C1-M-023", "url": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/", "reason": "검색 결과에 안 나옴 — Triple Whale 값 대조용"}
+{"q": "C1", "added": "2027-01-02", "status": "대기", "id": "C1-E-017", "url": "https://byline.network/2026/12/03_3918374/", "reason": "검색 결과에 안 나옴 — 네이버 외부 에이전트 로그인 차단 원문"}
+{"q": "C2", "added": "2027-01-02", "status": "대기", "id": "C2-E-010", "url": "https://www.courthousenews.com/wp-content/uploads/2026/09/amazon-perplexity-no-rehearing.pdf", "reason": "제9순회 재심리 기각 결정문, 검색 결과에만 확인(승인 대기)"}
+{"q": "C3", "added": "2027-01-02", "status": "대기", "id": "C3-M-006", "url": "https://lp.chartbeat.com/navigating-new-traffic-landscape-chartbeat", "reason": "Chartbeat 원보고서 후보(백지 조사 검색 결과에 나왔으나 미열람). 40.2%의 정의(페이지뷰 수/비중)와 AI 유입 0.01%·1% 미만 표기 차이 확인"}
+{"q": "C4", "added": "2027-01-02", "status": "대기", "id": "C4-E-017", "url": "https://www.kisa.or.kr/402/form?postSeq=2657", "reason": "사이트가 자동 열람 차단(robots), IP카메라 점검 원문 확인 필요"}
+{"q": "C4", "added": "2027-01-02", "status": "대기", "id": null, "url": "https://nielseniq.com/global/kr/insights/report/2026/2026-kr-tech-and-durable-trend-report/", "reason": "요청서 레지스트리 주소, 검색 결과에 안 나옴(미검색)"}
+{"q": "C4", "added": "2027-01-02", "status": "대기", "id": null, "url": "https://lg.co.kr/media/release/30668", "reason": "요청서 레지스트리 주소, 검색 결과에 안 나옴"}
+{"q": "C4", "added": "2027-01-02", "status": "대기", "id": "C4-E-016", "url": "https://news.bizwatch.co.kr/article/industry/2026/12/04/0034", "reason": "씽큐 클로 출시 관련 추정 기사, 열람 실패(사이트 오류)"}
+{"q": "C4", "added": "2027-01-02", "status": "대기", "id": "C4-F-001", "url": "https://www.1x.tech/discover/1x-2026-update", "reason": "1X 2026 업데이트 원문, 본 세션 검색 결과에 안 나옴(C4-E-019·C4-F-001 판정 근거)"}
+{"q": "C5", "added": "2027-01-02", "status": "대기", "id": "C5-M-020", "url": "https://www.hankyung.com/article/2026102921906", "reason": "승인 대기 (레지스트리 r114-move-in 주소, 검색 결과에 안 나옴 — 부동산R114 2026~2028 서울 입주 물량)"}
