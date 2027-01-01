@@ -8,19 +8,25 @@
   "카드사 에이전틱 결제 상용화",
   "카카오 쿠팡이츠 카카오톡 AI 결제 연동 개시",
   "카카오 AI 크루 광고 베타 시작",
-  "네이버 AI탭 광고 테스트 종료일"
+  "네이버 AI탭 광고 테스트 종료일",
+  "카나나 비즈니스 커넥트 적용 채널 주문",
+  "피클 주간 이용자 와이즈앱",
+  "리테일러 자체 AI 쇼핑 어시스턴트 출시 올리브영 신세계"
  ],
  "en": [
   "Alexa for Shopping customers earnings",
   "ChatGPT ads countries advertisers sponsored agents",
   "Google AI Mode ads UCP checkout expansion",
   "Amazon Perplexity Comet ruling",
-  "Walmart Agent Gateway Sparky agentic"
+  "Walmart Agent Gateway Sparky agentic",
+  "Amazon Muse deal third-party agents fair value exchange",
+  "Walmart Connect advertising growth quarter"
  ],
  "counter": [
   "AI shopping agents share of orders small under 1%",
   "AI 에이전트 쇼핑 이용 미미 결제 지연",
-  "retailers block AI agents terms of service"
+  "retailers block AI agents terms of service",
+  "customer service AI ROI not achieved Gartner"
  ],
  "watch": [
   "네이버",
@@ -29,16 +35,20 @@
   "무신사",
   "CJ올리브영",
   "피클AI",
+  "아임웹",
   "Meta(Muse)",
   "OpenAI(Dots·ChatGPT Ads)",
   "Amazon",
   "Walmart",
+  "Instinct",
   "Google",
   "Perplexity",
   "Visa",
   "Mastercard",
   "Shopify",
   "Gartner",
-  "신한카드·삼성카드"
+  "신한카드·삼성카드",
+  "여신금융협회",
+  "금융결제원"
  ]
 }
